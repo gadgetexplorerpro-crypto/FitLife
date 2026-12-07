@@ -1,0 +1,130 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: default deny everything
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidUserProfile(data, expectedUid) {
+      return data.userId is string && data.userId == expectedUid &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+             (!('email' in data) || data.email == null || (data.email is string && data.email.size() <= 160)) &&
+             data.authProvider == 'google' &&
+             data.mainGoal is string && data.mainGoal.size() >= 1 && data.mainGoal.size() <= 60 &&
+             data.dietaryPreference is string && data.dietaryPreference.size() >= 1 && data.dietaryPreference.size() <= 60 &&
+             data.dailyCalorieTarget is int && data.dailyCalorieTarget >= 800 && data.dailyCalorieTarget <= 10000 &&
+             data.proteinTargetG is int && data.proteinTargetG >= 10 && data.proteinTargetG <= 600 &&
+             data.carbsTargetG is int && data.carbsTargetG >= 0 && data.carbsTargetG <= 1200 &&
+             data.fatTargetG is int && data.fatTargetG >= 10 && data.fatTargetG <= 500 &&
+             data.waterGoalMl is int && data.waterGoalMl >= 500 && data.waterGoalMl <= 12000 &&
+             data.currentWeightKg is number && data.currentWeightKg >= 20 && data.currentWeightKg <= 450 &&
+             data.targetWeightKg is number && data.targetWeightKg >= 20 && data.targetWeightKg <= 450 &&
+             data.termsAccepted is bool && data.termsAccepted == true &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidDailyLog(data) {
+      return data.epochDay is int && data.epochDay >= 0 && data.epochDay <= 100000 &&
+             data.caloriesConsumed is int && data.caloriesConsumed >= 0 && data.caloriesConsumed <= 25000 &&
+             data.proteinG is number && data.proteinG >= 0 && data.proteinG <= 1000 &&
+             data.carbsG is number && data.carbsG >= 0 && data.carbsG <= 2000 &&
+             data.fatG is number && data.fatG >= 0 && data.fatG <= 1000 &&
+             data.waterMl is int && data.waterMl >= 0 && data.waterMl <= 30000 &&
+             data.steps is int && data.steps >= 0 && data.steps <= 250000 &&
+             data.weightKg is number && data.weightKg >= 0 && data.weightKg <= 500 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    match /users/{userId} {
+      // Strictly owner-only get (contains PII like email); disallow collection listing
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'displayName', 'authProvider', 'mainGoal', 'dietaryPreference',
+                         'dailyCalorieTarget', 'proteinTargetG', 'carbsTargetG', 'fatTargetG',
+                         'waterGoalMl', 'currentWeightKg', 'targetWeightKg', 'termsAccepted',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'displayName', 'email', 'authProvider', 'mainGoal', 'dietaryPreference',
+                         'dailyCalorieTarget', 'proteinTargetG', 'carbsTargetG', 'fatTargetG',
+                         'waterGoalMl', 'currentWeightKg', 'targetWeightKg', 'termsAccepted',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidUserProfile(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidUserProfile(incoming(), userId) &&
+                       incoming().userId == existing().userId &&
+                       incoming().authProvider == existing().authProvider &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'displayName', 'email', 'mainGoal', 'dietaryPreference',
+                         'dailyCalorieTarget', 'proteinTargetG', 'carbsTargetG', 'fatTargetG',
+                         'waterGoalMl', 'currentWeightKg', 'targetWeightKg', 'termsAccepted',
+                         'updatedAt'
+                       ]);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /daily_logs/{dayId} {
+        allow get: if isOwner(userId) && isValidId(userId) && isValidId(dayId);
+        allow list: if isOwner(userId) && isValidId(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(userId) &&
+                         isValidId(dayId) &&
+                         incoming().keys().hasAll([
+                           'epochDay', 'caloriesConsumed', 'proteinG', 'carbsG', 'fatG',
+                           'waterMl', 'steps', 'weightKg', 'createdAt', 'updatedAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'epochDay', 'caloriesConsumed', 'proteinG', 'carbsG', 'fatG',
+                           'waterMl', 'steps', 'weightKg', 'createdAt', 'updatedAt'
+                         ]) &&
+                         isValidDailyLog(incoming());
+
+        allow update: if isOwner(userId) &&
+                         isValidId(userId) &&
+                         isValidId(dayId) &&
+                         isValidDailyLog(incoming()) &&
+                         incoming().epochDay == existing().epochDay &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'caloriesConsumed', 'proteinG', 'carbsG', 'fatG',
+                           'waterMl', 'steps', 'weightKg', 'updatedAt'
+                         ]);
+
+        allow delete: if isOwner(userId) && isValidId(userId) && isValidId(dayId);
+      }
+    }
+  }
+}

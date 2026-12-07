@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">FitLife</string>
+    <string name="app_full_title">FitLife</string>
+    <string name="app_tagline">Eat Better. Move Better. Live Better.</string>
+    <string name="tab_home">Dashboard</string>
+    <string name="tab_nutrition">Diet &amp; Food</string>
+    <string name="tab_workouts">Workouts</string>
+    <string name="tab_wellness">Wellness</string>
+    <string name="tab_tools">Calculators</string>
+    <string name="tab_analytics">Analytics</string>
+    <string name="tab_profile">Profile</string>
+    <string name="action_add_food">Add Food</string>
+    <string name="action_add_water">Add Water</string>
+    <string name="action_start_workout">Start Workout</string>
+    <string name="action_log_weight">Log Weight</string>
+    <string name="action_scan_barcode">Scan Barcode</string>
+    <string name="action_scan_label">Scan Label</string>
+    <string name="disclaimer_medical">Informational purposes only. Consult a qualified healthcare provider before starting any diet, fasting, or exercise program.</string>
+    <string name="disclaimer_fasting">Intermittent fasting is not recommended for minors, pregnant or breastfeeding individuals, people with a history of eating disorders, or those with medical conditions such as diabetes without medical supervision. Stop immediately if you feel dizzy or unwell.</string>
+</resources>

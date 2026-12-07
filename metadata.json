@@ -1,0 +1,11 @@
+{
+  "name": "FitLife",
+  "description": "FitLife – Diet & Fitness Planner: Complete all-in-one diet, calorie counter, nutrition tracker, meal planner, recipe library, workout system, and wellness tracker.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

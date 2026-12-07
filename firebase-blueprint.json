@@ -1,0 +1,170 @@
+{
+  "entities": {
+    "CloudUserProfile": {
+      "title": "CloudUserProfile",
+      "description": "Cloud-synced FitLife user profile, fitness goals, and consent status keyed by Firebase UID.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID matching the document ID."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name or nickname."
+        },
+        "email": {
+          "type": "string",
+          "description": "Optional verified email from Google Sign-In."
+        },
+        "authProvider": {
+          "type": "string",
+          "enum": ["google"],
+          "description": "Identity provider used to authenticate the cloud profile."
+        },
+        "mainGoal": {
+          "type": "string",
+          "description": "Primary health or fitness goal."
+        },
+        "dietaryPreference": {
+          "type": "string",
+          "description": "User dietary preference."
+        },
+        "dailyCalorieTarget": {
+          "type": "integer",
+          "description": "Calculated daily calorie target in kcal."
+        },
+        "proteinTargetG": {
+          "type": "integer",
+          "description": "Daily protein target in grams."
+        },
+        "carbsTargetG": {
+          "type": "integer",
+          "description": "Daily carbohydrate target in grams."
+        },
+        "fatTargetG": {
+          "type": "integer",
+          "description": "Daily fat target in grams."
+        },
+        "waterGoalMl": {
+          "type": "integer",
+          "description": "Daily hydration goal in milliliters."
+        },
+        "currentWeightKg": {
+          "type": "number",
+          "description": "Current weight in kilograms."
+        },
+        "targetWeightKg": {
+          "type": "number",
+          "description": "Target weight in kilograms."
+        },
+        "termsAccepted": {
+          "type": "boolean",
+          "description": "Whether the user accepted FitLife Privacy Policy and Terms of Service."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the cloud profile was created (clients write FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the cloud profile was last updated (clients write FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "authProvider",
+        "mainGoal",
+        "dietaryPreference",
+        "dailyCalorieTarget",
+        "proteinTargetG",
+        "carbsTargetG",
+        "fatTargetG",
+        "waterGoalMl",
+        "currentWeightKg",
+        "targetWeightKg",
+        "termsAccepted",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "DailySyncSummary": {
+      "title": "DailySyncSummary",
+      "description": "Daily aggregated nutrition, hydration, steps, and weight summary synced under a user's cloud profile.",
+      "type": "object",
+      "properties": {
+        "epochDay": {
+          "type": "integer",
+          "description": "UTC epoch day index."
+        },
+        "caloriesConsumed": {
+          "type": "integer",
+          "description": "Total calories logged for the day."
+        },
+        "proteinG": {
+          "type": "number",
+          "description": "Total protein in grams."
+        },
+        "carbsG": {
+          "type": "number",
+          "description": "Total carbohydrates in grams."
+        },
+        "fatG": {
+          "type": "number",
+          "description": "Total fat in grams."
+        },
+        "waterMl": {
+          "type": "integer",
+          "description": "Total water intake in milliliters."
+        },
+        "steps": {
+          "type": "integer",
+          "description": "Total steps logged for the day."
+        },
+        "weightKg": {
+          "type": "number",
+          "description": "Most recent weight in kilograms."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the daily summary was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the daily summary was last updated."
+        }
+      },
+      "required": [
+        "epochDay",
+        "caloriesConsumed",
+        "proteinG",
+        "carbsG",
+        "fatG",
+        "waterMl",
+        "steps",
+        "weightKg",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/CloudUserProfile"
+      },
+      "description": "Private user profile and fitness target settings isolated per authenticated user."
+    },
+    "/users/{userId}/daily_logs/{dayId}": {
+      "schema": {
+        "$ref": "#/entities/DailySyncSummary"
+      },
+      "description": "Private daily nutrition and wellness backup summaries owned by the user."
+    }
+  }
+}

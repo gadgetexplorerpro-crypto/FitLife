@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitLife – Legal &amp; Data Safety Portal</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.6; }
+    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
+    h1 { color: #34D399; margin-top: 0; }
+    a.card { display: block; background: #15352C; color: #A7F3D0; text-decoration: none; padding: 18px 20px; border-radius: 14px; margin: 12px 0; font-weight: 600; border: 1px solid #059669; }
+    a.card:hover { background: #065F46; color: #FFFFFF; }
+    .tag { font-size: 0.85rem; color: #A3E635; }
+  </style>
+  <script>
+    (function () {
+      var path = window.location.pathname.toLowerCase();
+      var base = path.replace(/\/+$/, "").split("/").slice(0, -1).join("/");
+      var routes = {
+        "privacy": "privacy-policy.html",
+        "privacy-policy": "privacy-policy.html",
+        "privacy_policy": "privacy-policy.html",
+        "terms": "terms-of-service.html",
+        "terms-of-service": "terms-of-service.html",
+        "terms_of_service": "terms-of-service.html",
+        "delete-account": "delete-account.html",
+        "delete_account": "delete-account.html",
+        "delete-data": "delete-data.html",
+        "delete_data": "delete-data.html"
+      };
+      var last = path.replace(/\/+$/, "").split("/").pop().replace(/\.html?$/, "");
+      if (routes[last]) {
+        window.location.replace((base ? base + "/" : "./") + routes[last]);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="container">
+    <div class="tag">FitLife • Eat Better. Move Better. Live Better.</div>
+    <h1>FitLife Legal &amp; Data Safety Pages</h1>
+    <p>Select one of the official <strong>FitLife</strong> (<code>com.fitlife.fyzapp</code>) legal and data deletion documents below:</p>
+    <a class="card" href="./privacy-policy.html">1. Privacy Policy (privacy-policy.html) &rarr;</a>
+    <a class="card" href="./terms-of-service.html">2. Terms of Service (terms-of-service.html) &rarr;</a>
+    <a class="card" href="./delete-account.html">3. Delete Account &amp; All Data (delete-account.html) &rarr;</a>
+    <a class="card" href="./delete-data.html">4. Delete Activity Data Only (delete-data.html) &rarr;</a>
+  </div>
+</body>
+</html>

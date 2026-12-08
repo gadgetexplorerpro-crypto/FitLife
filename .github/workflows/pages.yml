@@ -2,7 +2,6 @@ name: Deploy FitLife Legal Pages to GitHub Pages
 
 on:
   push:
-    branches: ["main", "master"]
   workflow_dispatch:
 
 permissions:

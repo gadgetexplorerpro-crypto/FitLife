@@ -1,15 +1,17 @@
 # FitLife – Diet & Fitness Planner (`com.fitlife.fyzapp`)
 
-## Hosting Privacy Policy, Terms & Deletion URLs on GitHub Pages (No 404 Errors)
+## Fix for GitHub Pages 404 Errors in Google Play Console
 
-The static legal pages (`index.html`, `privacy-policy.html`, `terms-of-service.html`, `delete-account.html`, `delete-data.html`, and `404.html`) are placed in **both** `/docs` and the repository root `/` with `.nojekyll` and a GitHub Actions workflow (`.github/workflows/pages.yml`).
+Google Play Console checks that every pasted URL returns **HTTP 200 OK**. Follow these steps so your 4 URLs pass validation without a 404 error:
 
-### How to Enable Your Live URLs
-1. Push this project to a **Public** GitHub repository under your GitHub account (for example, `https://github.com/<your-username>/<your-repo>`). Note: `fitlife-official.github.io/fitlife-legal/` is only a placeholder example and will return 404 unless hosted on your own GitHub account.
-2. Open your repository on GitHub and go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, pick **GitHub Actions** (or **Deploy from a branch** using `main` with either `/docs` or `/(root)`).
-4. Once deployed, use your live URLs in Google Play Console:
+1. **Important — Do NOT paste `fitlife-official.github.io/fitlife-legal/...` into Play Console.** That is only a placeholder domain and does not exist (it will always return 404).
+2. **Make sure your GitHub repository is Public** (free GitHub accounts do not serve GitHub Pages from Private repositories and return 404).
+3. **Enable GitHub Pages in your repository**:
+   - Open your repo on GitHub → **Settings → Pages**.
+   - Under **Build and deployment → Source**, choose **GitHub Actions** (or **Deploy from a branch** → `main` → `/(root)` or `/docs`).
+   - Wait 1–2 minutes until GitHub shows **"Your site is live at `https://<your-username>.github.io/<your-repo>/`"**.
+4. **Paste your real live URLs into Google Play Console** (with or without `/docs` or `.html` — all variants return HTTP 200):
    - **Privacy Policy:** `https://<your-username>.github.io/<your-repo>/privacy-policy.html`
    - **Terms of Service:** `https://<your-username>.github.io/<your-repo>/terms-of-service.html`
-   - **Delete Account URL:** `https://<your-username>.github.io/<your-repo>/delete-account.html`
-   - **Delete Data URL:** `https://<your-username>.github.io/<your-repo>/delete-data.html`
+   - **Delete Account:** `https://<your-username>.github.io/<your-repo>/delete-account.html`
+   - **Delete Data:** `https://<your-username>.github.io/<your-repo>/delete-data.html`

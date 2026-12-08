@@ -795,6 +795,16 @@ fun LegalAndDeletionDocumentScreen(
                 }
             }
 
+            if (showDeletionTabs) {
+                item {
+                    PlayConsoleUrlAndHostingCard(
+                        page = page,
+                        profile = profile,
+                        viewModel = viewModel
+                    )
+                }
+            }
+
             // Document Content based on active page
             when (page) {
                 LegalDocumentPage.PRIVACY_POLICY -> {
@@ -945,3 +955,392 @@ fun LegalAndDeletionDocumentScreen(
         )
     }
 }
+
+@Composable
+private fun PlayConsoleUrlAndHostingCard(
+    page: LegalDocumentPage,
+    profile: UserProfileEntity,
+    viewModel: FitLifeViewModel
+) {
+    val context = LocalContext.current
+    var expanded by remember { mutableStateOf(false) }
+    var githubUserInput by remember(profile.githubUsernameOrOrg) {
+        mutableStateOf(
+            if (profile.githubUsernameOrOrg == "fitlife-official") "" else profile.githubUsernameOrOrg
+        )
+    }
+    var githubRepoInput by remember(profile.githubRepoName) {
+        mutableStateOf(
+            if (profile.githubRepoName == "fitlife-legal") "FitLife" else profile.githubRepoName
+        )
+    }
+
+    val cleanUser = githubUserInput.trim().removePrefix("@").lowercase()
+    val cleanRepo = githubRepoInput.trim().removeSuffix(".git")
+    val hasValidUserAndRepo = cleanUser.isNotBlank() && cleanRepo.isNotBlank()
+    val baseUrl = if (hasValidUserAndRepo) {
+        "https://$cleanUser.github.io/$cleanRepo"
+    } else {
+        "https://<your-github-username>.github.io/<your-repo-name>"
+    }
+
+    val privacyUrl = "$baseUrl/privacy-policy.html"
+    val termsUrl = "$baseUrl/terms-of-service.html"
+    val deleteAccountUrl = "$baseUrl/delete-account.html"
+    val deleteDataUrl = "$baseUrl/delete-data.html"
+
+    val activeFileName = when (page) {
+        LegalDocumentPage.PRIVACY_POLICY -> "privacy-policy.html"
+        LegalDocumentPage.TERMS_OF_SERVICE -> "terms-of-service.html"
+        LegalDocumentPage.DELETE_ACCOUNT -> "delete-account.html"
+        LegalDocumentPage.DELETE_DATA -> "delete-data.html"
+        LegalDocumentPage.NONE -> "privacy-policy.html"
+    }
+    val activeUrl = "$baseUrl/$activeFileName"
+
+    Card(
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { expanded = !expanded },
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        "Play Console URL & 404 Fix Assistant",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold
+                    )
+                    Text(
+                        if (hasValidUserAndRepo) "Active URL: $activeUrl"
+                        else "Tap to generate your live Play Console URLs & export HTML",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSecondaryContainer
+                    )
+                }
+                IconButton(onClick = { expanded = !expanded }) {
+                    Icon(
+                        if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
+                        contentDescription = "Toggle Play Console URL helper"
+                    )
+                }
+            }
+
+            AnimatedVisibility(visible = expanded) {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Surface(
+                        color = MaterialTheme.colorScheme.surface.copy(alpha = 0.9f),
+                        shape = RoundedCornerShape(14.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(12.dp),
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Text(
+                                "Why GitHub Shows 404 & How to Fix in 60 Seconds:",
+                                style = MaterialTheme.typography.labelLarge,
+                                fontWeight = FontWeight.Bold,
+                                color = CoralTertiary
+                            )
+                            Text(
+                                "1. Do NOT use 'fitlife-official.github.io' — that is only a sample placeholder.\n" +
+                                    "2. Push this project to a PUBLIC repository on your own GitHub account.\n" +
+                                    "3. On GitHub, open Settings → Pages → Source: select 'Deploy from a branch', choose branch 'main' and folder '/(root)' (or '/docs'), then click Save.\n" +
+                                    "4. Enter your GitHub username & repository name below to get your exact 4 Play Console URLs.",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                        }
+                    }
+
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        OutlinedTextField(
+                            value = githubUserInput,
+                            onValueChange = { githubUserInput = it },
+                            label = { Text("Your GitHub Username") },
+                            placeholder = { Text("e.g. fyzapptech") },
+                            singleLine = true,
+                            modifier = Modifier.weight(1f)
+                        )
+                        OutlinedTextField(
+                            value = githubRepoInput,
+                            onValueChange = { githubRepoInput = it },
+                            label = { Text("Repo Name") },
+                            placeholder = { Text("e.g. FitLife") },
+                            singleLine = true,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+
+                    Button(
+                        onClick = {
+                            if (!hasValidUserAndRepo) {
+                                viewModel.showBanner("Enter your real GitHub username and repository name first.")
+                                return@Button
+                            }
+                            viewModel.updateGithubLegalUrls(
+                                githubUsernameOrOrg = cleanUser,
+                                githubRepoName = cleanRepo,
+                                privacyPolicyUrl = privacyUrl,
+                                termsOfServiceUrl = termsUrl,
+                                deleteAccountUrl = deleteAccountUrl,
+                                deleteDataUrl = deleteDataUrl
+                            )
+                            copyTextToClipboard(
+                                context = context,
+                                label = "FitLife Play Console URLs",
+                                text = "Privacy Policy: $privacyUrl\nTerms of Service: $termsUrl\nDelete Account: $deleteAccountUrl\nDelete Data: $deleteDataUrl"
+                            )
+                            viewModel.showBanner("Saved & copied all 4 Play Console URLs to clipboard!")
+                        },
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Icon(Icons.Default.ContentCopy, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(8.dp))
+                        Text("Save & Copy All 4 Play Console URLs")
+                    }
+
+                    UrlCopyRow(label = "1. Privacy Policy URL", url = privacyUrl, context = context, viewModel = viewModel)
+                    UrlCopyRow(label = "2. Terms of Service URL", url = termsUrl, context = context, viewModel = viewModel)
+                    UrlCopyRow(label = "3. Delete Account URL", url = deleteAccountUrl, context = context, viewModel = viewModel)
+                    UrlCopyRow(label = "4. Delete Data URL", url = deleteDataUrl, context = context, viewModel = viewModel)
+
+                    HorizontalDivider()
+
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        OutlinedButton(
+                            onClick = {
+                                val html = buildStandaloneHtmlDocument(page)
+                                copyTextToClipboard(context, activeFileName, html)
+                                viewModel.showBanner("Copied $activeFileName source code to clipboard!")
+                            },
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Icon(Icons.Default.Code, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(6.dp))
+                            Text("Copy $activeFileName")
+                        }
+                        OutlinedButton(
+                            onClick = {
+                                val html = buildStandaloneHtmlDocument(page)
+                                val sendIntent = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
+                                    type = "text/html"
+                                    putExtra(android.content.Intent.EXTRA_SUBJECT, activeFileName)
+                                    putExtra(android.content.Intent.EXTRA_TEXT, html)
+                                }
+                                context.startActivity(
+                                    android.content.Intent.createChooser(sendIntent, "Export $activeFileName")
+                                )
+                            },
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(6.dp))
+                            Text("Export HTML")
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun UrlCopyRow(
+    label: String,
+    url: String,
+    context: Context,
+    viewModel: FitLifeViewModel
+) {
+    Surface(
+        color = MaterialTheme.colorScheme.surface.copy(alpha = 0.8f),
+        shape = RoundedCornerShape(12.dp),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 8.dp),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(label, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
+                Text(url, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
+            }
+            IconButton(
+                onClick = {
+                    copyTextToClipboard(context, label, url)
+                    viewModel.showBanner("Copied $label")
+                }
+            ) {
+                Icon(Icons.Default.ContentCopy, contentDescription = "Copy $label")
+            }
+        }
+    }
+}
+
+private fun copyTextToClipboard(context: Context, label: String, text: String) {
+    val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? android.content.ClipboardManager
+    clipboard?.setPrimaryClip(android.content.ClipData.newPlainText(label, text))
+}
+
+private fun buildStandaloneHtmlDocument(page: LegalDocumentPage): String {
+    return when (page) {
+        LegalDocumentPage.TERMS_OF_SERVICE -> """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service – FitLife Diet &amp; Fitness Planner</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
+    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
+    h1, h2 { color: #34D399; }
+    a { color: #A3E635; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Terms of Service – FitLife</h1>
+    <p><strong>Last Updated:</strong> December 4, 2026 | <strong>App Package:</strong> <code>com.fitlife.fyzapp</code></p>
+    <h2>1. Medical &amp; Nutritional Disclaimer</h2>
+    <p>FitLife is an informational wellness, nutrition tracking, and fitness planning application and is not a medical device or licensed healthcare provider. All BMI, BMR, TDEE, body fat, hydration, intermittent fasting, and nutrient calculations are educational estimates. Always consult a qualified physician before beginning any diet, fasting schedule, or exercise program.</p>
+    <h2>2. Intermittent Fasting &amp; Exercise Safety</h2>
+    <p>Intermittent fasting is not recommended for minors, pregnant or breastfeeding individuals, people with a history of eating disorders, or those with diabetes or medical conditions without medical supervision. Discontinue fasting or exercise immediately if you feel dizzy or unwell.</p>
+    <h2>3. Subscriptions &amp; Google Play Billing</h2>
+    <p>Core nutrition, 1,000+ recipes, workouts, and calculators work free and offline. Optional FitLife Pro subscriptions are managed through Google Play Billing.</p>
+  </div>
+</body>
+</html>
+        """.trimIndent()
+
+        LegalDocumentPage.DELETE_ACCOUNT -> """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account &amp; Data – FitLife Diet &amp; Fitness Planner</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
+    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
+    h1, h2 { color: #FB923C; }
+    a { color: #A3E635; }
+    .box { background: #15352C; padding: 18px; border-radius: 14px; border: 1px solid #EA580C; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Delete Account &amp; All Associated Data – FitLife</h1>
+    <p><strong>Google Play Data Safety – Official Account Deletion URL (<code>com.fitlife.fyzapp</code>)</strong></p>
+    <div class="box">
+      <h2>Option 1: Instant In-App Account Deletion (Recommended)</h2>
+      <ol>
+        <li>Open the <strong>FitLife</strong> app on your Android device and sign in.</li>
+        <li>Navigate to the <strong>Profile &amp; Settings</strong> tab.</li>
+        <li>Scroll to the <strong>Account, Privacy, Terms &amp; Data Controls</strong> section and tap <strong>Delete Account</strong>.</li>
+        <li>Confirm deletion. Your local account profile, credentials, synced Firebase Firestore cloud profile &amp; daily logs (if signed in with Google), and all local database tables (food diary, custom recipes, meal plans, workouts, weight, 10-site body measurements, water, fasting, steps, sleep, and habits) are erased immediately.</li>
+      </ol>
+    </div>
+    <div class="box">
+      <h2>Option 2: Web / Uninstalled App Deletion Request</h2>
+      <p>Uninstalling FitLife from Android automatically removes the local SQLite database. If you used Google Sign-In cloud sync and uninstalled the app before deleting your account in-app, email <a href="mailto:gadgetexplorerpro@gmail.com?subject=FitLife%20Delete%20Account%20Request">gadgetexplorerpro@gmail.com</a> with your Google account email address. Cloud deletion requests are processed within 48 hours with zero retention.</p>
+    </div>
+  </div>
+</body>
+</html>
+        """.trimIndent()
+
+        LegalDocumentPage.DELETE_DATA -> """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Activity Data – FitLife Diet &amp; Fitness Planner</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
+    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
+    h1, h2 { color: #34D399; }
+    a { color: #A3E635; }
+    .box { background: #15352C; padding: 18px; border-radius: 14px; border: 1px solid #059669; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Delete Activity Data (Without Deleting Your Account) – FitLife</h1>
+    <p><strong>Google Play Data Safety – Partial / Activity Data Deletion URL (<code>com.fitlife.fyzapp</code>)</strong></p>
+    <div class="box">
+      <h2>How to Delete Your Logged Health &amp; Fitness Data</h2>
+      <ol>
+        <li>Open <strong>FitLife</strong>.</li>
+        <li>Go to <strong>Profile &amp; Settings</strong> &rarr; <strong>Account, Privacy, Terms &amp; Data Controls</strong>.</li>
+        <li>Tap <strong>Delete Activity Data</strong> and confirm.</li>
+      </ol>
+    </div>
+    <h2>Data Deleted vs. Data Retained</h2>
+    <ul>
+      <li><strong>Deleted Immediately:</strong> All Food Diary entries, custom foods, personal recipes, custom diet plans, scheduled meal calendar entries, grocery items, workout sessions, weight logs, 10-site body measurements, private progress photo references, water logs, fasting sessions, steps, cardio sessions, sleep entries, habit logs, wellness journals, saved calculator results, and synced daily cloud logs.</li>
+      <li><strong>Retained:</strong> Your FitLife account login, unit preferences, and the built-in 1,020+ recipe and exercise catalogs remain intact.</li>
+    </ul>
+  </div>
+</body>
+</html>
+        """.trimIndent()
+
+        else -> """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – FitLife Diet &amp; Fitness Planner</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
+    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
+    h1, h2 { color: #34D399; }
+    a { color: #A3E635; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy – FitLife</h1>
+    <p><strong>Effective Date:</strong> December 4, 2026 | <strong>App Package:</strong> <code>com.fitlife.fyzapp</code></p>
+    <h2>1. Local-First Data Storage &amp; Optional Cloud Sync</h2>
+    <p>FitLife stores your personal profile, nutrition logs, food diary, meal calendar, recipes, workout history, body measurements, progress photo references, water intake, intermittent fasting timers, sleep logs, and health calculator results locally on your Android device inside a private SQLite Room database. When you choose to sign in with Google, your profile preferences and daily progress summaries are synced securely to your private Firebase Firestore account.</p>
+    <h2>2. Permissions &amp; Sensor Usage</h2>
+    <ul>
+      <li><strong>Camera (android.permission.CAMERA):</strong> Used only when you actively open the Barcode Scanner or Nutrition Label Scanner. Camera frames are never transmitted to external servers.</li>
+      <li><strong>Activity Recognition (android.permission.ACTIVITY_RECOGNITION):</strong> Used only when you enable the hardware step counter sensor.</li>
+      <li><strong>Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> Used only during user-initiated foreground GPS cardio sessions.</li>
+      <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used to deliver your scheduled meal, hydration, workout, and sleep reminders.</li>
+      <li><strong>Progress Photos:</strong> Selected via the zero-permission Android Photo Picker and stored privately on-device.</li>
+    </ul>
+    <h2>3. Open Food Facts Barcode Lookup</h2>
+    <p>When you scan or look up a food barcode, FitLife queries the public Open Food Facts API (<code>https://world.openfoodfacts.org</code>) with only the barcode number. No personal or account data is sent.</p>
+    <h2>4. Data Sharing &amp; Deletion Rights</h2>
+    <p>FitLife never sells or shares your personal health records with third-party advertisers. You can delete your logged activity data or permanently delete your account and all local &amp; cloud data directly inside the app under Profile &amp; Settings, or by contacting <a href="mailto:gadgetexplorerpro@gmail.com">gadgetexplorerpro@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
+        """.trimIndent()
+    }
+}
+

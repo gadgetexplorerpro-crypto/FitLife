@@ -940,9 +940,11 @@ fun LegalAndDeletionDocumentScreen(
 
             if (showDeletionTabs) {
                 item {
+                    val urlChecks by viewModel.legalUrlChecks.collectAsState()
                     GithubPlayConsoleUrlsCard(
                         profile = profile,
                         activePage = page,
+                        urlChecks = urlChecks,
                         onSaveUrls = { owner, repo, privacy, terms, deleteAcc, deleteData ->
                             viewModel.updateGithubLegalUrls(
                                 githubUsernameOrOrg = owner,
@@ -953,6 +955,8 @@ fun LegalAndDeletionDocumentScreen(
                                 deleteDataUrl = deleteData
                             )
                         },
+                        onVerifyUrls = { map -> viewModel.verifyLegalUrlsReachable(map) },
+                        onClearUrls = { viewModel.clearSavedLegalUrls() },
                         onShowBanner = { msg -> viewModel.showBanner(msg) }
                     )
                 }
@@ -1010,10 +1014,16 @@ fun LegalAndDeletionDocumentScreen(
     }
 }
 
+private fun isLegacyDeadLegalUrl(url: String): Boolean {
+    val lower = url.trim().lowercase()
+    return lower.contains("fyzapptech.github.io") || lower.contains("example.com")
+}
+
 @Composable
 private fun GithubPlayConsoleUrlsCard(
     profile: UserProfileEntity,
     activePage: LegalDocumentPage,
+    urlChecks: Map<String, com.example.viewmodel.LegalUrlCheckResult>,
     onSaveUrls: (
         owner: String,
         repo: String,
@@ -1022,12 +1032,39 @@ private fun GithubPlayConsoleUrlsCard(
         deleteAccount: String,
         deleteData: String
     ) -> Unit,
+    onVerifyUrls: (Map<String, String>) -> Unit,
+    onClearUrls: () -> Unit,
     onShowBanner: (String) -> Unit
 ) {
     val context = LocalContext.current
-    var showEditor by remember { mutableStateOf(false) }
-    var ownerInput by remember(profile.githubUsernameOrOrg) { mutableStateOf(profile.githubUsernameOrOrg.ifBlank { "fyzapptech" }) }
-    var repoInput by remember(profile.githubRepoName) { mutableStateOf(profile.githubRepoName.ifBlank { "FitLife" }) }
+
+    // Automatically strip old broken placeholder URLs from any previously saved profile
+    val savedOwner = profile.githubUsernameOrOrg.trim().takeUnless { it.equals("fyzapptech", ignoreCase = true) }.orEmpty()
+    val savedRepo = if (savedOwner.isBlank()) "" else profile.githubRepoName.trim()
+    val savedPrivacy = profile.privacyPolicyUrl.trim().takeUnless { isLegacyDeadLegalUrl(it) }.orEmpty()
+    val savedTerms = profile.termsOfServiceUrl.trim().takeUnless { isLegacyDeadLegalUrl(it) }.orEmpty()
+    val savedDeleteAccount = profile.deleteAccountUrl.trim().takeUnless { isLegacyDeadLegalUrl(it) }.orEmpty()
+    val savedDeleteData = profile.deleteDataUrl.trim().takeUnless { isLegacyDeadLegalUrl(it) }.orEmpty()
+
+    LaunchedEffect(profile.privacyPolicyUrl, profile.deleteAccountUrl, profile.deleteDataUrl, profile.githubUsernameOrOrg) {
+        if (
+            profile.githubUsernameOrOrg.equals("fyzapptech", ignoreCase = true) ||
+            isLegacyDeadLegalUrl(profile.privacyPolicyUrl) ||
+            isLegacyDeadLegalUrl(profile.deleteAccountUrl) ||
+            isLegacyDeadLegalUrl(profile.deleteDataUrl)
+        ) {
+            onClearUrls()
+        }
+    }
+
+    val hasAnyConfiguredUrl = savedPrivacy.isNotBlank() || savedDeleteAccount.isNotBlank() || savedDeleteData.isNotBlank()
+    var showEditor by remember(hasAnyConfiguredUrl) { mutableStateOf(!hasAnyConfiguredUrl) }
+    var ownerInput by remember(savedOwner) { mutableStateOf(savedOwner) }
+    var repoInput by remember(savedRepo) { mutableStateOf(savedRepo) }
+    var privacyInput by remember(savedPrivacy) { mutableStateOf(savedPrivacy) }
+    var termsInput by remember(savedTerms) { mutableStateOf(savedTerms) }
+    var deleteAccountInput by remember(savedDeleteAccount) { mutableStateOf(savedDeleteAccount) }
+    var deleteDataInput by remember(savedDeleteData) { mutableStateOf(savedDeleteData) }
 
     val cleanOwner = ownerInput.trim()
         .removePrefix("https://")
@@ -1038,7 +1075,6 @@ private fun GithubPlayConsoleUrlsCard(
         .substringBefore("/")
         .removePrefix("@")
         .lowercase()
-        .ifBlank { "fyzapptech" }
     val cleanRepo = repoInput.trim()
         .removePrefix("https://")
         .removePrefix("http://")
@@ -1047,25 +1083,31 @@ private fun GithubPlayConsoleUrlsCard(
         .trim('/')
         .removeSuffix(".git")
         .let { if (it.contains("/")) it.substringAfterLast("/") else it }
-        .ifBlank { "FitLife" }
-    val previewBase = if (cleanRepo.equals("$cleanOwner.github.io", ignoreCase = true)) {
-        "https://$cleanOwner.github.io"
+    val previewBase = if (cleanOwner.isNotBlank() && cleanRepo.isNotBlank()) {
+        if (cleanRepo.equals("$cleanOwner.github.io", ignoreCase = true)) {
+            "https://$cleanOwner.github.io"
+        } else {
+            "https://$cleanOwner.github.io/$cleanRepo"
+        }
     } else {
-        "https://$cleanOwner.github.io/$cleanRepo"
+        ""
     }
 
-    val deleteAccountUrl = profile.deleteAccountUrl.ifBlank { "$previewBase/delete-account.html" }
-    val deleteDataUrl = profile.deleteDataUrl.ifBlank { "$previewBase/delete-data.html" }
-    val privacyUrl = profile.privacyPolicyUrl.ifBlank { "$previewBase/privacy-policy.html" }
-    val termsUrl = profile.termsOfServiceUrl.ifBlank { "$previewBase/terms-of-service.html" }
-
     fun copyUrl(label: String, url: String) {
+        if (url.isBlank()) {
+            onShowBanner("Set your live GitHub Pages URL first.")
+            return
+        }
         val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
         clipboard?.setPrimaryClip(ClipData.newPlainText(label, url))
         onShowBanner("$label copied to clipboard.")
     }
 
     fun openUrl(url: String) {
+        if (url.isBlank()) {
+            onShowBanner("Set your live GitHub Pages URL first.")
+            return
+        }
         runCatching {
             val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
             context.startActivity(intent)
@@ -1087,13 +1129,17 @@ private fun GithubPlayConsoleUrlsCard(
             ) {
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "GitHub Pages URLs (Play Console)",
+                        text = "Play Console Legal & Deletion URLs",
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
-                        text = "Official https://<user>.github.io/<repo>/... links for Google Play Data Safety",
+                        text = if (hasAnyConfiguredUrl) {
+                            "Verify HTTP 200 OK before pasting into Google Play Console"
+                        } else {
+                            "Old 404 placeholder URLs removed. Enter your live GitHub Pages repo or HTTPS URLs below."
+                        },
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -1104,42 +1150,95 @@ private fun GithubPlayConsoleUrlsCard(
                         .heightIn(min = 48.dp)
                         .testTag("toggle_github_url_editor")
                 ) {
-                    SingleLineButtonText(if (showEditor) "Close" else "Edit Repo")
+                    SingleLineButtonText(if (showEditor) "Hide" else "Edit URLs")
                 }
             }
 
-            GithubUrlActionRow(
-                label = "Delete Account URL",
-                url = deleteAccountUrl,
-                highlighted = activePage == LegalDocumentPage.DELETE_ACCOUNT,
-                onCopy = { copyUrl("Delete Account URL", deleteAccountUrl) },
-                onOpen = { openUrl(deleteAccountUrl) },
-                testTagPrefix = "delete_account_url"
-            )
-            GithubUrlActionRow(
-                label = "Delete Data URL",
-                url = deleteDataUrl,
-                highlighted = activePage == LegalDocumentPage.DELETE_DATA,
-                onCopy = { copyUrl("Delete Data URL", deleteDataUrl) },
-                onOpen = { openUrl(deleteDataUrl) },
-                testTagPrefix = "delete_data_url"
-            )
-            GithubUrlActionRow(
-                label = "Privacy Policy URL",
-                url = privacyUrl,
-                highlighted = activePage == LegalDocumentPage.PRIVACY_POLICY,
-                onCopy = { copyUrl("Privacy Policy URL", privacyUrl) },
-                onOpen = { openUrl(privacyUrl) },
-                testTagPrefix = "privacy_policy_url"
-            )
-            GithubUrlActionRow(
-                label = "Terms of Service URL",
-                url = termsUrl,
-                highlighted = activePage == LegalDocumentPage.TERMS_OF_SERVICE,
-                onCopy = { copyUrl("Terms of Service URL", termsUrl) },
-                onOpen = { openUrl(termsUrl) },
-                testTagPrefix = "terms_of_service_url"
-            )
+            if (hasAnyConfiguredUrl) {
+                GithubUrlActionRow(
+                    label = "Privacy Policy URL",
+                    url = savedPrivacy,
+                    status = urlChecks["privacy"],
+                    highlighted = activePage == LegalDocumentPage.PRIVACY_POLICY,
+                    onCopy = { copyUrl("Privacy Policy URL", savedPrivacy) },
+                    onOpen = { openUrl(savedPrivacy) },
+                    testTagPrefix = "privacy_policy_url"
+                )
+                GithubUrlActionRow(
+                    label = "Delete Account URL",
+                    url = savedDeleteAccount,
+                    status = urlChecks["delete_account"],
+                    highlighted = activePage == LegalDocumentPage.DELETE_ACCOUNT,
+                    onCopy = { copyUrl("Delete Account URL", savedDeleteAccount) },
+                    onOpen = { openUrl(savedDeleteAccount) },
+                    testTagPrefix = "delete_account_url"
+                )
+                GithubUrlActionRow(
+                    label = "Delete Data URL",
+                    url = savedDeleteData,
+                    status = urlChecks["delete_data"],
+                    highlighted = activePage == LegalDocumentPage.DELETE_DATA,
+                    onCopy = { copyUrl("Delete Data URL", savedDeleteData) },
+                    onOpen = { openUrl(savedDeleteData) },
+                    testTagPrefix = "delete_data_url"
+                )
+                GithubUrlActionRow(
+                    label = "Terms of Service URL",
+                    url = savedTerms,
+                    status = urlChecks["terms"],
+                    highlighted = activePage == LegalDocumentPage.TERMS_OF_SERVICE,
+                    onCopy = { copyUrl("Terms of Service URL", savedTerms) },
+                    onOpen = { openUrl(savedTerms) },
+                    testTagPrefix = "terms_of_service_url"
+                )
+
+                val isChecking = urlChecks.values.any { it.isChecking }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    FilledTonalButton(
+                        onClick = {
+                            onVerifyUrls(
+                                mapOf(
+                                    "privacy" to savedPrivacy,
+                                    "delete_account" to savedDeleteAccount,
+                                    "delete_data" to savedDeleteData,
+                                    "terms" to savedTerms
+                                )
+                            )
+                        },
+                        enabled = !isChecking,
+                        modifier = Modifier
+                            .weight(1f)
+                            .heightIn(min = 48.dp)
+                            .testTag("verify_legal_urls_button")
+                    ) {
+                        Icon(Icons.Default.Verified, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(6.dp))
+                        SingleLineButtonText(if (isChecking) "Checking..." else "Verify 200 OK")
+                    }
+                    OutlinedButton(
+                        onClick = {
+                            onClearUrls()
+                            ownerInput = ""
+                            repoInput = ""
+                            privacyInput = ""
+                            termsInput = ""
+                            deleteAccountInput = ""
+                            deleteDataInput = ""
+                            showEditor = true
+                        },
+                        modifier = Modifier
+                            .heightIn(min = 48.dp)
+                            .testTag("clear_legal_urls_button")
+                    ) {
+                        Icon(Icons.Default.DeleteOutline, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(4.dp))
+                        SingleLineButtonText("Clear")
+                    }
+                }
+            }
 
             AnimatedVisibility(visible = showEditor) {
                 Column(
@@ -1150,14 +1249,15 @@ private fun GithubPlayConsoleUrlsCard(
                 ) {
                     HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
                     Text(
-                        text = "Enter your exact GitHub username and repository name (case-sensitive) to generate live GitHub Pages URLs:",
+                        text = "Option A — GitHub Pages Auto-Builder (push repo to GitHub & enable Settings → Pages first to avoid 404):",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     OutlinedTextField(
                         value = ownerInput,
                         onValueChange = { ownerInput = it },
-                        label = { Text("GitHub Username / Organization") },
+                        label = { Text("Your GitHub Username / Org") },
+                        placeholder = { Text("e.g. yourusername") },
                         singleLine = true,
                         modifier = Modifier
                             .fillMaxWidth()
@@ -1166,26 +1266,95 @@ private fun GithubPlayConsoleUrlsCard(
                     OutlinedTextField(
                         value = repoInput,
                         onValueChange = { repoInput = it },
-                        label = { Text("GitHub Repository Name (exact case)") },
+                        label = { Text("Exact GitHub Repo Name (case-sensitive)") },
+                        placeholder = { Text("e.g. FitLife") },
                         singleLine = true,
                         modifier = Modifier
                             .fillMaxWidth()
                             .testTag("github_repo_input")
                     )
+                    if (previewBase.isNotBlank()) {
+                        OutlinedButton(
+                            onClick = {
+                                privacyInput = "$previewBase/privacy-policy.html"
+                                termsInput = "$previewBase/terms-of-service.html"
+                                deleteAccountInput = "$previewBase/delete-account.html"
+                                deleteDataInput = "$previewBase/delete-data.html"
+                            },
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = 48.dp)
+                                .testTag("fill_github_pages_urls_button")
+                        ) {
+                            Icon(Icons.Default.AutoFixHigh, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(Modifier.width(6.dp))
+                            SingleLineButtonText("Fill GitHub Pages URLs")
+                        }
+                    }
+
                     Text(
-                        text = "Preview:\n• $previewBase/delete-account.html\n• $previewBase/delete-data.html",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = FitLifeTheme.colors.accentForText
+                        text = "Option B — Or paste your exact working HTTPS URLs directly:",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
+                    OutlinedTextField(
+                        value = privacyInput,
+                        onValueChange = { privacyInput = it },
+                        label = { Text("Privacy Policy URL") },
+                        placeholder = { Text("https://.../privacy-policy.html") },
+                        singleLine = true,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("privacy_url_input")
+                    )
+                    OutlinedTextField(
+                        value = deleteAccountInput,
+                        onValueChange = { deleteAccountInput = it },
+                        label = { Text("Delete Account URL") },
+                        placeholder = { Text("https://.../delete-account.html") },
+                        singleLine = true,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("delete_account_url_input")
+                    )
+                    OutlinedTextField(
+                        value = deleteDataInput,
+                        onValueChange = { deleteDataInput = it },
+                        label = { Text("Delete Data URL") },
+                        placeholder = { Text("https://.../delete-data.html") },
+                        singleLine = true,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("delete_data_url_input")
+                    )
+                    OutlinedTextField(
+                        value = termsInput,
+                        onValueChange = { termsInput = it },
+                        label = { Text("Terms of Service URL") },
+                        placeholder = { Text("https://.../terms-of-service.html") },
+                        singleLine = true,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("terms_url_input")
+                    )
+
                     Button(
                         onClick = {
+                            val finalPrivacy = privacyInput.trim().ifBlank { if (previewBase.isNotBlank()) "$previewBase/privacy-policy.html" else "" }
+                            val finalTerms = termsInput.trim().ifBlank { if (previewBase.isNotBlank()) "$previewBase/terms-of-service.html" else "" }
+                            val finalDeleteAccount = deleteAccountInput.trim().ifBlank { if (previewBase.isNotBlank()) "$previewBase/delete-account.html" else "" }
+                            val finalDeleteData = deleteDataInput.trim().ifBlank { if (previewBase.isNotBlank()) "$previewBase/delete-data.html" else "" }
+                            if (finalPrivacy.isBlank() && finalDeleteAccount.isBlank() && finalDeleteData.isBlank()) {
+                                onShowBanner("Enter your GitHub username & repo name, or paste your live HTTPS URLs.")
+                                return@Button
+                            }
                             onSaveUrls(
                                 cleanOwner,
                                 cleanRepo,
-                                "$previewBase/privacy-policy.html",
-                                "$previewBase/terms-of-service.html",
-                                "$previewBase/delete-account.html",
-                                "$previewBase/delete-data.html"
+                                finalPrivacy,
+                                finalTerms,
+                                finalDeleteAccount,
+                                finalDeleteData
                             )
                             showEditor = false
                         },
@@ -1196,7 +1365,7 @@ private fun GithubPlayConsoleUrlsCard(
                     ) {
                         Icon(Icons.Default.Check, contentDescription = null, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(8.dp))
-                        SingleLineButtonText("Save GitHub Pages URLs")
+                        SingleLineButtonText("Save Live URLs")
                     }
                 }
             }
@@ -1208,6 +1377,7 @@ private fun GithubPlayConsoleUrlsCard(
 private fun GithubUrlActionRow(
     label: String,
     url: String,
+    status: com.example.viewmodel.LegalUrlCheckResult?,
     highlighted: Boolean,
     onCopy: () -> Unit,
     onOpen: () -> Unit,
@@ -1233,7 +1403,7 @@ private fun GithubUrlActionRow(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(6.dp)
         ) {
-            Column(modifier = Modifier.weight(1f)) {
+            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(
                     text = label,
                     style = MaterialTheme.typography.labelMedium,
@@ -1241,15 +1411,28 @@ private fun GithubUrlActionRow(
                     color = if (highlighted) FitLifeTheme.colors.accentForText else MaterialTheme.colorScheme.onSurface
                 )
                 Text(
-                    text = url,
+                    text = url.ifBlank { "Not configured yet" },
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
+                status?.let { check ->
+                    Text(
+                        text = check.message,
+                        style = MaterialTheme.typography.labelSmall,
+                        fontWeight = FontWeight.SemiBold,
+                        color = when {
+                            check.isChecking -> MaterialTheme.colorScheme.onSurfaceVariant
+                            check.isReachable -> FitLifeTheme.colors.accentForText
+                            else -> MaterialTheme.colorScheme.error
+                        }
+                    )
+                }
             }
             IconButton(
                 onClick = onCopy,
+                enabled = url.isNotBlank(),
                 modifier = Modifier.testTag("${testTagPrefix}_copy_button")
             ) {
                 Icon(
@@ -1261,6 +1444,7 @@ private fun GithubUrlActionRow(
             }
             IconButton(
                 onClick = onOpen,
+                enabled = url.isNotBlank(),
                 modifier = Modifier.testTag("${testTagPrefix}_open_button")
             ) {
                 Icon(

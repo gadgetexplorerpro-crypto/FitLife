@@ -45,12 +45,12 @@ data class UserProfileEntity(
     val acceptedTermsAndPrivacy: Boolean = false,
     val authProvider: String = "local", // local, sample, guest, google
     val firebaseUid: String = "",
-    val githubUsernameOrOrg: String = "fyzapptech",
-    val githubRepoName: String = "FitLife",
-    val privacyPolicyUrl: String = "https://fyzapptech.github.io/FitLife/privacy-policy.html",
-    val termsOfServiceUrl: String = "https://fyzapptech.github.io/FitLife/terms-of-service.html",
-    val deleteAccountUrl: String = "https://fyzapptech.github.io/FitLife/delete-account.html",
-    val deleteDataUrl: String = "https://fyzapptech.github.io/FitLife/delete-data.html"
+    val githubUsernameOrOrg: String = "",
+    val githubRepoName: String = "",
+    val privacyPolicyUrl: String = "",
+    val termsOfServiceUrl: String = "",
+    val deleteAccountUrl: String = "",
+    val deleteDataUrl: String = ""
 )
 
 @Entity(tableName = "food_items")

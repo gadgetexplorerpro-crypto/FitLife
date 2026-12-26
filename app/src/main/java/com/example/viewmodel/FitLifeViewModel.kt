@@ -31,6 +31,18 @@ import com.example.ai.AiGeneratedMealPlan
 import com.example.ai.AiGeneratedWorkout
 import com.example.ai.AiMealScanResult
 import com.example.ai.FitLifeAiService
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import okhttp3.OkHttpClient
+import okhttp3.Request
+
+data class LegalUrlCheckResult(
+    val isChecking: Boolean = false,
+    val httpCode: Int? = null,
+    val isReachable: Boolean = false,
+    val message: String = ""
+)
 
 data class ActiveWorkoutTimerState(
     val isRunning: Boolean = false,
@@ -1722,6 +1734,88 @@ class FitLifeViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    private val _legalUrlChecks = MutableStateFlow<Map<String, LegalUrlCheckResult>>(emptyMap())
+    val legalUrlChecks: StateFlow<Map<String, LegalUrlCheckResult>> = _legalUrlChecks.asStateFlow()
+
+    fun clearSavedLegalUrls() {
+        viewModelScope.launch {
+            val cur = userProfile.value
+            repository.saveUserProfile(
+                cur.copy(
+                    githubUsernameOrOrg = "",
+                    githubRepoName = "",
+                    privacyPolicyUrl = "",
+                    termsOfServiceUrl = "",
+                    deleteAccountUrl = "",
+                    deleteDataUrl = ""
+                )
+            )
+            _legalUrlChecks.value = emptyMap()
+            showBanner("Old legal and deletion URLs cleared.")
+        }
+    }
+
+    fun verifyLegalUrlsReachable(urls: Map<String, String>) {
+        viewModelScope.launch {
+            val checkingMap = urls.mapValues { LegalUrlCheckResult(isChecking = true, message = "Checking...") }
+            _legalUrlChecks.value = checkingMap
+            val client = OkHttpClient.Builder()
+                .connectTimeout(8, TimeUnit.SECONDS)
+                .readTimeout(8, TimeUnit.SECONDS)
+                .followRedirects(true)
+                .build()
+            val results = withContext(Dispatchers.IO) {
+                urls.entries.map { (key, url) ->
+                    async {
+                        val trimmed = url.trim()
+                        if (trimmed.isBlank()) {
+                            key to LegalUrlCheckResult(
+                                isChecking = false,
+                                httpCode = null,
+                                isReachable = false,
+                                message = "Not set"
+                            )
+                        } else {
+                            try {
+                                val req = Request.Builder()
+                                    .url(trimmed)
+                                    .get()
+                                    .header("User-Agent", "FitLife-PlayConsole-UrlCheck/1.0")
+                                    .build()
+                                client.newCall(req).execute().use { resp ->
+                                    val ok = resp.code in 200..299
+                                    key to LegalUrlCheckResult(
+                                        isChecking = false,
+                                        httpCode = resp.code,
+                                        isReachable = ok,
+                                        message = if (ok) {
+                                            "HTTP ${resp.code} OK — Ready for Play Console"
+                                        } else {
+                                            "HTTP ${resp.code} — Check GitHub Pages / repo name"
+                                        }
+                                    )
+                                }
+                            } catch (e: Exception) {
+                                key to LegalUrlCheckResult(
+                                    isChecking = false,
+                                    httpCode = null,
+                                    isReachable = false,
+                                    message = "Unreachable: ${e.localizedMessage ?: "Check URL"}"
+                                )
+                            }
+                        }
+                    }
+                }.awaitAll().toMap()
+            }
+            _legalUrlChecks.value = results
+            val allOk = results.values.isNotEmpty() && results.values.all { it.isReachable }
+            showBanner(
+                if (allOk) "All URLs returned HTTP 200 OK and are ready for Google Play Console."
+                else "Some URLs returned 404 or could not be reached. Publish GitHub Pages first."
+            )
+        }
+    }
+
     fun updateGithubLegalUrls(
         githubUsernameOrOrg: String,
         githubRepoName: String,
@@ -1731,13 +1825,29 @@ class FitLifeViewModel(application: Application) : AndroidViewModel(application)
         deleteDataUrl: String
     ) {
         viewModelScope.launch {
-            val cleanUser = sanitizeGithubOwner(githubUsernameOrOrg).ifBlank { "fyzapptech" }
-            val cleanRepo = sanitizeGithubRepo(githubRepoName).ifBlank { "FitLife" }
-            val baseUrl = buildGithubPagesBaseUrl(cleanUser, cleanRepo)
-            val resolvedPrivacy = normalizeGithubPagesUrl(privacyPolicyUrl, "$baseUrl/privacy-policy.html")
-            val resolvedTerms = normalizeGithubPagesUrl(termsOfServiceUrl, "$baseUrl/terms-of-service.html")
-            val resolvedDeleteAccount = normalizeGithubPagesUrl(deleteAccountUrl, "$baseUrl/delete-account.html")
-            val resolvedDeleteData = normalizeGithubPagesUrl(deleteDataUrl, "$baseUrl/delete-data.html")
+            val cleanUser = sanitizeGithubOwner(githubUsernameOrOrg)
+            val cleanRepo = sanitizeGithubRepo(githubRepoName)
+            val baseUrl = if (cleanUser.isNotBlank() && cleanRepo.isNotBlank()) {
+                buildGithubPagesBaseUrl(cleanUser, cleanRepo)
+            } else {
+                ""
+            }
+            val resolvedPrivacy = normalizeGithubPagesUrl(
+                privacyPolicyUrl,
+                if (baseUrl.isNotBlank()) "$baseUrl/privacy-policy.html" else ""
+            )
+            val resolvedTerms = normalizeGithubPagesUrl(
+                termsOfServiceUrl,
+                if (baseUrl.isNotBlank()) "$baseUrl/terms-of-service.html" else ""
+            )
+            val resolvedDeleteAccount = normalizeGithubPagesUrl(
+                deleteAccountUrl,
+                if (baseUrl.isNotBlank()) "$baseUrl/delete-account.html" else ""
+            )
+            val resolvedDeleteData = normalizeGithubPagesUrl(
+                deleteDataUrl,
+                if (baseUrl.isNotBlank()) "$baseUrl/delete-data.html" else ""
+            )
 
             val cur = userProfile.value
             repository.saveUserProfile(
@@ -1750,7 +1860,8 @@ class FitLifeViewModel(application: Application) : AndroidViewModel(application)
                     deleteDataUrl = resolvedDeleteData
                 )
             )
-            showBanner("GitHub Pages Privacy, Terms, Delete Account & Delete Data URLs updated.")
+            _legalUrlChecks.value = emptyMap()
+            showBanner("Privacy, Terms, Delete Account & Delete Data URLs saved.")
         }
     }
 

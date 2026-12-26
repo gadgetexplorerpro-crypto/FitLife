@@ -1,0 +1,3007 @@
+{
+  "category": "glutes",
+  "title": "Glutes",
+  "count": 50,
+  "exercises": [
+    {
+      "id": "glutes_bodyweight_glute_bridge",
+      "name": "Bodyweight Glute Bridge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_b_stance_bodyweight_hip_thrust",
+      "harderVariationId": "glutes_bodyweight_kneeling_squat_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "low-impact",
+        "reps",
+        "silent",
+        "small-space"
+      ]
+    },
+    {
+      "id": "glutes_single_leg_glute_bridge",
+      "name": "Single-Leg Glute Bridge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_single_leg_dumbbell_hip_thrust",
+      "harderVariationId": "glutes_paused_barbell_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "low-impact",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_marching_glute_bridge",
+      "name": "Marching Glute Bridge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_isometric_top_glute_bridge_hold",
+      "harderVariationId": "glutes_plate_loaded_hip_thrust_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "glutes",
+        "home",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_frog_pump_glute_bridge",
+      "name": "Frog Pump Glute Bridge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_dumbbell_weighted_glute_bridge",
+      "harderVariationId": "glutes_isometric_top_glute_bridge_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-burn",
+        "glutes",
+        "home",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_feet_elevated_glute_bridge",
+      "name": "Feet-Elevated Glute Bridge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_barbell_sumo_deadlift",
+      "harderVariationId": "glutes_glute_biased_45_degree_rounded_hyperextension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "deep-rom",
+        "glutes",
+        "home",
+        "intermediate",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_shoulders_elevated_bodyweight_hip_thrust",
+      "name": "Shoulders-Elevated Bodyweight Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_prone_bench_frog_reverse_hyper",
+      "harderVariationId": "glutes_smith_machine_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_single_leg_bodyweight_hip_thrust",
+      "name": "Single-Leg Bodyweight Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_glute_biased_45_degree_rounded_hyperextension",
+      "harderVariationId": "glutes_single_leg_dumbbell_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_b_stance_bodyweight_hip_thrust",
+      "name": "B-Stance Bodyweight Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "glutes_bodyweight_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_isometric_top_glute_bridge_hold",
+      "name": "Isometric Top Glute Bridge Hold",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_frog_pump_glute_bridge",
+      "harderVariationId": "glutes_marching_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "low-impact",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "glutes_quadruped_donkey_kick",
+      "name": "Quadruped Donkey Kick",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "glutes_cable_ankle_strap_glute_kickback",
+      "harderVariationId": "glutes_standing_glute_kickback_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "low-impact",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_straight_leg_quadruped_glute_kickback",
+      "name": "Straight-Leg Quadruped Glute Kickback",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "glutes_standing_glute_kickback_machine",
+      "harderVariationId": "glutes_cable_45_degree_diagonal_glute_kickback",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_quadruped_fire_hydrant_hip_abduction",
+      "name": "Quadruped Fire Hydrant Hip Abduction",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "glutes_forward_lean_seated_hip_abduction_machine",
+      "harderVariationId": "glutes_seated_hip_abduction_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-med",
+        "glutes",
+        "home",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_fire_hydrant_to_donkey_kick_combo",
+      "name": "Fire Hydrant-to-Donkey-Kick Combo",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "glutes_cable_45_degree_diagonal_glute_kickback",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_side_lying_clamshell",
+      "name": "Side-Lying Clamshell",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "glutes_seated_hip_abduction_machine",
+      "harderVariationId": "glutes_side_lying_straight_leg_hip_abduction",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-med",
+        "glutes",
+        "home",
+        "pregnancy-safe",
+        "rehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_side_lying_straight_leg_hip_abduction",
+      "name": "Side-Lying Straight-Leg Hip Abduction",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "glutes_side_lying_clamshell",
+      "harderVariationId": "glutes_standing_hip_abduction_leg_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-med",
+        "glutes",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_standing_hip_abduction_leg_lift",
+      "name": "Standing Hip Abduction Leg Lift",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "glutes_side_lying_straight_leg_hip_abduction",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "glutes",
+        "home",
+        "no-equipment",
+        "office",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_bodyweight_sumo_pulse_squat",
+      "name": "Bodyweight Sumo Pulse Squat",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "glutes_dumbbell_sumo_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "glutes",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_curtsy_reverse_lunge",
+      "name": "Curtsy Reverse Lunge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "glutes_glute_biased_tall_step_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "glute-med",
+        "glutes",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_prone_bench_frog_reverse_hyper",
+      "name": "Prone Bench Frog Reverse Hyper",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_plate_loaded_hip_thrust_machine",
+      "harderVariationId": "glutes_shoulders_elevated_bodyweight_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "lower-back-friendly",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_glute_biased_tall_step_up",
+      "name": "Glute-Biased Tall Step-Up",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "glutes_curtsy_reverse_lunge",
+      "harderVariationId": "glutes_dumbbell_curtsy_lunge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_bodyweight_kneeling_squat_thrust",
+      "name": "Bodyweight Kneeling Squat Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_bodyweight_glute_bridge",
+      "harderVariationId": "glutes_cable_rope_glute_pull_through",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_stability_ball_glute_bridge_squeeze",
+      "name": "Stability Ball Glute Bridge Squeeze",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_smith_machine_hip_thrust",
+      "harderVariationId": "glutes_b_stance_dumbbell_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "silent",
+        "stability"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_hip_thrust",
+      "name": "Dumbbell Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_dumbbell_frog_pump",
+      "harderVariationId": "glutes_dumbbell_weighted_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "hypertrophy",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_weighted_glute_bridge",
+      "name": "Dumbbell Weighted Glute Bridge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_dumbbell_hip_thrust",
+      "harderVariationId": "glutes_frog_pump_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_single_leg_dumbbell_hip_thrust",
+      "name": "Single-Leg Dumbbell Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_single_leg_bodyweight_hip_thrust",
+      "harderVariationId": "glutes_single_leg_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_b_stance_dumbbell_hip_thrust",
+      "name": "B-Stance Dumbbell Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.7,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_stability_ball_glute_bridge_squeeze",
+      "harderVariationId": "glutes_barbell_glute_bridge_on_floor",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "home",
+        "hypertrophy",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_glute_biased_step_up",
+      "name": "Dumbbell Glute-Biased Step-Up",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "glutes_dumbbell_deficit_reverse_lunge",
+      "harderVariationId": "glutes_dumbbell_glute_focused_bulgarian_split_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_curtsy_lunge",
+      "name": "Dumbbell Curtsy Lunge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "glutes_glute_biased_tall_step_up",
+      "harderVariationId": "glutes_dumbbell_deficit_reverse_lunge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glute-med",
+        "glutes",
+        "home",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_sumo_squat",
+      "name": "Dumbbell Sumo Squat",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "glutes_bodyweight_sumo_pulse_squat",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "adductors",
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_deficit_reverse_lunge",
+      "name": "Dumbbell Deficit Reverse Lunge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "glutes_dumbbell_curtsy_lunge",
+      "harderVariationId": "glutes_dumbbell_glute_biased_step_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "deep-stretch",
+        "glutes",
+        "home",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_frog_pump",
+      "name": "Dumbbell Frog Pump",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_cable_rope_glute_pull_through",
+      "harderVariationId": "glutes_dumbbell_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "glutes_dumbbell_glute_focused_bulgarian_split_squat",
+      "name": "Dumbbell Glute-Focused Bulgarian Split Squat",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "glutes_dumbbell_glute_biased_step_up",
+      "harderVariationId": "glutes_smith_machine_glute_biased_step_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "home",
+        "hypertrophy",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_barbell_hip_thrust",
+      "name": "Barbell Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_barbell_glute_bridge_on_floor",
+      "harderVariationId": "glutes_barbell_kas_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "compound",
+        "glutes",
+        "gym",
+        "hypertrophy",
+        "intermediate",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "glutes_barbell_glute_bridge_on_floor",
+      "name": "Barbell Glute Bridge on Floor",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_b_stance_dumbbell_hip_thrust",
+      "harderVariationId": "glutes_barbell_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "gym",
+        "intermediate",
+        "lockout",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "glutes_paused_barbell_hip_thrust",
+      "name": "Paused Barbell Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.9,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_single_leg_glute_bridge",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-3-1",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "glutes",
+        "gym",
+        "peak-contraction",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "glutes_barbell_sumo_deadlift",
+      "name": "Barbell Sumo Deadlift",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_barbell_kneeling_squat",
+      "harderVariationId": "glutes_feet_elevated_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "gym",
+        "intermediate",
+        "powerlifting",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_barbell_kas_glute_bridge",
+      "name": "Barbell Kas Glute Bridge",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_barbell_hip_thrust",
+      "harderVariationId": "glutes_barbell_kneeling_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "gym",
+        "hypertrophy",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_barbell_kneeling_squat",
+      "name": "Barbell Kneeling Squat",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_barbell_kas_glute_bridge",
+      "harderVariationId": "glutes_barbell_sumo_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "gym",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_smith_machine_hip_thrust",
+      "name": "Smith Machine Hip Thrust",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_shoulders_elevated_bodyweight_hip_thrust",
+      "harderVariationId": "glutes_stability_ball_glute_bridge_squeeze",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "glutes",
+        "gym",
+        "hypertrophy",
+        "reps",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "glutes_smith_machine_glute_biased_step_up",
+      "name": "Smith Machine Glute-Biased Step-Up",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "glutes_dumbbell_glute_focused_bulgarian_split_squat",
+      "harderVariationId": "glutes_smith_machine_single_leg_split_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "gym",
+        "intermediate",
+        "reps",
+        "smith-machine",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "glutes_smith_machine_single_leg_split_squat",
+      "name": "Smith Machine Single-Leg Split Squat",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.1,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "glutes_smith_machine_glute_biased_step_up",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "gym",
+        "intermediate",
+        "reps",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "glutes_cable_rope_glute_pull_through",
+      "name": "Cable Rope Glute Pull-Through",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_bodyweight_kneeling_squat_thrust",
+      "harderVariationId": "glutes_dumbbell_frog_pump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cable",
+        "glutes",
+        "gym",
+        "posterior-chain",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_cable_ankle_strap_glute_kickback",
+      "name": "Cable Ankle-Strap Glute Kickback",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "glutes_quadruped_donkey_kick",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cable",
+        "glutes",
+        "gym",
+        "isolation",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_cable_45_degree_diagonal_glute_kickback",
+      "name": "Cable 45-Degree Diagonal Glute Kickback",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.3,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "glutes_straight_leg_quadruped_glute_kickback",
+      "harderVariationId": "glutes_fire_hydrant_to_donkey_kick_combo",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "cable",
+        "glute-med",
+        "glutes",
+        "gym",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_cable_standing_hip_abduction",
+      "name": "Cable Standing Hip Abduction",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "glutes_forward_lean_seated_hip_abduction_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cable",
+        "glute-med",
+        "glutes",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_seated_hip_abduction_machine",
+      "name": "Seated Hip Abduction Machine",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "glutes_quadruped_fire_hydrant_hip_abduction",
+      "harderVariationId": "glutes_side_lying_clamshell",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "glute-med",
+        "glutes",
+        "gym",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_forward_lean_seated_hip_abduction_machine",
+      "name": "Forward-Lean Seated Hip Abduction Machine",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "glutes_cable_standing_hip_abduction",
+      "harderVariationId": "glutes_quadruped_fire_hydrant_hip_abduction",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "glutes",
+        "gym",
+        "machine",
+        "reps",
+        "upper-glutes"
+      ]
+    },
+    {
+      "id": "glutes_standing_glute_kickback_machine",
+      "name": "Standing Glute Kickback Machine",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "glutes_quadruped_donkey_kick",
+      "harderVariationId": "glutes_straight_leg_quadruped_glute_kickback",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "glutes",
+        "gym",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_plate_loaded_hip_thrust_machine",
+      "name": "Plate-Loaded Hip Thrust Machine",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_marching_glute_bridge",
+      "harderVariationId": "glutes_prone_bench_frog_reverse_hyper",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "glutes",
+        "gym",
+        "hypertrophy",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "glutes_glute_biased_45_degree_rounded_hyperextension",
+      "name": "Glute-Biased 45-Degree Rounded Hyperextension",
+      "aliases": [],
+      "category": "glutes",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "glutes_feet_elevated_glute_bridge",
+      "harderVariationId": "glutes_single_leg_bodyweight_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glutes",
+        "gym",
+        "hypertrophy",
+        "intermediate",
+        "reps"
+      ]
+    }
+  ]
+}

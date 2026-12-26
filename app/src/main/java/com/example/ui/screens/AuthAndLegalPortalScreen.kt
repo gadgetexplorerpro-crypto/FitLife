@@ -1,6 +1,10 @@
 package com.example.ui.screens
 
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Spring
@@ -33,6 +37,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.ContentScale
@@ -44,18 +49,20 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.credentials.CredentialManager
+import coil.compose.AsyncImage
+import coil.request.ImageRequest
 import com.example.R
 import com.example.auth.attemptAutoSignIn
 import com.example.auth.onGoogleSignInClicked
 import com.example.data.local.UserProfileEntity
-import com.example.ui.theme.CoralTertiary
-import com.example.ui.theme.GoogleBlue
-import com.example.ui.theme.GoogleGreen
-import com.example.ui.theme.GoogleRed
-import com.example.ui.theme.GoogleYellow
+import com.example.ui.components.FitLifeCard
+import com.example.ui.components.SingleLineButtonText
+import com.example.ui.theme.*
 import com.example.viewmodel.FitLifeViewModel
+import kotlinx.coroutines.delay
 
 enum class LegalDocumentPage {
     NONE,
@@ -128,7 +135,7 @@ fun AuthAndLegalPortalScreen(
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    val credentialManager = remember(context) { CredentialManager.create(context) }
+    var credentialManager by remember(context) { mutableStateOf<CredentialManager?>(null) }
 
     val profile by viewModel.userProfile.collectAsState()
     val bannerMessage by viewModel.statusBannerMessage.collectAsState()
@@ -169,12 +176,14 @@ fun AuthAndLegalPortalScreen(
     var isGoogleLoading by remember { mutableStateOf(false) }
     var errorMessage by remember { mutableStateOf<String?>(null) }
 
-    // Attempt silent Google auto sign-in on startup if user was previously authorized
+    // Wait for initial window surface sync before creating CredentialManager and checking existing Firebase auth session
     LaunchedEffect(Unit) {
+        delay(300L)
+        val cm = credentialManager ?: CredentialManager.create(context).also { credentialManager = it }
         if (!profile.isLoggedIn && onCloseLegalOverlay == null) {
             attemptAutoSignIn(
                 context = context,
-                credentialManager = credentialManager,
+                credentialManager = cm,
                 onAuthSuccess = { firebaseUser ->
                     viewModel.completeGoogleSignIn(
                         uid = firebaseUser.uid,
@@ -190,57 +199,35 @@ fun AuthAndLegalPortalScreen(
         }
     }
 
-    val primaryGlow = MaterialTheme.colorScheme.primary
-    val secondaryGlow = MaterialTheme.colorScheme.secondary
-    val bgTop = MaterialTheme.colorScheme.background
-    val bgBottom = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f)
+    val responsive = LocalFitLifeResponsive.current
 
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Brush.verticalGradient(listOf(bgTop, bgBottom, bgTop)))
-            .drawBehind {
-                drawCircle(
-                    brush = Brush.radialGradient(
-                        colors = listOf(primaryGlow.copy(alpha = 0.16f), primaryGlow.copy(alpha = 0f)),
-                        center = Offset(size.width * 0.85f, size.height * 0.12f),
-                        radius = size.width * 0.7f
-                    ),
-                    center = Offset(size.width * 0.85f, size.height * 0.12f),
-                    radius = size.width * 0.7f
-                )
-                drawCircle(
-                    brush = Brush.radialGradient(
-                        colors = listOf(secondaryGlow.copy(alpha = 0.12f), secondaryGlow.copy(alpha = 0f)),
-                        center = Offset(size.width * 0.15f, size.height * 0.85f),
-                        radius = size.width * 0.65f
-                    ),
-                    center = Offset(size.width * 0.15f, size.height * 0.85f),
-                    radius = size.width * 0.65f
-                )
-            }
+            .fitLifeAtmosphereBackground()
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = 24.dp, vertical = 20.dp)
+                .padding(horizontal = responsive.screenPadding, vertical = 16.dp)
                 .widthIn(max = 520.dp)
                 .align(Alignment.TopCenter),
             horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(20.dp)
+            verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
             bannerMessage?.let { msg ->
                 Surface(
-                    color = MaterialTheme.colorScheme.secondaryContainer,
+                    color = FitLifeTheme.colors.surfaceRaised,
                     shape = RoundedCornerShape(16.dp),
+                    border = BorderStroke(0.65.dp, FitLifeTheme.colors.border),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 14.dp, vertical = 10.dp),
+                            .padding(horizontal = 14.dp, vertical = 8.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
@@ -248,66 +235,83 @@ fun AuthAndLegalPortalScreen(
                             msg,
                             style = MaterialTheme.typography.bodySmall,
                             fontWeight = FontWeight.SemiBold,
+                            color = MaterialTheme.colorScheme.onSurface,
                             modifier = Modifier.weight(1f)
                         )
-                        TextButton(onClick = { viewModel.clearBanner() }) {
-                            Text("Dismiss")
+                        TextButton(
+                            onClick = { viewModel.clearBanner() },
+                            modifier = Modifier.heightIn(min = 44.dp)
+                        ) {
+                            SingleLineButtonText("Dismiss")
                         }
                     }
                 }
             }
 
-            Spacer(modifier = Modifier.height(8.dp))
+            Spacer(modifier = Modifier.height(4.dp))
 
             // Clean Luxury Brand Header
-            Surface(
-                shape = CircleShape,
-                tonalElevation = 6.dp,
-                shadowElevation = 8.dp,
-                color = MaterialTheme.colorScheme.surface,
-                modifier = Modifier.size(72.dp)
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Image(
-                        painter = painterResource(id = R.drawable.img_fitlife_logo_1796412850443),
-                        contentDescription = "FitLife Emblem",
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .clip(CircleShape),
-                        contentScale = ContentScale.Crop
+                Surface(
+                    shape = RoundedCornerShape(20.dp),
+                    shadowElevation = 6.dp,
+                    color = FitSurfaceLight,
+                    border = BorderStroke(0.65.dp, FitLifeTheme.colors.border),
+                    modifier = Modifier.size(68.dp)
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        AsyncImage(
+                            model = ImageRequest.Builder(context)
+                                .data(R.drawable.img_fitlife_brand_logo)
+                                .size(192)
+                                .crossfade(false)
+                                .build(),
+                            contentDescription = "FitLife Logo",
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(6.dp),
+                            contentScale = ContentScale.Fit
+                        )
+                    }
+                }
+
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Text(
+                        "FitLife",
+                        style = MaterialTheme.typography.displaySmall,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = MaterialTheme.colorScheme.onBackground
+                    )
+                    Text(
+                        "Eat Better. Move Better. Live Better.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = FitLifeTheme.colors.accentForText,
+                        fontWeight = FontWeight.SemiBold,
+                        textAlign = TextAlign.Center
                     )
                 }
             }
 
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(6.dp)
-            ) {
-                Text(
-                    "FitLife",
-                    style = MaterialTheme.typography.displaySmall,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onBackground
-                )
-                Text(
-                    "Eat Better. Move Better. Live Better.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.primary,
-                    fontWeight = FontWeight.Medium,
-                    textAlign = TextAlign.Center
-                )
-            }
-
-            // Atmospheric Editorial Hero Frame
+            // Atmospheric Hero Banner with High-Contrast Scrim
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(152.dp)
-                    .clip(RoundedCornerShape(28.dp))
+                    .height(148.dp)
+                    .clip(RoundedCornerShape(24.dp))
             ) {
-                Image(
-                    painter = painterResource(id = R.drawable.img_hero_wellness_1796412854343),
-                    contentDescription = "FitLife Wellness Journey",
+                AsyncImage(
+                    model = ImageRequest.Builder(context)
+                        .data(R.drawable.img_hero_wellness_1796412854343)
+                        .size(960, 540)
+                        .crossfade(false)
+                        .build(),
+                    contentDescription = "FitLife Wellness Sanctuary",
                     modifier = Modifier.fillMaxSize(),
                     contentScale = ContentScale.Crop
                 )
@@ -317,9 +321,9 @@ fun AuthAndLegalPortalScreen(
                         .background(
                             Brush.verticalGradient(
                                 listOf(
-                                    MaterialTheme.colorScheme.background.copy(alpha = 0.05f),
-                                    MaterialTheme.colorScheme.background.copy(alpha = 0.35f),
-                                    MaterialTheme.colorScheme.background.copy(alpha = 0.88f)
+                                    Color.Transparent,
+                                    FitBgDark.copy(alpha = 0.35f),
+                                    FitBgDark.copy(alpha = 0.88f)
                                 )
                             )
                         )
@@ -334,75 +338,80 @@ fun AuthAndLegalPortalScreen(
                         "Your Daily Health Sanctuary",
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.onBackground
+                        color = FitTextPrimaryDark
                     )
                     Text(
-                        "Nutrition, training & recovery synced cleanly.",
+                        "Workouts, nutrition & daily habits synced cleanly.",
                         style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                        color = FitTextSecondaryDark
                     )
                 }
             }
 
-            // Primary Focused Google Auth Card
-            Surface(
-                shape = RoundedCornerShape(28.dp),
-                tonalElevation = 4.dp,
-                shadowElevation = 2.dp,
-                color = MaterialTheme.colorScheme.surface.copy(alpha = 0.96f),
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.45f)),
+            // Primary Focused Auth Card (High Contrast, Single Legal Consent Block)
+            FitLifeCard(
+                raised = true,
+                contentPadding = PaddingValues(24.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Column(
-                    modifier = Modifier.padding(22.dp),
+                    modifier = Modifier.fillMaxWidth(),
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
-                    Text(
-                        "Welcome to FitLife",
-                        style = MaterialTheme.typography.headlineSmall,
-                        fontWeight = FontWeight.Bold,
-                        textAlign = TextAlign.Center
-                    )
-                    Text(
-                        "Sign in once with Google for instant cloud backup across devices.",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        textAlign = TextAlign.Center
-                    )
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(
+                            text = "Welcome to FitLife",
+                            style = MaterialTheme.typography.headlineSmall,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSurface,
+                            textAlign = TextAlign.Center
+                        )
+                        Text(
+                            text = "Sign in with Google for seamless cloud backup across all your devices.",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center
+                        )
+                    }
 
                     errorMessage?.let { err ->
                         Surface(
-                            color = MaterialTheme.colorScheme.errorContainer,
+                            color = FitLifeTheme.colors.error.copy(alpha = 0.14f),
+                            border = BorderStroke(0.65.dp, FitLifeTheme.colors.error.copy(alpha = 0.45f)),
                             shape = RoundedCornerShape(14.dp),
                             modifier = Modifier.fillMaxWidth()
                         ) {
                             Text(
                                 err,
-                                color = MaterialTheme.colorScheme.onErrorContainer,
+                                color = FitLifeTheme.colors.error,
                                 style = MaterialTheme.typography.bodySmall,
                                 modifier = Modifier.padding(12.dp)
                             )
                         }
                     }
 
-                    // Premium Google Auth Button
+                    // Primary Google Auth Button (54dp height, single-row, crisp contrast)
                     Button(
                         onClick = {
                             if (!acceptedLegal) {
-                                errorMessage = "Please agree to the Privacy Policy and Terms of Service below before continuing."
+                                errorMessage = "Please agree to the Privacy Policy and Terms of Service before continuing."
                                 return@Button
                             }
                             errorMessage = null
                             isGoogleLoading = true
+                            val cm = credentialManager ?: CredentialManager.create(context).also { credentialManager = it }
                             onGoogleSignInClicked(
                                 context = context,
-                                credentialManager = credentialManager,
-                                onAuthSuccess = { firebaseUser ->
+                                credentialManager = cm,
+                                onAuthSuccess = { firebaseUser, resolvedGoogleName ->
                                     isGoogleLoading = false
                                     viewModel.completeGoogleSignIn(
                                         uid = firebaseUser.uid,
-                                        displayName = firebaseUser.displayName,
+                                        displayName = resolvedGoogleName ?: firebaseUser.displayName,
                                         email = firebaseUser.email,
                                         acceptedTermsAndPrivacy = acceptedLegal,
                                         onError = { errorMessage = it }
@@ -421,85 +430,153 @@ fun AuthAndLegalPortalScreen(
                         enabled = !isGoogleLoading,
                         shape = RoundedCornerShape(18.dp),
                         colors = ButtonDefaults.buttonColors(
-                            containerColor = MaterialTheme.colorScheme.primary,
-                            contentColor = MaterialTheme.colorScheme.onPrimary
+                            containerColor = FitLifeTheme.colors.accent,
+                            contentColor = FitLifeTheme.colors.onAccent
                         ),
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(56.dp)
+                            .height(54.dp)
                             .testTag("google_sign_in_button")
                     ) {
-                        if (isGoogleLoading) {
-                            CircularProgressIndicator(
-                                modifier = Modifier.size(22.dp),
-                                color = MaterialTheme.colorScheme.onPrimary,
-                                strokeWidth = 2.5.dp
-                            )
-                            Spacer(Modifier.width(12.dp))
-                            Text(
-                                "Signing in with Google...",
-                                style = MaterialTheme.typography.titleMedium,
-                                fontWeight = FontWeight.SemiBold
-                            )
-                        } else {
-                            Surface(
-                                shape = CircleShape,
-                                color = MaterialTheme.colorScheme.surface,
-                                modifier = Modifier.size(30.dp)
-                            ) {
-                                Box(contentAlignment = Alignment.Center) {
-                                    GoogleGEmblem()
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.Center
+                        ) {
+                            if (isGoogleLoading) {
+                                CircularProgressIndicator(
+                                    modifier = Modifier.size(20.dp),
+                                    color = FitLifeTheme.colors.onAccent,
+                                    strokeWidth = 2.5.dp
+                                )
+                                Spacer(Modifier.width(12.dp))
+                                SingleLineButtonText(
+                                    text = "Signing in...",
+                                    style = MaterialTheme.typography.titleMedium
+                                )
+                            } else {
+                                Surface(
+                                    shape = CircleShape,
+                                    color = FitSurfaceLight,
+                                    modifier = Modifier.size(28.dp)
+                                ) {
+                                    Box(contentAlignment = Alignment.Center) {
+                                        GoogleGEmblem(modifier = Modifier.size(18.dp))
+                                    }
                                 }
+                                Spacer(Modifier.width(12.dp))
+                                SingleLineButtonText(
+                                    text = "Continue with Google",
+                                    style = MaterialTheme.typography.titleMedium
+                                )
                             }
-                            Spacer(Modifier.width(12.dp))
-                            Text(
-                                "Continue with Google",
-                                style = MaterialTheme.typography.titleMedium,
-                                fontWeight = FontWeight.SemiBold
-                            )
                         }
                     }
 
-                    // Subtle Consent Checkbox
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        modifier = Modifier.fillMaxWidth()
+                    // Single Clean Consent Checkbox + Single Non-Duplicated Legal Link Row
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(2.dp)
                     ) {
-                        Checkbox(
-                            checked = acceptedLegal,
-                            onCheckedChange = { acceptedLegal = it },
-                            modifier = Modifier.testTag("login_accept_legal_checkbox")
-                        )
-                        Text(
-                            "I agree to the Privacy Policy & Terms of Service",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(12.dp))
+                                .clickable { acceptedLegal = !acceptedLegal }
+                                .padding(vertical = 2.dp)
+                        ) {
+                            Checkbox(
+                                checked = acceptedLegal,
+                                onCheckedChange = { acceptedLegal = it },
+                                colors = CheckboxDefaults.colors(
+                                    checkedColor = FitLifeTheme.colors.accent,
+                                    checkmarkColor = FitLifeTheme.colors.onAccent
+                                ),
+                                modifier = Modifier.testTag("login_accept_legal_checkbox")
+                            )
+                            Text(
+                                text = "I agree to FitLife's Privacy Policy and Terms of Service.",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+
+                        Row(
+                            horizontalArrangement = Arrangement.Center,
+                            verticalAlignment = Alignment.CenterVertically,
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            TextButton(
+                                onClick = { activeLegalPage = LegalDocumentPage.PRIVACY_POLICY },
+                                modifier = Modifier
+                                    .heightIn(min = 44.dp)
+                                    .testTag("login_privacy_page_button")
+                            ) {
+                                Text(
+                                    text = "Privacy Policy",
+                                    style = MaterialTheme.typography.labelLarge,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = FitLifeTheme.colors.accentForText,
+                                    maxLines = 1,
+                                    softWrap = false
+                                )
+                            }
+                            Text(
+                                text = "•",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                            TextButton(
+                                onClick = { activeLegalPage = LegalDocumentPage.TERMS_OF_SERVICE },
+                                modifier = Modifier
+                                    .heightIn(min = 44.dp)
+                                    .testTag("login_terms_page_button")
+                            ) {
+                                Text(
+                                    text = "Terms of Service",
+                                    style = MaterialTheme.typography.labelLarge,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = FitLifeTheme.colors.accentForText,
+                                    maxLines = 1,
+                                    softWrap = false
+                                )
+                            }
+                        }
                     }
 
-                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.45f))
+                    HorizontalDivider(color = FitLifeTheme.colors.border)
 
-                    // Discreet toggle for Local / Sample Sign-In (keeps main view calm and spacious)
+                    // Discreet Toggle for Email / Sample / Offline Sign-In
                     TextButton(
                         onClick = {
                             showOtherSignInOptions = !showOtherSignInOptions
                             errorMessage = null
                         },
                         modifier = Modifier
-                            .minimumInteractiveComponentSize()
+                            .heightIn(min = 44.dp)
                             .testTag("toggle_other_signin_options")
                     ) {
-                        Text(
-                            if (showOtherSignInOptions) "Hide email & sample options" else "Use email or sample account",
-                            style = MaterialTheme.typography.labelLarge,
-                            fontWeight = FontWeight.SemiBold
-                        )
-                        Spacer(Modifier.width(4.dp))
-                        Icon(
-                            if (showOtherSignInOptions) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
-                            contentDescription = null,
-                            modifier = Modifier.size(18.dp)
-                        )
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            Text(
+                                text = if (showOtherSignInOptions) "Hide email & offline options" else "More sign-in options",
+                                style = MaterialTheme.typography.labelLarge,
+                                fontWeight = FontWeight.SemiBold,
+                                color = FitLifeTheme.colors.accentForText,
+                                maxLines = 1,
+                                softWrap = false
+                            )
+                            Icon(
+                                imageVector = if (showOtherSignInOptions) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
+                                contentDescription = null,
+                                tint = FitLifeTheme.colors.accentForText,
+                                modifier = Modifier.size(18.dp)
+                            )
+                        }
                     }
 
                     AnimatedVisibility(
@@ -521,7 +598,7 @@ fun AuthAndLegalPortalScreen(
                                         isSignUpMode = false
                                         errorMessage = null
                                     },
-                                    label = { Text("Email Login") },
+                                    label = { SingleLineButtonText("Email Login") },
                                     modifier = Modifier
                                         .weight(1f)
                                         .testTag("auth_mode_login_chip")
@@ -532,7 +609,7 @@ fun AuthAndLegalPortalScreen(
                                         isSignUpMode = true
                                         errorMessage = null
                                     },
-                                    label = { Text("Create Account") },
+                                    label = { SingleLineButtonText("Create Account") },
                                     modifier = Modifier
                                         .weight(1f)
                                         .testTag("auth_mode_signup_chip")
@@ -545,7 +622,7 @@ fun AuthAndLegalPortalScreen(
                                     onValueChange = { nameInput = it },
                                     label = { Text("Full Name") },
                                     singleLine = true,
-                                    shape = RoundedCornerShape(14.dp),
+                                    shape = RoundedCornerShape(16.dp),
                                     modifier = Modifier
                                         .fillMaxWidth()
                                         .testTag("login_name_input")
@@ -557,7 +634,7 @@ fun AuthAndLegalPortalScreen(
                                 onValueChange = { emailInput = it },
                                 label = { Text("Email Address") },
                                 singleLine = true,
-                                shape = RoundedCornerShape(14.dp),
+                                shape = RoundedCornerShape(16.dp),
                                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
                                 modifier = Modifier
                                     .fillMaxWidth()
@@ -569,9 +646,12 @@ fun AuthAndLegalPortalScreen(
                                 onValueChange = { passwordInput = it },
                                 label = { Text("Password (6+ chars)") },
                                 singleLine = true,
-                                shape = RoundedCornerShape(14.dp),
+                                shape = RoundedCornerShape(16.dp),
                                 trailingIcon = {
-                                    IconButton(onClick = { passwordVisible = !passwordVisible }) {
+                                    IconButton(
+                                        onClick = { passwordVisible = !passwordVisible },
+                                        modifier = Modifier.size(48.dp)
+                                    ) {
                                         Icon(
                                             if (passwordVisible) Icons.Default.VisibilityOff else Icons.Default.Visibility,
                                             contentDescription = "Toggle password visibility"
@@ -597,13 +677,13 @@ fun AuthAndLegalPortalScreen(
                                         onError = { errorMessage = it }
                                     )
                                 },
-                                shape = RoundedCornerShape(14.dp),
+                                shape = RoundedCornerShape(16.dp),
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .height(48.dp)
+                                    .heightIn(min = 48.dp)
                                     .testTag("login_submit_button")
                             ) {
-                                Text(if (isSignUpMode) "Create Local Account" else "Sign In with Email")
+                                SingleLineButtonText(if (isSignUpMode) "Create Local Account" else "Sign In with Email")
                             }
 
                             Row(
@@ -618,13 +698,14 @@ fun AuthAndLegalPortalScreen(
                                             onError = { errorMessage = it }
                                         )
                                     },
-                                    shape = RoundedCornerShape(14.dp),
+                                    shape = RoundedCornerShape(16.dp),
+                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                                     modifier = Modifier
                                         .weight(1f)
-                                        .height(48.dp)
+                                        .heightIn(min = 44.dp)
                                         .testTag("login_sample_button")
                                 ) {
-                                    Text("Sample Login")
+                                    SingleLineButtonText("Sample Login")
                                 }
                                 OutlinedButton(
                                     onClick = {
@@ -634,55 +715,18 @@ fun AuthAndLegalPortalScreen(
                                             onError = { errorMessage = it }
                                         )
                                     },
-                                    shape = RoundedCornerShape(14.dp),
+                                    shape = RoundedCornerShape(16.dp),
+                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                                     modifier = Modifier
                                         .weight(1f)
-                                        .height(48.dp)
+                                        .heightIn(min = 44.dp)
                                         .testTag("login_guest_button")
                                 ) {
-                                    Text("Offline Mode")
+                                    SingleLineButtonText("Offline Mode")
                                 }
                             }
                         }
                     }
-                }
-            }
-
-            // Minimal Legal Footer (Privacy Policy & Terms of Service only)
-            Row(
-                horizontalArrangement = Arrangement.Center,
-                verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                TextButton(
-                    onClick = { activeLegalPage = LegalDocumentPage.PRIVACY_POLICY },
-                    modifier = Modifier
-                        .minimumInteractiveComponentSize()
-                        .testTag("login_privacy_page_button")
-                ) {
-                    Text(
-                        "Privacy Policy",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                }
-                Text(
-                    "•",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.padding(horizontal = 4.dp)
-                )
-                TextButton(
-                    onClick = { activeLegalPage = LegalDocumentPage.TERMS_OF_SERVICE },
-                    modifier = Modifier
-                        .minimumInteractiveComponentSize()
-                        .testTag("login_terms_page_button")
-                ) {
-                    Text(
-                        "Terms of Service",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.primary
-                    )
                 }
             }
         }
@@ -795,16 +839,6 @@ fun LegalAndDeletionDocumentScreen(
                 }
             }
 
-            if (showDeletionTabs) {
-                item {
-                    PlayConsoleUrlAndHostingCard(
-                        page = page,
-                        profile = profile,
-                        viewModel = viewModel
-                    )
-                }
-            }
-
             // Document Content based on active page
             when (page) {
                 LegalDocumentPage.PRIVACY_POLICY -> {
@@ -822,7 +856,7 @@ fun LegalAndDeletionDocumentScreen(
                                 Text("4. Data Sharing, Selling & Advertising", fontWeight = FontWeight.Bold)
                                 Text("FitLife does not sell, rent, trade, or share your personal health or fitness data with third-party advertisers or data brokers.")
                                 Text("5. Your Data Deletion & Account Deletion Rights", fontWeight = FontWeight.Bold)
-                                Text("You have full control in Profile & Settings to export your data as JSON, wipe all logged health/activity data while keeping your profile (Delete Data), or permanently erase your account and all local & cloud data (Delete Account).")
+                                Text("You have full control in Profile & Settings to export your activity and nutrition reports, clear all logged health and activity history while keeping your profile (Delete Data), or permanently erase your account and all local and cloud records (Delete Account).")
                             }
                         }
                     }
@@ -839,7 +873,7 @@ fun LegalAndDeletionDocumentScreen(
                                 Text("2. Intermittent Fasting & Exercise Safety", fontWeight = FontWeight.Bold)
                                 Text("Intermittent fasting is not appropriate for minors, pregnant or breastfeeding individuals, people with a history of eating disorders, or individuals with diabetes or medical conditions without medical supervision. Stop any fast or workout immediately if you feel dizzy, faint, or unwell.")
                                 Text("3. User Account & Data Responsibility", fontWeight = FontWeight.Bold)
-                                Text("FitLife operates offline-first and optionally syncs with your Google Account when signed in. You can export JSON backups or delete your data anytime from Profile & Settings.")
+                                Text("FitLife operates offline-first and optionally syncs with your Google Account when signed in. You can export reports or delete your data anytime from Profile & Settings.")
                                 Text("4. Subscriptions & Google Play Billing", fontWeight = FontWeight.Bold)
                                 Text("Core tracking, 1,000+ recipes, workouts, and calculators are provided free and work offline. Optional FitLife Pro subscriptions are billed and managed through Google Play Billing and can be canceled anytime in your Google Play Store subscription settings.")
                             }
@@ -882,7 +916,7 @@ fun LegalAndDeletionDocumentScreen(
                                 Text("Delete Account & All Data Permanently", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                                 Text("How Account Deletion Works:")
                                 Text(
-                                    "Tap the red button below to immediately and irreversibly wipe your FitLife account profile, credentials, synced cloud profile & daily logs, and all 21 local health, nutrition, workout, weight, body measurement, fasting, water, sleep, and habit tables."
+                                    "Tap the red button below to immediately and irreversibly erase your FitLife account profile, credentials, synced cloud profile and daily logs, and all saved health, nutrition, workout, weight, body measurement, fasting, water, sleep, and habit records."
                                 )
 
                                 Button(
@@ -902,6 +936,26 @@ fun LegalAndDeletionDocumentScreen(
                 }
 
                 LegalDocumentPage.NONE -> {}
+            }
+
+            if (showDeletionTabs) {
+                item {
+                    GithubPlayConsoleUrlsCard(
+                        profile = profile,
+                        activePage = page,
+                        onSaveUrls = { owner, repo, privacy, terms, deleteAcc, deleteData ->
+                            viewModel.updateGithubLegalUrls(
+                                githubUsernameOrOrg = owner,
+                                githubRepoName = repo,
+                                privacyPolicyUrl = privacy,
+                                termsOfServiceUrl = terms,
+                                deleteAccountUrl = deleteAcc,
+                                deleteDataUrl = deleteData
+                            )
+                        },
+                        onShowBanner = { msg -> viewModel.showBanner(msg) }
+                    )
+                }
             }
         }
     }
@@ -957,202 +1011,192 @@ fun LegalAndDeletionDocumentScreen(
 }
 
 @Composable
-private fun PlayConsoleUrlAndHostingCard(
-    page: LegalDocumentPage,
+private fun GithubPlayConsoleUrlsCard(
     profile: UserProfileEntity,
-    viewModel: FitLifeViewModel
+    activePage: LegalDocumentPage,
+    onSaveUrls: (
+        owner: String,
+        repo: String,
+        privacy: String,
+        terms: String,
+        deleteAccount: String,
+        deleteData: String
+    ) -> Unit,
+    onShowBanner: (String) -> Unit
 ) {
     val context = LocalContext.current
-    var expanded by remember { mutableStateOf(false) }
-    var githubUserInput by remember(profile.githubUsernameOrOrg) {
-        mutableStateOf(
-            if (profile.githubUsernameOrOrg == "fitlife-official") "" else profile.githubUsernameOrOrg
-        )
-    }
-    var githubRepoInput by remember(profile.githubRepoName) {
-        mutableStateOf(
-            if (profile.githubRepoName == "fitlife-legal") "FitLife" else profile.githubRepoName
-        )
-    }
+    var showEditor by remember { mutableStateOf(false) }
+    var ownerInput by remember(profile.githubUsernameOrOrg) { mutableStateOf(profile.githubUsernameOrOrg.ifBlank { "fyzapptech" }) }
+    var repoInput by remember(profile.githubRepoName) { mutableStateOf(profile.githubRepoName.ifBlank { "FitLife" }) }
 
-    val cleanUser = githubUserInput.trim().removePrefix("@").lowercase()
-    val cleanRepo = githubRepoInput.trim().removeSuffix(".git")
-    val hasValidUserAndRepo = cleanUser.isNotBlank() && cleanRepo.isNotBlank()
-    val baseUrl = if (hasValidUserAndRepo) {
-        "https://$cleanUser.github.io/$cleanRepo"
+    val cleanOwner = ownerInput.trim()
+        .removePrefix("https://")
+        .removePrefix("http://")
+        .removePrefix("www.")
+        .removePrefix("github.com/")
+        .substringBefore(".github.io")
+        .substringBefore("/")
+        .removePrefix("@")
+        .lowercase()
+        .ifBlank { "fyzapptech" }
+    val cleanRepo = repoInput.trim()
+        .removePrefix("https://")
+        .removePrefix("http://")
+        .removePrefix("www.")
+        .removePrefix("github.com/")
+        .trim('/')
+        .removeSuffix(".git")
+        .let { if (it.contains("/")) it.substringAfterLast("/") else it }
+        .ifBlank { "FitLife" }
+    val previewBase = if (cleanRepo.equals("$cleanOwner.github.io", ignoreCase = true)) {
+        "https://$cleanOwner.github.io"
     } else {
-        "https://<your-github-username>.github.io/<your-repo-name>"
+        "https://$cleanOwner.github.io/$cleanRepo"
     }
 
-    val privacyUrl = "$baseUrl/privacy-policy.html"
-    val termsUrl = "$baseUrl/terms-of-service.html"
-    val deleteAccountUrl = "$baseUrl/delete-account.html"
-    val deleteDataUrl = "$baseUrl/delete-data.html"
+    val deleteAccountUrl = profile.deleteAccountUrl.ifBlank { "$previewBase/delete-account.html" }
+    val deleteDataUrl = profile.deleteDataUrl.ifBlank { "$previewBase/delete-data.html" }
+    val privacyUrl = profile.privacyPolicyUrl.ifBlank { "$previewBase/privacy-policy.html" }
+    val termsUrl = profile.termsOfServiceUrl.ifBlank { "$previewBase/terms-of-service.html" }
 
-    val activeFileName = when (page) {
-        LegalDocumentPage.PRIVACY_POLICY -> "privacy-policy.html"
-        LegalDocumentPage.TERMS_OF_SERVICE -> "terms-of-service.html"
-        LegalDocumentPage.DELETE_ACCOUNT -> "delete-account.html"
-        LegalDocumentPage.DELETE_DATA -> "delete-data.html"
-        LegalDocumentPage.NONE -> "privacy-policy.html"
+    fun copyUrl(label: String, url: String) {
+        val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+        clipboard?.setPrimaryClip(ClipData.newPlainText(label, url))
+        onShowBanner("$label copied to clipboard.")
     }
-    val activeUrl = "$baseUrl/$activeFileName"
 
-    Card(
-        shape = RoundedCornerShape(20.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
-        modifier = Modifier.fillMaxWidth()
+    fun openUrl(url: String) {
+        runCatching {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
+            context.startActivity(intent)
+        }.onFailure {
+            onShowBanner("Could not open browser for URL.")
+        }
+    }
+
+    FitLifeCard(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("github_play_console_urls_card")
     ) {
-        Column(
-            modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
+        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable { expanded = !expanded },
+                modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        "Play Console URL & 404 Fix Assistant",
+                        text = "GitHub Pages URLs (Play Console)",
                         style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.Bold
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
-                        if (hasValidUserAndRepo) "Active URL: $activeUrl"
-                        else "Tap to generate your live Play Console URLs & export HTML",
+                        text = "Official https://<user>.github.io/<repo>/... links for Google Play Data Safety",
                         style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSecondaryContainer
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
-                IconButton(onClick = { expanded = !expanded }) {
-                    Icon(
-                        if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
-                        contentDescription = "Toggle Play Console URL helper"
-                    )
+                TextButton(
+                    onClick = { showEditor = !showEditor },
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("toggle_github_url_editor")
+                ) {
+                    SingleLineButtonText(if (showEditor) "Close" else "Edit Repo")
                 }
             }
 
-            AnimatedVisibility(visible = expanded) {
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Surface(
-                        color = MaterialTheme.colorScheme.surface.copy(alpha = 0.9f),
-                        shape = RoundedCornerShape(14.dp),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Column(
-                            modifier = Modifier.padding(12.dp),
-                            verticalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            Text(
-                                "Why GitHub Shows 404 & How to Fix in 60 Seconds:",
-                                style = MaterialTheme.typography.labelLarge,
-                                fontWeight = FontWeight.Bold,
-                                color = CoralTertiary
-                            )
-                            Text(
-                                "1. Do NOT use 'fitlife-official.github.io' — that is only a sample placeholder.\n" +
-                                    "2. Push this project to a PUBLIC repository on your own GitHub account.\n" +
-                                    "3. On GitHub, open Settings → Pages → Source: select 'Deploy from a branch', choose branch 'main' and folder '/(root)' (or '/docs'), then click Save.\n" +
-                                    "4. Enter your GitHub username & repository name below to get your exact 4 Play Console URLs.",
-                                style = MaterialTheme.typography.bodySmall
-                            )
-                        }
-                    }
+            GithubUrlActionRow(
+                label = "Delete Account URL",
+                url = deleteAccountUrl,
+                highlighted = activePage == LegalDocumentPage.DELETE_ACCOUNT,
+                onCopy = { copyUrl("Delete Account URL", deleteAccountUrl) },
+                onOpen = { openUrl(deleteAccountUrl) },
+                testTagPrefix = "delete_account_url"
+            )
+            GithubUrlActionRow(
+                label = "Delete Data URL",
+                url = deleteDataUrl,
+                highlighted = activePage == LegalDocumentPage.DELETE_DATA,
+                onCopy = { copyUrl("Delete Data URL", deleteDataUrl) },
+                onOpen = { openUrl(deleteDataUrl) },
+                testTagPrefix = "delete_data_url"
+            )
+            GithubUrlActionRow(
+                label = "Privacy Policy URL",
+                url = privacyUrl,
+                highlighted = activePage == LegalDocumentPage.PRIVACY_POLICY,
+                onCopy = { copyUrl("Privacy Policy URL", privacyUrl) },
+                onOpen = { openUrl(privacyUrl) },
+                testTagPrefix = "privacy_policy_url"
+            )
+            GithubUrlActionRow(
+                label = "Terms of Service URL",
+                url = termsUrl,
+                highlighted = activePage == LegalDocumentPage.TERMS_OF_SERVICE,
+                onCopy = { copyUrl("Terms of Service URL", termsUrl) },
+                onOpen = { openUrl(termsUrl) },
+                testTagPrefix = "terms_of_service_url"
+            )
 
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        OutlinedTextField(
-                            value = githubUserInput,
-                            onValueChange = { githubUserInput = it },
-                            label = { Text("Your GitHub Username") },
-                            placeholder = { Text("e.g. fyzapptech") },
-                            singleLine = true,
-                            modifier = Modifier.weight(1f)
-                        )
-                        OutlinedTextField(
-                            value = githubRepoInput,
-                            onValueChange = { githubRepoInput = it },
-                            label = { Text("Repo Name") },
-                            placeholder = { Text("e.g. FitLife") },
-                            singleLine = true,
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-
+            AnimatedVisibility(visible = showEditor) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 4.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
+                    Text(
+                        text = "Enter your exact GitHub username and repository name (case-sensitive) to generate live GitHub Pages URLs:",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    OutlinedTextField(
+                        value = ownerInput,
+                        onValueChange = { ownerInput = it },
+                        label = { Text("GitHub Username / Organization") },
+                        singleLine = true,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("github_owner_input")
+                    )
+                    OutlinedTextField(
+                        value = repoInput,
+                        onValueChange = { repoInput = it },
+                        label = { Text("GitHub Repository Name (exact case)") },
+                        singleLine = true,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("github_repo_input")
+                    )
+                    Text(
+                        text = "Preview:\n• $previewBase/delete-account.html\n• $previewBase/delete-data.html",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = FitLifeTheme.colors.accentForText
+                    )
                     Button(
                         onClick = {
-                            if (!hasValidUserAndRepo) {
-                                viewModel.showBanner("Enter your real GitHub username and repository name first.")
-                                return@Button
-                            }
-                            viewModel.updateGithubLegalUrls(
-                                githubUsernameOrOrg = cleanUser,
-                                githubRepoName = cleanRepo,
-                                privacyPolicyUrl = privacyUrl,
-                                termsOfServiceUrl = termsUrl,
-                                deleteAccountUrl = deleteAccountUrl,
-                                deleteDataUrl = deleteDataUrl
+                            onSaveUrls(
+                                cleanOwner,
+                                cleanRepo,
+                                "$previewBase/privacy-policy.html",
+                                "$previewBase/terms-of-service.html",
+                                "$previewBase/delete-account.html",
+                                "$previewBase/delete-data.html"
                             )
-                            copyTextToClipboard(
-                                context = context,
-                                label = "FitLife Play Console URLs",
-                                text = "Privacy Policy: $privacyUrl\nTerms of Service: $termsUrl\nDelete Account: $deleteAccountUrl\nDelete Data: $deleteDataUrl"
-                            )
-                            viewModel.showBanner("Saved & copied all 4 Play Console URLs to clipboard!")
+                            showEditor = false
                         },
-                        modifier = Modifier.fillMaxWidth()
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 52.dp)
+                            .testTag("save_github_urls_button")
                     ) {
-                        Icon(Icons.Default.ContentCopy, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Icon(Icons.Default.Check, contentDescription = null, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(8.dp))
-                        Text("Save & Copy All 4 Play Console URLs")
-                    }
-
-                    UrlCopyRow(label = "1. Privacy Policy URL", url = privacyUrl, context = context, viewModel = viewModel)
-                    UrlCopyRow(label = "2. Terms of Service URL", url = termsUrl, context = context, viewModel = viewModel)
-                    UrlCopyRow(label = "3. Delete Account URL", url = deleteAccountUrl, context = context, viewModel = viewModel)
-                    UrlCopyRow(label = "4. Delete Data URL", url = deleteDataUrl, context = context, viewModel = viewModel)
-
-                    HorizontalDivider()
-
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        OutlinedButton(
-                            onClick = {
-                                val html = buildStandaloneHtmlDocument(page)
-                                copyTextToClipboard(context, activeFileName, html)
-                                viewModel.showBanner("Copied $activeFileName source code to clipboard!")
-                            },
-                            modifier = Modifier.weight(1f)
-                        ) {
-                            Icon(Icons.Default.Code, contentDescription = null, modifier = Modifier.size(16.dp))
-                            Spacer(Modifier.width(6.dp))
-                            Text("Copy $activeFileName")
-                        }
-                        OutlinedButton(
-                            onClick = {
-                                val html = buildStandaloneHtmlDocument(page)
-                                val sendIntent = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
-                                    type = "text/html"
-                                    putExtra(android.content.Intent.EXTRA_SUBJECT, activeFileName)
-                                    putExtra(android.content.Intent.EXTRA_TEXT, html)
-                                }
-                                context.startActivity(
-                                    android.content.Intent.createChooser(sendIntent, "Export $activeFileName")
-                                )
-                            },
-                            modifier = Modifier.weight(1f)
-                        ) {
-                            Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(16.dp))
-                            Spacer(Modifier.width(6.dp))
-                            Text("Export HTML")
-                        }
+                        SingleLineButtonText("Save GitHub Pages URLs")
                     }
                 }
             }
@@ -1161,186 +1205,72 @@ private fun PlayConsoleUrlAndHostingCard(
 }
 
 @Composable
-private fun UrlCopyRow(
+private fun GithubUrlActionRow(
     label: String,
     url: String,
-    context: Context,
-    viewModel: FitLifeViewModel
+    highlighted: Boolean,
+    onCopy: () -> Unit,
+    onOpen: () -> Unit,
+    testTagPrefix: String
 ) {
     Surface(
-        color = MaterialTheme.colorScheme.surface.copy(alpha = 0.8f),
-        shape = RoundedCornerShape(12.dp),
+        shape = RoundedCornerShape(14.dp),
+        color = if (highlighted) {
+            FitLifeTheme.colors.accentGlow
+        } else {
+            MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f)
+        },
+        border = BorderStroke(
+            width = if (highlighted) 1.dp else 0.65.dp,
+            color = if (highlighted) FitLifeTheme.colors.accent else FitLifeTheme.colors.border
+        ),
         modifier = Modifier.fillMaxWidth()
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 12.dp, vertical = 8.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
+                .padding(start = 12.dp, top = 8.dp, bottom = 8.dp, end = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
         ) {
             Column(modifier = Modifier.weight(1f)) {
-                Text(label, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
-                Text(url, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
+                Text(
+                    text = label,
+                    style = MaterialTheme.typography.labelMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = if (highlighted) FitLifeTheme.colors.accentForText else MaterialTheme.colorScheme.onSurface
+                )
+                Text(
+                    text = url,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
             }
             IconButton(
-                onClick = {
-                    copyTextToClipboard(context, label, url)
-                    viewModel.showBanner("Copied $label")
-                }
+                onClick = onCopy,
+                modifier = Modifier.testTag("${testTagPrefix}_copy_button")
             ) {
-                Icon(Icons.Default.ContentCopy, contentDescription = "Copy $label")
+                Icon(
+                    imageVector = Icons.Default.ContentCopy,
+                    contentDescription = "Copy $label",
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(20.dp)
+                )
+            }
+            IconButton(
+                onClick = onOpen,
+                modifier = Modifier.testTag("${testTagPrefix}_open_button")
+            ) {
+                Icon(
+                    imageVector = Icons.Default.OpenInNew,
+                    contentDescription = "Open $label",
+                    tint = FitLifeTheme.colors.accentForText,
+                    modifier = Modifier.size(20.dp)
+                )
             }
         }
-    }
-}
-
-private fun copyTextToClipboard(context: Context, label: String, text: String) {
-    val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? android.content.ClipboardManager
-    clipboard?.setPrimaryClip(android.content.ClipData.newPlainText(label, text))
-}
-
-private fun buildStandaloneHtmlDocument(page: LegalDocumentPage): String {
-    return when (page) {
-        LegalDocumentPage.TERMS_OF_SERVICE -> """
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service – FitLife Diet &amp; Fitness Planner</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
-    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
-    h1, h2 { color: #34D399; }
-    a { color: #A3E635; }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Terms of Service – FitLife</h1>
-    <p><strong>Last Updated:</strong> December 4, 2026 | <strong>App Package:</strong> <code>com.fitlife.fyzapp</code></p>
-    <h2>1. Medical &amp; Nutritional Disclaimer</h2>
-    <p>FitLife is an informational wellness, nutrition tracking, and fitness planning application and is not a medical device or licensed healthcare provider. All BMI, BMR, TDEE, body fat, hydration, intermittent fasting, and nutrient calculations are educational estimates. Always consult a qualified physician before beginning any diet, fasting schedule, or exercise program.</p>
-    <h2>2. Intermittent Fasting &amp; Exercise Safety</h2>
-    <p>Intermittent fasting is not recommended for minors, pregnant or breastfeeding individuals, people with a history of eating disorders, or those with diabetes or medical conditions without medical supervision. Discontinue fasting or exercise immediately if you feel dizzy or unwell.</p>
-    <h2>3. Subscriptions &amp; Google Play Billing</h2>
-    <p>Core nutrition, 1,000+ recipes, workouts, and calculators work free and offline. Optional FitLife Pro subscriptions are managed through Google Play Billing.</p>
-  </div>
-</body>
-</html>
-        """.trimIndent()
-
-        LegalDocumentPage.DELETE_ACCOUNT -> """
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete Account &amp; Data – FitLife Diet &amp; Fitness Planner</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
-    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
-    h1, h2 { color: #FB923C; }
-    a { color: #A3E635; }
-    .box { background: #15352C; padding: 18px; border-radius: 14px; border: 1px solid #EA580C; margin: 16px 0; }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Delete Account &amp; All Associated Data – FitLife</h1>
-    <p><strong>Google Play Data Safety – Official Account Deletion URL (<code>com.fitlife.fyzapp</code>)</strong></p>
-    <div class="box">
-      <h2>Option 1: Instant In-App Account Deletion (Recommended)</h2>
-      <ol>
-        <li>Open the <strong>FitLife</strong> app on your Android device and sign in.</li>
-        <li>Navigate to the <strong>Profile &amp; Settings</strong> tab.</li>
-        <li>Scroll to the <strong>Account, Privacy, Terms &amp; Data Controls</strong> section and tap <strong>Delete Account</strong>.</li>
-        <li>Confirm deletion. Your local account profile, credentials, synced Firebase Firestore cloud profile &amp; daily logs (if signed in with Google), and all local database tables (food diary, custom recipes, meal plans, workouts, weight, 10-site body measurements, water, fasting, steps, sleep, and habits) are erased immediately.</li>
-      </ol>
-    </div>
-    <div class="box">
-      <h2>Option 2: Web / Uninstalled App Deletion Request</h2>
-      <p>Uninstalling FitLife from Android automatically removes the local SQLite database. If you used Google Sign-In cloud sync and uninstalled the app before deleting your account in-app, email <a href="mailto:gadgetexplorerpro@gmail.com?subject=FitLife%20Delete%20Account%20Request">gadgetexplorerpro@gmail.com</a> with your Google account email address. Cloud deletion requests are processed within 48 hours with zero retention.</p>
-    </div>
-  </div>
-</body>
-</html>
-        """.trimIndent()
-
-        LegalDocumentPage.DELETE_DATA -> """
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete Activity Data – FitLife Diet &amp; Fitness Planner</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
-    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
-    h1, h2 { color: #34D399; }
-    a { color: #A3E635; }
-    .box { background: #15352C; padding: 18px; border-radius: 14px; border: 1px solid #059669; margin: 16px 0; }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Delete Activity Data (Without Deleting Your Account) – FitLife</h1>
-    <p><strong>Google Play Data Safety – Partial / Activity Data Deletion URL (<code>com.fitlife.fyzapp</code>)</strong></p>
-    <div class="box">
-      <h2>How to Delete Your Logged Health &amp; Fitness Data</h2>
-      <ol>
-        <li>Open <strong>FitLife</strong>.</li>
-        <li>Go to <strong>Profile &amp; Settings</strong> &rarr; <strong>Account, Privacy, Terms &amp; Data Controls</strong>.</li>
-        <li>Tap <strong>Delete Activity Data</strong> and confirm.</li>
-      </ol>
-    </div>
-    <h2>Data Deleted vs. Data Retained</h2>
-    <ul>
-      <li><strong>Deleted Immediately:</strong> All Food Diary entries, custom foods, personal recipes, custom diet plans, scheduled meal calendar entries, grocery items, workout sessions, weight logs, 10-site body measurements, private progress photo references, water logs, fasting sessions, steps, cardio sessions, sleep entries, habit logs, wellness journals, saved calculator results, and synced daily cloud logs.</li>
-      <li><strong>Retained:</strong> Your FitLife account login, unit preferences, and the built-in 1,020+ recipe and exercise catalogs remain intact.</li>
-    </ul>
-  </div>
-</body>
-</html>
-        """.trimIndent()
-
-        else -> """
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – FitLife Diet &amp; Fitness Planner</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
-    .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
-    h1, h2 { color: #34D399; }
-    a { color: #A3E635; }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>Privacy Policy – FitLife</h1>
-    <p><strong>Effective Date:</strong> December 4, 2026 | <strong>App Package:</strong> <code>com.fitlife.fyzapp</code></p>
-    <h2>1. Local-First Data Storage &amp; Optional Cloud Sync</h2>
-    <p>FitLife stores your personal profile, nutrition logs, food diary, meal calendar, recipes, workout history, body measurements, progress photo references, water intake, intermittent fasting timers, sleep logs, and health calculator results locally on your Android device inside a private SQLite Room database. When you choose to sign in with Google, your profile preferences and daily progress summaries are synced securely to your private Firebase Firestore account.</p>
-    <h2>2. Permissions &amp; Sensor Usage</h2>
-    <ul>
-      <li><strong>Camera (android.permission.CAMERA):</strong> Used only when you actively open the Barcode Scanner or Nutrition Label Scanner. Camera frames are never transmitted to external servers.</li>
-      <li><strong>Activity Recognition (android.permission.ACTIVITY_RECOGNITION):</strong> Used only when you enable the hardware step counter sensor.</li>
-      <li><strong>Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> Used only during user-initiated foreground GPS cardio sessions.</li>
-      <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used to deliver your scheduled meal, hydration, workout, and sleep reminders.</li>
-      <li><strong>Progress Photos:</strong> Selected via the zero-permission Android Photo Picker and stored privately on-device.</li>
-    </ul>
-    <h2>3. Open Food Facts Barcode Lookup</h2>
-    <p>When you scan or look up a food barcode, FitLife queries the public Open Food Facts API (<code>https://world.openfoodfacts.org</code>) with only the barcode number. No personal or account data is sent.</p>
-    <h2>4. Data Sharing &amp; Deletion Rights</h2>
-    <p>FitLife never sells or shares your personal health records with third-party advertisers. You can delete your logged activity data or permanently delete your account and all local &amp; cloud data directly inside the app under Profile &amp; Settings, or by contacting <a href="mailto:gadgetexplorerpro@gmail.com">gadgetexplorerpro@gmail.com</a>.</p>
-  </div>
-</body>
-</html>
-        """.trimIndent()
     }
 }
 

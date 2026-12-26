@@ -1,0 +1,3088 @@
+{
+  "category": "resistance-band",
+  "title": "Resistance Band",
+  "count": 50,
+  "exercises": [
+    {
+      "id": "resistance_band_resistance_band_chest_press",
+      "name": "Resistance Band Chest Press",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_resistance_band_incline_chest_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "chest",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "travel"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_single_arm_chest_fly",
+      "name": "Resistance Band Single-Arm Chest Fly",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_shrug",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "chest",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_banded_resisted_push_up",
+      "name": "Banded Resisted Push-Up",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "chest",
+        "home",
+        "intermediate",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_incline_chest_press",
+      "name": "Resistance Band Incline Chest Press",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_chest_press",
+      "harderVariationId": "resistance_band_single_arm_band_overhead_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "upper-chest"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_pull_apart",
+      "name": "Resistance Band Pull-Apart",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_face_pull",
+      "harderVariationId": "resistance_band_resistance_band_upright_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "office",
+        "posture",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_face_pull",
+      "name": "Resistance Band Face Pull",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "resistance_band_kneeling_overhead_band_lat_pulldown",
+      "harderVariationId": "resistance_band_resistance_band_pull_apart",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "posture",
+        "rear-delts",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_seated_resistance_band_low_row",
+      "name": "Seated Resistance Band Low Row",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_upright_row",
+      "harderVariationId": "resistance_band_single_arm_resistance_band_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "travel"
+      ]
+    },
+    {
+      "id": "resistance_band_standing_bent_over_band_row",
+      "name": "Standing Bent-Over Band Row",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "resistance_band_single_arm_resistance_band_row",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_single_arm_resistance_band_row",
+      "name": "Single-Arm Resistance Band Row",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "resistance_band_seated_resistance_band_low_row",
+      "harderVariationId": "resistance_band_standing_bent_over_band_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "resistance_band_kneeling_overhead_band_lat_pulldown",
+      "name": "Kneeling Overhead Band Lat Pulldown",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_resistance_band_face_pull",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lats",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_straight_arm_band_lat_pushdown",
+      "name": "Straight-Arm Band Lat Pushdown",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "resistance_band_seated_resistance_band_leg_extension",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lats",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_standing_band_shoulder_overhead_press",
+      "name": "Standing Band Shoulder Overhead Press",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "resistance_band_standing_band_pallof_anti_rotation_press",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "shoulders",
+        "silent",
+        "travel"
+      ]
+    },
+    {
+      "id": "resistance_band_single_arm_band_overhead_press",
+      "name": "Single-Arm Band Overhead Press",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_incline_chest_press",
+      "harderVariationId": "resistance_band_standing_band_pallof_anti_rotation_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_lateral_raise",
+      "name": "Resistance Band Lateral Raise",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_front_raise",
+      "harderVariationId": "resistance_band_resistance_band_rear_delt_reverse_fly",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "side-delts",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_front_raise",
+      "name": "Resistance Band Front Raise",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "resistance_band_mini_band_side_lying_clamshell",
+      "harderVariationId": "resistance_band_resistance_band_lateral_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "front-delts",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_upright_row",
+      "name": "Resistance Band Upright Row",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_pull_apart",
+      "harderVariationId": "resistance_band_seated_resistance_band_low_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_rear_delt_reverse_fly",
+      "name": "Resistance Band Rear-Delt Reverse Fly",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_lateral_raise",
+      "harderVariationId": "resistance_band_resistance_band_shoulder_dislocate_pass_through",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "rear-delts",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_standing_biceps_curl",
+      "name": "Resistance Band Standing Biceps Curl",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_hammer_curl",
+      "harderVariationId": "resistance_band_single_arm_concentration_band_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "biceps",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "travel"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_hammer_curl",
+      "name": "Resistance Band Hammer Curl",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "resistance_band_prone_resistance_band_hamstring_curl",
+      "harderVariationId": "resistance_band_resistance_band_standing_biceps_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "neutral",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "biceps",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_single_arm_concentration_band_curl",
+      "name": "Single-Arm Concentration Band Curl",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_standing_biceps_curl",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "biceps",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_overhead_triceps_extension",
+      "name": "Resistance Band Overhead Triceps Extension",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "resistance_band_mini_band_standing_glute_kickback",
+      "harderVariationId": "resistance_band_resistance_band_seated_calf_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "triceps"
+      ]
+    },
+    {
+      "id": "resistance_band_anchored_resistance_band_triceps_pushdown",
+      "name": "Anchored Resistance Band Triceps Pushdown",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_mini_band_quadruped_donkey_kick",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "triceps"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_triceps_kickback",
+      "name": "Resistance Band Triceps Kickback",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_seated_calf_press",
+      "harderVariationId": "resistance_band_seated_resistance_band_leg_extension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "triceps"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_squat",
+      "name": "Resistance Band Squat",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "resistance_band_mini_band_lateral_monster_walk",
+      "harderVariationId": "resistance_band_resistance_band_front_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "legs",
+        "reps",
+        "resistance-band",
+        "silent",
+        "travel"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_front_squat",
+      "name": "Resistance Band Front Squat",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_squat",
+      "harderVariationId": "resistance_band_resistance_band_thruster_squat_to_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "quads",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_around_knees_squat",
+      "name": "Mini-Band Around-Knees Squat",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_mini_band_forward_backward_duck_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "pregnancy-safe",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_split_squat",
+      "name": "Resistance Band Split Squat",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_reverse_lunge",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "legs",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_reverse_lunge",
+      "name": "Resistance Band Reverse Lunge",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_resistance_band_split_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "legs",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_romanian_deadlift",
+      "name": "Resistance Band Romanian Deadlift",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_good_morning",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "travel"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_good_morning",
+      "name": "Resistance Band Good Morning",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_glute_pull_through",
+      "harderVariationId": "resistance_band_resistance_band_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "posterior-chain",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_glute_pull_through",
+      "name": "Resistance Band Glute Pull-Through",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "resistance_band_mini_band_glute_bridge_with_abduction",
+      "harderVariationId": "resistance_band_resistance_band_good_morning",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_glute_bridge_with_abduction",
+      "name": "Mini-Band Glute Bridge with Abduction",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_resistance_band_glute_pull_through",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_lateral_monster_walk",
+      "name": "Mini-Band Lateral Monster Walk",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "resistance_band_mini_band_forward_backward_duck_walk",
+      "harderVariationId": "resistance_band_resistance_band_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-med",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "warmup"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_forward_backward_duck_walk",
+      "name": "Mini-Band Forward-Backward Duck Walk",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "resistance_band_mini_band_around_knees_squat",
+      "harderVariationId": "resistance_band_mini_band_lateral_monster_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_side_lying_clamshell",
+      "name": "Mini-Band Side-Lying Clamshell",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "resistance_band_mini_band_seated_hip_abduction_pulse",
+      "harderVariationId": "resistance_band_resistance_band_front_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-med",
+        "home",
+        "pregnancy-safe",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_standing_glute_kickback",
+      "name": "Mini-Band Standing Glute Kickback",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "resistance_band_mini_band_quadruped_donkey_kick",
+      "harderVariationId": "resistance_band_resistance_band_overhead_triceps_extension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_seated_hip_abduction_pulse",
+      "name": "Mini-Band Seated Hip Abduction Pulse",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_mini_band_side_lying_clamshell",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-med",
+        "home",
+        "office",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_quadruped_donkey_kick",
+      "name": "Mini-Band Quadruped Donkey Kick",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "resistance_band_anchored_resistance_band_triceps_pushdown",
+      "harderVariationId": "resistance_band_mini_band_standing_glute_kickback",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_standing_hip_flexor_march",
+      "name": "Mini-Band Standing Hip Flexor March",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "hip-flexors",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_prone_resistance_band_hamstring_curl",
+      "name": "Prone Resistance Band Hamstring Curl",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_resistance_band_hammer_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_seated_resistance_band_leg_extension",
+      "name": "Seated Resistance Band Leg Extension",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_triceps_kickback",
+      "harderVariationId": "resistance_band_straight_arm_band_lat_pushdown",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "quads",
+        "rehab",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_standing_band_pallof_anti_rotation_press",
+      "name": "Standing Band Pallof Anti-Rotation Press",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "resistance_band_single_arm_band_overhead_press",
+      "harderVariationId": "resistance_band_standing_band_shoulder_overhead_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "anti-rotation",
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_diagonal_woodchop",
+      "name": "Resistance Band Diagonal Woodchop",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "resistance_band_mini_band_bicycle_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "obliques",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_dead_bug_pull_down",
+      "name": "Resistance Band Dead Bug Pull-Down",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "deep-core",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_bicycle_crunch",
+      "name": "Mini-Band Bicycle Crunch",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_diagonal_woodchop",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_mini_band_plank_alternating_tap_out",
+      "name": "Mini-Band Plank Alternating Tap-Out",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "glutes",
+        "home",
+        "intermediate",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_seated_calf_press",
+      "name": "Resistance Band Seated Calf Press",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_overhead_triceps_extension",
+      "harderVariationId": "resistance_band_resistance_band_triceps_kickback",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calves",
+        "home",
+        "rehab",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_thruster_squat_to_press",
+      "name": "Resistance Band Thruster Squat-to-Press",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_front_squat",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "full-body",
+        "home",
+        "intermediate",
+        "reps",
+        "resistance-band",
+        "silent"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_shrug",
+      "name": "Resistance Band Shrug",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_shoulder_dislocate_pass_through",
+      "harderVariationId": "resistance_band_resistance_band_single_arm_chest_fly",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "silent",
+        "traps"
+      ]
+    },
+    {
+      "id": "resistance_band_resistance_band_shoulder_dislocate_pass_through",
+      "name": "Resistance Band Shoulder Dislocate Pass-Through",
+      "aliases": [],
+      "category": "resistance-band",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "resistance_band_resistance_band_rear_delt_reverse_fly",
+      "harderVariationId": "resistance_band_resistance_band_shrug",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "resistance-band",
+        "shoulders",
+        "silent",
+        "warmup"
+      ]
+    }
+  ]
+}

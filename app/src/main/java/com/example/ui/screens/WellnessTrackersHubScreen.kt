@@ -23,14 +23,20 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
+import coil.compose.AsyncImage
 import com.example.R
 import com.example.data.local.*
+import com.example.ui.components.ScrollablePillTabBar
+import com.example.ui.components.SingleLineButtonText
 import com.example.ui.theme.*
 import com.example.viewmodel.FitLifeViewModel
 import java.util.Locale
@@ -48,15 +54,11 @@ fun WellnessTrackersHubScreen(viewModel: FitLifeViewModel) {
     )
 
     Column(modifier = Modifier.fillMaxSize()) {
-        ScrollableTabRow(selectedTabIndex = selectedSubTab, edgePadding = 12.dp) {
-            subTabs.forEachIndexed { index, title ->
-                Tab(
-                    selected = selectedSubTab == index,
-                    onClick = { selectedSubTab = index },
-                    text = { Text(title, fontWeight = if (selectedSubTab == index) FontWeight.Bold else FontWeight.Normal) }
-                )
-            }
-        }
+        ScrollablePillTabBar(
+            tabs = subTabs,
+            selectedIndex = selectedSubTab,
+            onTabSelected = { selectedSubTab = it }
+        )
 
         when (selectedSubTab) {
             0 -> WaterTrackerSubScreen(viewModel)
@@ -115,25 +117,54 @@ private fun WaterTrackerSubScreen(viewModel: FitLifeViewModel) {
         }
 
         item {
-            Text("Quick-Add Containers (Metric & Imperial)", style = MaterialTheme.typography.titleMedium)
+            Text("Quick-Add Containers (Metric & Imperial)", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(8.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                FilledTonalButton(
-                    onClick = { viewModel.logWater(200, "Small Cup (200 ml / 6.8 oz)") },
-                    modifier = Modifier.weight(1f)
-                ) { Text("+200 ml") }
-                FilledTonalButton(
-                    onClick = { viewModel.logWater(250, "Standard Glass (250 ml / 8.5 oz)") },
-                    modifier = Modifier.weight(1f)
-                ) { Text("+250 ml") }
-                FilledTonalButton(
-                    onClick = { viewModel.logWater(500, "Sports Bottle (500 ml / 16.9 oz)") },
-                    modifier = Modifier.weight(1f)
-                ) { Text("+500 ml") }
-                FilledTonalButton(
-                    onClick = { viewModel.logWater(750, "Shaker Bottle (750 ml / 25.4 oz)") },
-                    modifier = Modifier.weight(1f)
-                ) { Text("+750 ml") }
+            // Responsive 2x2 grid (grid-cols-2 on mobile) so 4 text buttons are never crammed into 1 narrow row
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                    FilledTonalButton(
+                        onClick = { viewModel.logWater(200, "Small Cup (200 ml / 6.8 oz)") },
+                        modifier = Modifier
+                            .weight(1f)
+                            .widthIn(min = 96.dp)
+                            .heightIn(min = 48.dp),
+                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp)
+                    ) {
+                        SingleLineButtonText(text = "+200 ml Cup")
+                    }
+                    FilledTonalButton(
+                        onClick = { viewModel.logWater(250, "Standard Glass (250 ml / 8.5 oz)") },
+                        modifier = Modifier
+                            .weight(1f)
+                            .widthIn(min = 96.dp)
+                            .heightIn(min = 48.dp),
+                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp)
+                    ) {
+                        SingleLineButtonText(text = "+250 ml Glass")
+                    }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                    FilledTonalButton(
+                        onClick = { viewModel.logWater(500, "Sports Bottle (500 ml / 16.9 oz)") },
+                        modifier = Modifier
+                            .weight(1f)
+                            .widthIn(min = 96.dp)
+                            .heightIn(min = 48.dp),
+                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp)
+                    ) {
+                        SingleLineButtonText(text = "+500 ml Bottle")
+                    }
+                    FilledTonalButton(
+                        onClick = { viewModel.logWater(750, "Shaker Bottle (750 ml / 25.4 oz)") },
+                        modifier = Modifier
+                            .weight(1f)
+                            .widthIn(min = 96.dp)
+                            .heightIn(min = 48.dp),
+                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp)
+                    ) {
+                        SingleLineButtonText(text = "+750 ml Shaker")
+                    }
+                }
             }
         }
 
@@ -148,13 +179,19 @@ private fun WaterTrackerSubScreen(viewModel: FitLifeViewModel) {
                             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                             modifier = Modifier.weight(1f)
                         )
-                        Button(onClick = {
-                            val ml = customWaterMl.toIntOrNull()
-                            if (ml != null && ml in 10..3000) {
-                                viewModel.logWater(ml, "Custom ($ml ml)")
-                            }
-                        }) {
-                            Text("Add Custom")
+                        Button(
+                            onClick = {
+                                val ml = customWaterMl.toIntOrNull()
+                                if (ml != null && ml in 10..3000) {
+                                    viewModel.logWater(ml, "Custom ($ml ml)")
+                                }
+                            },
+                            modifier = Modifier
+                                .widthIn(min = 96.dp)
+                                .heightIn(min = 48.dp),
+                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp)
+                        ) {
+                            SingleLineButtonText(text = "Add Custom")
                         }
                     }
 
@@ -166,13 +203,19 @@ private fun WaterTrackerSubScreen(viewModel: FitLifeViewModel) {
                             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                             modifier = Modifier.weight(1f)
                         )
-                        OutlinedButton(onClick = {
-                            val g = goalInputMl.toIntOrNull()
-                            if (g != null && g in 1000..6000) {
-                                viewModel.updateProfile(profile.copy(waterGoalMl = g))
-                            }
-                        }) {
-                            Text("Update Goal")
+                        OutlinedButton(
+                            onClick = {
+                                val g = goalInputMl.toIntOrNull()
+                                if (g != null && g in 1000..6000) {
+                                    viewModel.updateProfile(profile.copy(waterGoalMl = g))
+                                }
+                            },
+                            modifier = Modifier
+                                .widthIn(min = 96.dp)
+                                .heightIn(min = 48.dp),
+                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp)
+                        ) {
+                            SingleLineButtonText(text = "Update Goal")
                         }
                     }
                 }
@@ -680,6 +723,196 @@ private fun WeightAndMeasurementsSubScreen(viewModel: FitLifeViewModel) {
             }
         }
 
+        // Before / After Progress Photo Compare Slider + BMI & Body Fat % Estimate Card
+        item {
+            var compareSliderValue by remember { mutableFloatStateOf(0.5f) }
+            var beforePhotoUri by remember { mutableStateOf("") }
+            var afterPhotoUri by remember { mutableStateOf("") }
+
+            val beforePicker = rememberLauncherForActivityResult(
+                ActivityResultContracts.PickVisualMedia()
+            ) { uri -> if (uri != null) beforePhotoUri = uri.toString() }
+
+            val afterPicker = rememberLauncherForActivityResult(
+                ActivityResultContracts.PickVisualMedia()
+            ) { uri -> if (uri != null) afterPhotoUri = uri.toString() }
+
+            val heightM = (profile.heightCm / 100.0).coerceAtLeast(1.0)
+            val currentBmi = kotlin.math.round((profile.currentWeightKg / (heightM * heightM)) * 10) / 10.0
+            val sexFactor = if (profile.sex.equals("Female", ignoreCase = true)) 0.0 else 1.0
+            val estimatedBodyFatPct = kotlin.math.round(((1.20 * currentBmi) + (0.23 * profile.age) - (10.8 * sexFactor) - 5.4).coerceIn(6.0, 52.0) * 10) / 10.0
+            val weightDeltaKg = kotlin.math.round((profile.currentWeightKg - profile.startingWeightKg) * 10) / 10.0
+
+            Card(
+                shape = RoundedCornerShape(22.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f)),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Text("Before / After Progress Photo Compare Slider", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
+                    Text(
+                        "BMI: $currentBmi • Est. Body Fat: $estimatedBodyFatPct% • Weight Change: ${if (weightDeltaKg > 0) "+$weightDeltaKg" else "$weightDeltaKg"} kg",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = EmeraldPrimary
+                    )
+
+                    // Interactive Split Comparison Viewport
+                    BoxWithConstraints(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(210.dp)
+                            .clip(RoundedCornerShape(18.dp))
+                            .background(MaterialTheme.colorScheme.surfaceVariant)
+                    ) {
+                        val splitFraction = compareSliderValue.coerceIn(0.08f, 0.92f)
+                        Row(modifier = Modifier.fillMaxSize()) {
+                            // BEFORE Pane
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxHeight()
+                                    .weight(splitFraction)
+                                    .background(CoralTertiary.copy(alpha = 0.18f)),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                if (beforePhotoUri.isNotBlank()) {
+                                    AsyncImage(
+                                        model = beforePhotoUri,
+                                        contentDescription = "Before progress photo",
+                                        modifier = Modifier.fillMaxSize(),
+                                        contentScale = ContentScale.Crop
+                                    )
+                                } else {
+                                    AsyncImage(
+                                        model = R.drawable.img_hero_workout_1796412853516,
+                                        contentDescription = "Before baseline",
+                                        modifier = Modifier.fillMaxSize(),
+                                        contentScale = ContentScale.Crop,
+                                        alpha = 0.72f
+                                    )
+                                }
+                                Surface(
+                                    color = FitBgDark.copy(alpha = 0.72f),
+                                    shape = RoundedCornerShape(10.dp),
+                                    modifier = Modifier
+                                        .align(Alignment.TopStart)
+                                        .padding(10.dp)
+                                ) {
+                                    Text(
+                                        "BEFORE (${profile.startingWeightKg} kg)",
+                                        color = FitTextPrimaryDark,
+                                        style = MaterialTheme.typography.labelSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                                    )
+                                }
+                            }
+
+                            // Divider Handle Bar
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxHeight()
+                                    .width(3.dp)
+                                    .background(FitTextPrimaryDark)
+                            )
+
+                            // AFTER Pane
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxHeight()
+                                    .weight(1f - splitFraction)
+                                    .background(FitLifeTheme.colors.accentGlow),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                val effectiveAfterUri = afterPhotoUri.ifBlank { selectedPhotoUri }
+                                if (effectiveAfterUri.isNotBlank()) {
+                                    AsyncImage(
+                                        model = effectiveAfterUri,
+                                        contentDescription = "After progress photo",
+                                        modifier = Modifier.fillMaxSize(),
+                                        contentScale = ContentScale.Crop
+                                    )
+                                } else {
+                                    AsyncImage(
+                                        model = R.drawable.img_hero_wellness_1796412854343,
+                                        contentDescription = "After progress",
+                                        modifier = Modifier.fillMaxSize(),
+                                        contentScale = ContentScale.Crop
+                                    )
+                                }
+                                Surface(
+                                    color = FitLifeTheme.colors.accent,
+                                    shape = RoundedCornerShape(10.dp),
+                                    modifier = Modifier
+                                        .align(Alignment.TopEnd)
+                                        .padding(10.dp)
+                                ) {
+                                    Text(
+                                        "AFTER (${profile.currentWeightKg} kg)",
+                                        color = FitLifeTheme.colors.onAccent,
+                                        style = MaterialTheme.typography.labelSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                                    )
+                                }
+                            }
+                        }
+                    }
+
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text("Slide to Compare Before (${(compareSliderValue * 100).toInt()}%)", style = MaterialTheme.typography.labelSmall)
+                            Text("After (${((1f - compareSliderValue) * 100).toInt()}%)", style = MaterialTheme.typography.labelSmall)
+                        }
+                        Slider(
+                            value = compareSliderValue,
+                            onValueChange = { compareSliderValue = it },
+                            valueRange = 0.1f..0.9f,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("before_after_compare_slider")
+                        )
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        OutlinedButton(
+                            onClick = {
+                                beforePicker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+                            },
+                            modifier = Modifier
+                                .weight(1f)
+                                .widthIn(min = 96.dp)
+                                .heightIn(min = 48.dp),
+                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp)
+                        ) {
+                            Icon(Icons.Default.PhotoLibrary, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(6.dp))
+                            SingleLineButtonText(text = if (beforePhotoUri.isBlank()) "Pick Before Photo" else "Before Photo ✓")
+                        }
+                        FilledTonalButton(
+                            onClick = {
+                                afterPicker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+                            },
+                            modifier = Modifier
+                                .weight(1f)
+                                .widthIn(min = 96.dp)
+                                .heightIn(min = 48.dp),
+                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp)
+                        ) {
+                            Icon(Icons.Default.AddAPhoto, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(6.dp))
+                            SingleLineButtonText(text = if (afterPhotoUri.isBlank()) "Pick After Photo" else "After Photo ✓")
+                        }
+                    }
+                }
+            }
+        }
+
         if (measurements.size >= 2) {
             item {
                 val latest = measurements.first()
@@ -741,13 +974,14 @@ private fun SleepTrackerSubScreen(viewModel: FitLifeViewModel) {
                         OutlinedTextField(value = wakeTime, onValueChange = { wakeTime = it }, label = { Text("Wake Time (HH:MM)") }, modifier = Modifier.weight(1f))
                         OutlinedTextField(value = durationHours, onValueChange = { durationHours = it }, label = { Text("Hours") }, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal), modifier = Modifier.weight(0.8f))
                     }
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Text("Restfulness Self-Rating:", fontWeight = FontWeight.SemiBold)
-                        (1..5).forEach { star ->
+                    Text("Restfulness Self-Rating:", fontWeight = FontWeight.SemiBold)
+                    LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        items((1..5).toList()) { star ->
                             FilterChip(
                                 selected = qualityRating == star,
                                 onClick = { qualityRating = star },
-                                label = { Text("$star★") }
+                                label = { SingleLineButtonText(text = "$star ★") },
+                                modifier = Modifier.heightIn(min = 44.dp)
                             )
                         }
                     }
@@ -810,8 +1044,8 @@ private fun HabitsAndMindfulnessSubScreen(viewModel: FitLifeViewModel) {
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
         item {
-            Image(
-                painter = painterResource(id = R.drawable.img_hero_wellness_1796412854343),
+            AsyncImage(
+                model = R.drawable.img_hero_wellness_1796412854343,
                 contentDescription = "Mindfulness & Habits Sanctuary",
                 modifier = Modifier
                     .fillMaxWidth()
@@ -887,10 +1121,15 @@ private fun HabitsAndMindfulnessSubScreen(viewModel: FitLifeViewModel) {
                             )
                         }
                     }
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Text("Current Mood:", fontWeight = FontWeight.SemiBold)
-                        listOf("Energized", "Calm", "Balanced", "Tired", "Stressed").forEach { m ->
-                            FilterChip(selected = moodLabel == m, onClick = { moodLabel = m }, label = { Text(m) })
+                    Text("Current Mood:", fontWeight = FontWeight.SemiBold)
+                    LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        items(listOf("Energized", "Calm", "Balanced", "Tired", "Stressed")) { m ->
+                            FilterChip(
+                                selected = moodLabel == m,
+                                onClick = { moodLabel = m },
+                                label = { SingleLineButtonText(text = m) },
+                                modifier = Modifier.heightIn(min = 44.dp)
+                            )
                         }
                     }
                     OutlinedTextField(

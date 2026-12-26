@@ -46,7 +46,9 @@ fun FirebaseAuth.authStateFlow(): Flow<FirebaseUser?> = callbackFlow {
 }
 
 /**
- * Silent auto sign-in using GetGoogleIdOption (one credential option per GetCredentialRequest).
+ * Silent session check on startup. Restores any active Firebase session after initial window
+ * surface sync settles without launching CredentialManager's overlay Activity on frame 0
+ * (which otherwise interrupts MainActivity's SurfaceSyncGroup transaction).
  */
 fun attemptAutoSignIn(
     context: Context,
@@ -55,40 +57,11 @@ fun attemptAutoSignIn(
     onUnauthenticated: () -> Unit,
     scope: CoroutineScope
 ) {
-    val existingUser = Firebase.auth.currentUser
-    if (existingUser != null) {
-        onAuthSuccess(existingUser)
-        return
-    }
-    val clientId = try {
-        context.getString(R.string.default_web_client_id)
-    } catch (_: Exception) {
-        onUnauthenticated()
-        return
-    }
-    val googleIdOption = GetGoogleIdOption.Builder()
-        .setFilterByAuthorizedAccounts(true)
-        .setServerClientId(clientId)
-        .setAutoSelectEnabled(true)
-        .build()
-    val request = GetCredentialRequest.Builder()
-        .addCredentialOption(googleIdOption)
-        .build()
     scope.launch {
         try {
-            val hostContext: Context = context.findActivity() ?: context
-            val cred = credentialManager.getCredential(hostContext, request).credential
-            if (cred is CustomCredential && cred.type == TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
-                val token = GoogleIdTokenCredential.createFrom(cred.data).idToken
-                val authResult = Firebase.auth
-                    .signInWithCredential(GoogleAuthProvider.getCredential(token, null))
-                    .await()
-                val user = authResult.user
-                if (user != null) {
-                    onAuthSuccess(user)
-                } else {
-                    onUnauthenticated()
-                }
+            val existingUser = Firebase.auth.currentUser
+            if (existingUser != null) {
+                onAuthSuccess(existingUser)
             } else {
                 onUnauthenticated()
             }
@@ -106,7 +79,7 @@ fun attemptAutoSignIn(
 fun onGoogleSignInClicked(
     context: Context,
     credentialManager: CredentialManager,
-    onAuthSuccess: (FirebaseUser) -> Unit,
+    onAuthSuccess: (FirebaseUser, String?) -> Unit,
     onAuthError: (String) -> Unit,
     scope: CoroutineScope,
     onAuthCancelled: () -> Unit = {}
@@ -126,13 +99,31 @@ fun onGoogleSignInClicked(
             val hostContext: Context = context.findActivity() ?: context
             val cred = credentialManager.getCredential(hostContext, request).credential
             if (cred is CustomCredential && cred.type == TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
-                val token = GoogleIdTokenCredential.createFrom(cred.data).idToken
+                val googleCred = GoogleIdTokenCredential.createFrom(cred.data)
+                val token = googleCred.idToken
+                val credDisplayName = googleCred.displayName?.takeIf { it.isNotBlank() }
+                    ?: listOfNotNull(googleCred.givenName, googleCred.familyName)
+                        .map { it.trim() }
+                        .filter { it.isNotBlank() }
+                        .joinToString(" ")
+                        .takeIf { it.isNotBlank() }
                 val authResult = Firebase.auth
                     .signInWithCredential(GoogleAuthProvider.getCredential(token, null))
                     .await()
                 val user = authResult.user
                 if (user != null) {
-                    onAuthSuccess(user)
+                    val bestName = user.displayName?.takeIf { it.isNotBlank() } ?: credDisplayName
+                    if (user.displayName.isNullOrBlank() && !bestName.isNullOrBlank()) {
+                        try {
+                            user.updateProfile(
+                                com.google.firebase.auth.userProfileChangeRequest {
+                                    displayName = bestName
+                                }
+                            ).await()
+                        } catch (_: Exception) {
+                        }
+                    }
+                    onAuthSuccess(user, bestName)
                 } else {
                     onAuthError("Google Sign-In succeeded but Firebase user was empty")
                 }

@@ -1,0 +1,2172 @@
+{
+  "category": "plyometrics",
+  "title": "Plyometrics",
+  "count": 35,
+  "exercises": [
+    {
+      "id": "plyometrics_vertical_countermovement_jump",
+      "name": "Vertical Countermovement Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 9.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_bodyweight_squat_jump",
+      "harderVariationId": "plyometrics_180_degree_rotational_squat_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "explosive",
+        "home",
+        "no-equipment",
+        "plyometrics",
+        "reps",
+        "vertical"
+      ]
+    },
+    {
+      "id": "plyometrics_bodyweight_squat_jump",
+      "name": "Bodyweight Squat Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_ankle_stiff_pogo_vertical_hops",
+      "harderVariationId": "plyometrics_vertical_countermovement_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "home",
+        "legs",
+        "no-equipment",
+        "plyometrics",
+        "power",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_180_degree_rotational_squat_jump",
+      "name": "180-Degree Rotational Squat Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 10.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_vertical_countermovement_jump",
+      "harderVariationId": "plyometrics_box_step_up_explosive_knee_drive_hop",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "bodyweight",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "plyometrics",
+        "power",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_standing_broad_horizontal_jump",
+      "name": "Standing Broad Horizontal Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_split_stance_scissor_reactive_hops",
+      "harderVariationId": "plyometrics_alternating_bounding_strides",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "athletic",
+        "bodyweight",
+        "horizontal-power",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_continuous_broad_jump_bounds",
+      "name": "Continuous Broad Jump Bounds",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 10.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_alternating_bounding_strides",
+      "harderVariationId": "plyometrics_depth_drop_to_vertical_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "plyometrics",
+        "reps",
+        "track"
+      ]
+    },
+    {
+      "id": "plyometrics_explosive_alternating_jump_lunge",
+      "name": "Explosive Alternating Jump Lunge",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 10.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_box_step_up_explosive_knee_drive_hop",
+      "harderVariationId": "plyometrics_frog_squat_forward_hops",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "conditioning",
+        "home",
+        "intermediate",
+        "legs",
+        "no-equipment",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_tuck_knee_to_chest_jump",
+      "name": "Tuck Knee-to-Chest Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 11.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_trap_bar_explosive_jump",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "plyometrics",
+        "reactive",
+        "reps",
+        "vertical"
+      ]
+    },
+    {
+      "id": "plyometrics_skater_lateral_plyometric_bound",
+      "name": "Skater Lateral Plyometric Bound",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 60,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_single_leg_lateral_hop_stick",
+      "harderVariationId": "plyometrics_speed_skater_lateral_touch_and_bound",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "glutes",
+        "home",
+        "intermediate",
+        "lateral-power",
+        "no-equipment",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_single_leg_lateral_hop_stick",
+      "name": "Single-Leg Lateral Hop Stick",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_single_leg_forward_hop_stick",
+      "harderVariationId": "plyometrics_skater_lateral_plyometric_bound",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankle-stability",
+        "bodyweight",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "plyometrics",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "plyometrics_single_leg_forward_hop_stick",
+      "name": "Single-Leg Forward Hop Stick",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_single_leg_elastic_pogo_hops",
+      "harderVariationId": "plyometrics_single_leg_lateral_hop_stick",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "home",
+        "intermediate",
+        "knee-stability",
+        "no-equipment",
+        "plyometrics",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "plyometrics_plyometric_box_jump",
+      "name": "Plyometric Box Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_lateral_box_jump",
+      "harderVariationId": "plyometrics_seated_to_standing_box_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "classic",
+        "gym",
+        "intermediate",
+        "plyometrics",
+        "reps",
+        "vertical-power"
+      ]
+    },
+    {
+      "id": "plyometrics_seated_to_standing_box_jump",
+      "name": "Seated-to-Standing Box Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_plyometric_box_jump",
+      "harderVariationId": "plyometrics_single_leg_elastic_pogo_hops",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "explosive",
+        "gym",
+        "intermediate",
+        "plyometrics",
+        "reps",
+        "starting-strength"
+      ]
+    },
+    {
+      "id": "plyometrics_single_leg_low_box_jump",
+      "name": "Single-Leg Low Box Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_hurdle_continuous_double_leg_hops",
+      "harderVariationId": "plyometrics_trap_bar_explosive_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "athletic",
+        "gym",
+        "plyometrics",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "plyometrics_lateral_box_jump",
+      "name": "Lateral Box Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_frog_squat_forward_hops",
+      "harderVariationId": "plyometrics_plyometric_box_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "intermediate",
+        "lateral-power",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_depth_drop_to_vertical_jump",
+      "name": "Depth Drop-to-Vertical Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 120,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_continuous_broad_jump_bounds",
+      "harderVariationId": "plyometrics_dumbbell_light_jump_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "plyo",
+        "plyometrics",
+        "reactive-strength",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_altitude_depth_landing_stick",
+      "name": "Altitude Depth Landing Stick",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "gym",
+        "injury-prevention",
+        "landing-mechanics",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_box_step_up_explosive_knee_drive_hop",
+      "name": "Box Step-Up Explosive Knee-Drive Hop",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_180_degree_rotational_squat_jump",
+      "harderVariationId": "plyometrics_explosive_alternating_jump_lunge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "intermediate",
+        "plyometrics",
+        "power",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "plyometrics_ankle_stiff_pogo_vertical_hops",
+      "name": "Ankle Stiff Pogo Vertical Hops",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "plyometrics_bodyweight_squat_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "elasticity",
+        "home",
+        "no-equipment",
+        "plyometrics",
+        "reps",
+        "running"
+      ]
+    },
+    {
+      "id": "plyometrics_single_leg_elastic_pogo_hops",
+      "name": "Single-Leg Elastic Pogo Hops",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_seated_to_standing_box_jump",
+      "harderVariationId": "plyometrics_single_leg_forward_hop_stick",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankle-stiffness",
+        "bodyweight",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "plyometrics",
+        "reps",
+        "running"
+      ]
+    },
+    {
+      "id": "plyometrics_split_stance_scissor_reactive_hops",
+      "name": "Split-Stance Scissor Reactive Hops",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 60,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_speed_skater_lateral_touch_and_bound",
+      "harderVariationId": "plyometrics_standing_broad_horizontal_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "athletic",
+        "bodyweight",
+        "home",
+        "intermediate",
+        "legs",
+        "no-equipment",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_hurdle_continuous_double_leg_hops",
+      "name": "Hurdle Continuous Double-Leg Hops",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_dumbbell_light_jump_squat",
+      "harderVariationId": "plyometrics_single_leg_low_box_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "plyometrics",
+        "reactive",
+        "reps",
+        "track"
+      ]
+    },
+    {
+      "id": "plyometrics_alternating_bounding_strides",
+      "name": "Alternating Bounding Strides",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 10.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_standing_broad_horizontal_jump",
+      "harderVariationId": "plyometrics_continuous_broad_jump_bounds",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "plyometrics",
+        "reps",
+        "sprinting"
+      ]
+    },
+    {
+      "id": "plyometrics_frog_squat_forward_hops",
+      "name": "Frog Squat Forward Hops",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 10.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_explosive_alternating_jump_lunge",
+      "harderVariationId": "plyometrics_lateral_box_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "conditioning",
+        "intermediate",
+        "legs",
+        "no-equipment",
+        "outdoor",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_incline_plyometric_push_up",
+      "name": "Incline Plyometric Push-Up",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "plyometrics_medicine_ball_explosive_chest_pass",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "home",
+        "plyometrics",
+        "reps",
+        "upper-body-power"
+      ]
+    },
+    {
+      "id": "plyometrics_floor_explosive_plyo_push_up",
+      "name": "Floor Explosive Plyo Push-Up",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "plyometrics_medicine_ball_explosive_chest_pass",
+      "harderVariationId": "plyometrics_depth_drop_to_push_up_rebound",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "home",
+        "intermediate",
+        "plyometrics",
+        "reps",
+        "upper-body-power"
+      ]
+    },
+    {
+      "id": "plyometrics_superman_full_air_plyo_push_up",
+      "name": "Superman Full-Air Plyo Push-Up",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 120,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "plyometrics_depth_drop_to_push_up_rebound",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "home",
+        "plyometrics",
+        "power",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_depth_drop_to_push_up_rebound",
+      "name": "Depth Drop-to-Push-Up Rebound",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench",
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "plyometrics_floor_explosive_plyo_push_up",
+      "harderVariationId": "plyometrics_superman_full_air_plyo_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "chest",
+        "gym",
+        "plyometrics",
+        "reactive",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_medicine_ball_explosive_chest_pass",
+      "name": "Medicine Ball Explosive Chest Pass",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "plyometrics_incline_plyometric_push_up",
+      "harderVariationId": "plyometrics_floor_explosive_plyo_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "gym",
+        "plyometrics",
+        "reps",
+        "sports",
+        "upper-body-power"
+      ]
+    },
+    {
+      "id": "plyometrics_medicine_ball_overhead_back_throw",
+      "name": "Medicine Ball Overhead Back Throw",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "intermediate",
+        "outdoor",
+        "plyometrics",
+        "power",
+        "reps",
+        "triple-extension"
+      ]
+    },
+    {
+      "id": "plyometrics_medicine_ball_rotational_wall_slam",
+      "name": "Medicine Ball Rotational Wall Slam",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "plyometrics_medicine_ball_rainbow_side_to_side_slam",
+      "harderVariationId": "plyometrics_medicine_ball_split_stance_scoop_toss",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "core",
+        "gym",
+        "intermediate",
+        "plyometrics",
+        "reps",
+        "rotational-power"
+      ]
+    },
+    {
+      "id": "plyometrics_medicine_ball_split_stance_scoop_toss",
+      "name": "Medicine Ball Split-Stance Scoop Toss",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "plyometrics_medicine_ball_rotational_wall_slam",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hips",
+        "intermediate",
+        "plyometrics",
+        "reps",
+        "sports"
+      ]
+    },
+    {
+      "id": "plyometrics_medicine_ball_rainbow_side_to_side_slam",
+      "name": "Medicine Ball Rainbow Side-to-Side Slam",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 9.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "plyometrics_medicine_ball_rotational_wall_slam",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "conditioning",
+        "core",
+        "gym",
+        "intermediate",
+        "plyometrics",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_dumbbell_light_jump_squat",
+      "name": "Dumbbell Light Jump Squat",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_depth_drop_to_vertical_jump",
+      "harderVariationId": "plyometrics_hurdle_continuous_double_leg_hops",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "loaded-plyo",
+        "plyometrics",
+        "power",
+        "reps"
+      ]
+    },
+    {
+      "id": "plyometrics_trap_bar_explosive_jump",
+      "name": "Trap-Bar Explosive Jump",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 120,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_single_leg_low_box_jump",
+      "harderVariationId": "plyometrics_tuck_knee_to_chest_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "loaded-plyo",
+        "plyometrics",
+        "reps",
+        "strength-speed"
+      ]
+    },
+    {
+      "id": "plyometrics_speed_skater_lateral_touch_and_bound",
+      "name": "Speed-Skater Lateral Touch-and-Bound",
+      "aliases": [],
+      "category": "plyometrics",
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "core",
+        "full_body"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 60,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "plyometrics_skater_lateral_plyometric_bound",
+      "harderVariationId": "plyometrics_split_stance_scissor_reactive_hops",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "bodyweight",
+        "glutes",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "plyometrics",
+        "reps"
+      ]
+    }
+  ]
+}

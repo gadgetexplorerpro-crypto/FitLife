@@ -1,0 +1,3584 @@
+{
+  "category": "back",
+  "title": "Back",
+  "count": 60,
+  "exercises": [
+    {
+      "id": "back_prone_superman_back_extension",
+      "name": "Prone Superman Back Extension",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "back_dumbbell_straight_arm_floor_pullover",
+      "harderVariationId": "back_pullover_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "low-impact",
+        "reps",
+        "silent",
+        "small-space"
+      ]
+    },
+    {
+      "id": "back_prone_y_t_w_scapular_raises",
+      "name": "Prone Y-T-W Scapular Raises",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "back_prone_snow_angel_back_sweep",
+      "harderVariationId": "back_smith_machine_barbell_shrug",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "low-impact",
+        "posture",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "back_doorframe_bodyweight_row",
+      "name": "Doorframe Bodyweight Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_close_grip_neutral_lat_pulldown",
+      "harderVariationId": "back_hammer_strength_iso_lateral_high_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "small-space"
+      ]
+    },
+    {
+      "id": "back_towel_floor_lat_pullover_slide",
+      "name": "Towel Floor Lat Pullover Slide",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_trx_suspension_row",
+      "harderVariationId": "back_tripod_staggered_dumbbell_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "reps",
+        "silent",
+        "small-space"
+      ]
+    },
+    {
+      "id": "back_prone_snow_angel_back_sweep",
+      "name": "Prone Snow Angel Back Sweep",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.3,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "back_dumbbell_shrug",
+      "harderVariationId": "back_prone_y_t_w_scapular_raises",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "posture",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "back_swimmer_alternating_back_extension",
+      "name": "Swimmer Alternating Back Extension",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "back_straight_arm_cable_lat_pushdown",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "low-impact",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "back_reverse_snow_angel_hold",
+      "name": "Reverse Snow Angel Hold",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "posture",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "back_inverted_table_bodyweight_row",
+      "name": "Inverted Table Bodyweight Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.5,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_high_to_low_single_arm_cable_row",
+      "harderVariationId": "back_neutral_grip_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "bodyweight",
+        "home",
+        "horizontal-pull",
+        "intermediate",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "back_supinated_inverted_bodyweight_row",
+      "name": "Supinated Inverted Bodyweight Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_single_arm_seated_cable_row",
+      "harderVariationId": "back_t_bar_landmine_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "supinated",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "biceps",
+        "home",
+        "horizontal-pull",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_feet_elevated_inverted_row",
+      "name": "Feet-Elevated Inverted Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "pull-up bar",
+        "bench"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_dumbbell_kroc_heavy_row",
+      "harderVariationId": "back_renegade_dumbbell_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "back",
+        "calisthenics",
+        "home",
+        "horizontal-pull",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_trx_suspension_row",
+      "name": "TRX Suspension Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_standing_rope_cable_face_pull",
+      "harderVariationId": "back_towel_floor_lat_pullover_slide",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "reps",
+        "silent",
+        "suspension"
+      ]
+    },
+    {
+      "id": "back_trx_high_rear_delt_row",
+      "name": "TRX High Rear-Delt Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_t_bar_landmine_row",
+      "harderVariationId": "back_barbell_pendlay_explosive_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "home",
+        "intermediate",
+        "reps",
+        "suspension",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "back_wide_grip_pull_up",
+      "name": "Wide-Grip Pull-Up",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_renegade_dumbbell_row",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "back",
+        "gym",
+        "lats",
+        "reps",
+        "vertical-pull"
+      ]
+    },
+    {
+      "id": "back_neutral_grip_pull_up",
+      "name": "Neutral-Grip Pull-Up",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_inverted_table_bodyweight_row",
+      "harderVariationId": "back_single_arm_kneeling_cable_lat_pulldown",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "neutral",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "gym",
+        "intermediate",
+        "lats",
+        "reps",
+        "vertical-pull"
+      ]
+    },
+    {
+      "id": "back_assisted_pull_up_machine",
+      "name": "Assisted Pull-Up Machine",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "back_bent_over_two_arm_dumbbell_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "beginner-friendly",
+        "gym",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_bent_over_two_arm_dumbbell_row",
+      "name": "Bent-Over Two-Arm Dumbbell Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.5,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_assisted_pull_up_machine",
+      "harderVariationId": "back_chest_supported_incline_dumbbell_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "compound",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "back_single_arm_bench_supported_dumbbell_row",
+      "name": "Single-Arm Bench-Supported Dumbbell Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_seated_wide_grip_cable_row",
+      "harderVariationId": "back_smith_machine_bent_over_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "lats",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "back_chest_supported_incline_dumbbell_row",
+      "name": "Chest-Supported Incline Dumbbell Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_bent_over_two_arm_dumbbell_row",
+      "harderVariationId": "back_chest_supported_t_bar_machine_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "lower-back-friendly",
+        "reps",
+        "strict-back"
+      ]
+    },
+    {
+      "id": "back_dumbbell_meadows_landmine_style_row",
+      "name": "Dumbbell Meadows Landmine-Style Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.3,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_dumbbell_high_elbow_rear_delt_row",
+      "harderVariationId": "back_dumbbell_pause_top_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "home",
+        "intermediate",
+        "reps",
+        "unilateral",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "back_renegade_dumbbell_row",
+      "name": "Renegade Dumbbell Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_feet_elevated_inverted_row",
+      "harderVariationId": "back_wide_grip_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "back",
+        "core",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "back_dumbbell_seal_row_on_bench",
+      "name": "Dumbbell Seal Row on Bench",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.1,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_dumbbell_pause_top_row",
+      "harderVariationId": "back_gorilla_alternating_dumbbell_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "gym",
+        "hypertrophy",
+        "intermediate",
+        "reps",
+        "strict-back"
+      ]
+    },
+    {
+      "id": "back_gorilla_alternating_dumbbell_row",
+      "name": "Gorilla Alternating Dumbbell Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.9,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_dumbbell_seal_row_on_bench",
+      "harderVariationId": "back_high_to_low_single_arm_cable_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "hinge",
+        "home",
+        "intermediate",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "back_dumbbell_shrug",
+      "name": "Dumbbell Shrug",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "back_barbell_shrug",
+      "harderVariationId": "back_prone_snow_angel_back_sweep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "reps",
+        "traps"
+      ]
+    },
+    {
+      "id": "back_incline_prone_dumbbell_shrug",
+      "name": "Incline Prone Dumbbell Shrug",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "back_smith_machine_barbell_shrug",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "gym",
+        "intermediate",
+        "mid-traps",
+        "posture",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_dumbbell_high_elbow_rear_delt_row",
+      "name": "Dumbbell High-Elbow Rear-Delt Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_dumbbell_deficit_bent_over_row",
+      "harderVariationId": "back_dumbbell_meadows_landmine_style_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "home",
+        "intermediate",
+        "rear-delts",
+        "reps",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "back_tripod_staggered_dumbbell_row",
+      "name": "Tripod Staggered Dumbbell Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_towel_floor_lat_pullover_slide",
+      "harderVariationId": "back_wide_grip_cable_lat_pulldown",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "back_dumbbell_kroc_heavy_row",
+      "name": "Dumbbell Kroc Heavy Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_barbell_pendlay_explosive_row",
+      "harderVariationId": "back_feet_elevated_inverted_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "back",
+        "grip",
+        "gym",
+        "lats",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "back_dumbbell_straight_arm_floor_pullover",
+      "name": "Dumbbell Straight-Arm Floor Pullover",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "back_prone_superman_back_extension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "lats",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "back_dumbbell_deficit_bent_over_row",
+      "name": "Dumbbell Deficit Bent-Over Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_cable_cross_body_lat_pull_in",
+      "harderVariationId": "back_dumbbell_high_elbow_rear_delt_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "deep-stretch",
+        "home",
+        "intermediate",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_dumbbell_pause_top_row",
+      "name": "Dumbbell Pause-Top Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_dumbbell_meadows_landmine_style_row",
+      "harderVariationId": "back_dumbbell_seal_row_on_bench",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-2-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "home",
+        "intermediate",
+        "mind-muscle",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_conventional_barbell_deadlift",
+      "name": "Conventional Barbell Deadlift",
+      "aliases": [
+        "Deadlift"
+      ],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "back_45_degree_back_hyperextension",
+      "harderVariationId": "back_reverse_hyperextension_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "gym",
+        "intermediate",
+        "posterior-chain",
+        "powerlifting",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "back_barbell_bent_over_row",
+      "name": "Barbell Bent-Over Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_wide_grip_cable_lat_pulldown",
+      "harderVariationId": "back_barbell_underhand_yates_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "compound",
+        "gym",
+        "intermediate",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "back_barbell_pendlay_explosive_row",
+      "name": "Barbell Pendlay Explosive Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_trx_high_rear_delt_row",
+      "harderVariationId": "back_dumbbell_kroc_heavy_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "back",
+        "gym",
+        "power",
+        "reps",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "back_barbell_underhand_yates_row",
+      "name": "Barbell Underhand Yates Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_barbell_bent_over_row",
+      "harderVariationId": "back_cable_cross_body_lat_pull_in",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "supinated",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "biceps",
+        "gym",
+        "intermediate",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_t_bar_landmine_row",
+      "name": "T-Bar Landmine Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_supinated_inverted_bodyweight_row",
+      "harderVariationId": "back_trx_high_rear_delt_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "gym",
+        "intermediate",
+        "mid-back",
+        "reps",
+        "thickness"
+      ]
+    },
+    {
+      "id": "back_single_arm_landmine_meadows_row",
+      "name": "Single-Arm Landmine Meadows Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_single_arm_kneeling_cable_lat_pulldown",
+      "harderVariationId": "back_single_arm_seated_cable_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "gym",
+        "intermediate",
+        "lats",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "back_barbell_rack_pull_above_knee",
+      "name": "Barbell Rack Pull Above Knee",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 150,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "back_weighted_back_hyperextension",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "back",
+        "gym",
+        "reps",
+        "strength",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "back_barbell_shrug",
+      "name": "Barbell Shrug",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "back_dumbbell_shrug",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "reps",
+        "strength",
+        "traps"
+      ]
+    },
+    {
+      "id": "back_smith_machine_bent_over_row",
+      "name": "Smith Machine Bent-Over Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.5,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_single_arm_bench_supported_dumbbell_row",
+      "harderVariationId": "back_smith_machine_inverted_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "hypertrophy",
+        "reps",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "back_smith_machine_inverted_row",
+      "name": "Smith Machine Inverted Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_smith_machine_bent_over_row",
+      "harderVariationId": "back_standing_rope_cable_face_pull",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "bodyweight",
+        "gym",
+        "reps",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "back_smith_machine_barbell_shrug",
+      "name": "Smith Machine Barbell Shrug",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "back_prone_y_t_w_scapular_raises",
+      "harderVariationId": "back_incline_prone_dumbbell_shrug",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "reps",
+        "smith-machine",
+        "traps"
+      ]
+    },
+    {
+      "id": "back_wide_grip_cable_lat_pulldown",
+      "name": "Wide-Grip Cable Lat Pulldown",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_tripod_staggered_dumbbell_row",
+      "harderVariationId": "back_barbell_bent_over_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "cable",
+        "gym",
+        "lats",
+        "reps",
+        "vertical-pull"
+      ]
+    },
+    {
+      "id": "back_close_grip_neutral_lat_pulldown",
+      "name": "Close-Grip Neutral Lat Pulldown",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_chest_supported_t_bar_machine_row",
+      "harderVariationId": "back_doorframe_bodyweight_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "narrow",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "cable",
+        "gym",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_reverse_grip_underhand_lat_pulldown",
+      "name": "Reverse-Grip Underhand Lat Pulldown",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.9,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_hammer_strength_iso_lateral_low_row",
+      "harderVariationId": "back_seated_cable_v_bar_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "supinated",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "cable",
+        "gym",
+        "lower-lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_single_arm_kneeling_cable_lat_pulldown",
+      "name": "Single-Arm Kneeling Cable Lat Pulldown",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_neutral_grip_pull_up",
+      "harderVariationId": "back_single_arm_landmine_meadows_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "cable",
+        "gym",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "back_straight_arm_cable_lat_pushdown",
+      "name": "Straight-Arm Cable Lat Pushdown",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "back_pullover_machine",
+      "harderVariationId": "back_swimmer_alternating_back_extension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "cable",
+        "gym",
+        "isolation",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_seated_cable_v_bar_row",
+      "name": "Seated Cable V-Bar Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_reverse_grip_underhand_lat_pulldown",
+      "harderVariationId": "back_seated_plate_loaded_row_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "cable",
+        "gym",
+        "mid-back",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_seated_wide_grip_cable_row",
+      "name": "Seated Wide-Grip Cable Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.1,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_seated_plate_loaded_row_machine",
+      "harderVariationId": "back_single_arm_bench_supported_dumbbell_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "cable",
+        "gym",
+        "reps",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "back_single_arm_seated_cable_row",
+      "name": "Single-Arm Seated Cable Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_single_arm_landmine_meadows_row",
+      "harderVariationId": "back_supinated_inverted_bodyweight_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "cable",
+        "gym",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "back_standing_rope_cable_face_pull",
+      "name": "Standing Rope Cable Face Pull",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_smith_machine_inverted_row",
+      "harderVariationId": "back_trx_suspension_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "cable",
+        "gym",
+        "posture",
+        "rear-delts",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_high_to_low_single_arm_cable_row",
+      "name": "High-to-Low Single-Arm Cable Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_gorilla_alternating_dumbbell_row",
+      "harderVariationId": "back_inverted_table_bodyweight_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "cable",
+        "gym",
+        "intermediate",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_cable_cross_body_lat_pull_in",
+      "name": "Cable Cross-Body Lat Pull-In",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_barbell_underhand_yates_row",
+      "harderVariationId": "back_dumbbell_deficit_bent_over_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "cable",
+        "gym",
+        "intermediate",
+        "isolation",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_chest_supported_t_bar_machine_row",
+      "name": "Chest-Supported T-Bar Machine Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_chest_supported_incline_dumbbell_row",
+      "harderVariationId": "back_close_grip_neutral_lat_pulldown",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "machine",
+        "reps",
+        "thickness"
+      ]
+    },
+    {
+      "id": "back_seated_plate_loaded_row_machine",
+      "name": "Seated Plate-Loaded Row Machine",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_seated_cable_v_bar_row",
+      "harderVariationId": "back_seated_wide_grip_cable_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "hypertrophy",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_hammer_strength_iso_lateral_high_row",
+      "name": "Hammer Strength Iso-Lateral High Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.3,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_doorframe_bodyweight_row",
+      "harderVariationId": "back_hammer_strength_iso_lateral_low_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "lats",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_hammer_strength_iso_lateral_low_row",
+      "name": "Hammer Strength Iso-Lateral Low Row",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.3,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "back_hammer_strength_iso_lateral_high_row",
+      "harderVariationId": "back_reverse_grip_underhand_lat_pulldown",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "lower-lats",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_pullover_machine",
+      "name": "Pullover Machine",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "back_prone_superman_back_extension",
+      "harderVariationId": "back_straight_arm_cable_lat_pushdown",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "gym",
+        "lats",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_45_degree_back_hyperextension",
+      "name": "45-Degree Back Hyperextension",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.5,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "back_conventional_barbell_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "beginner",
+        "glutes",
+        "gym",
+        "lower-back",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_weighted_back_hyperextension",
+      "name": "Weighted Back Hyperextension",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench",
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "back_reverse_hyperextension_machine",
+      "harderVariationId": "back_barbell_rack_pull_above_knee",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "gym",
+        "intermediate",
+        "lower-back",
+        "posterior-chain",
+        "reps"
+      ]
+    },
+    {
+      "id": "back_reverse_hyperextension_machine",
+      "name": "Reverse Hyperextension Machine",
+      "aliases": [],
+      "category": "back",
+      "primaryMuscles": [
+        "back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "back_conventional_barbell_deadlift",
+      "harderVariationId": "back_weighted_back_hyperextension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back",
+        "glutes",
+        "gym",
+        "intermediate",
+        "lower-back",
+        "machine",
+        "reps"
+      ]
+    }
+  ]
+}

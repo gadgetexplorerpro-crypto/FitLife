@@ -1,0 +1,3351 @@
+{
+  "category": "calisthenics",
+  "title": "Calisthenics",
+  "count": 55,
+  "exercises": [
+    {
+      "id": "calisthenics_scapular_hang_pull_up_shrug",
+      "name": "Scapular Hang Pull-Up Shrug",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_jumping_negative_5_sec_pull_up",
+      "harderVariationId": "calisthenics_commando_alternating_side_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calisthenics",
+        "gym",
+        "progression",
+        "reps",
+        "shoulders"
+      ]
+    },
+    {
+      "id": "calisthenics_band_assisted_strict_pull_up",
+      "name": "Band-Assisted Strict Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar",
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "calisthenics_jumping_negative_5_sec_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calisthenics",
+        "gym",
+        "lats",
+        "progression",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_jumping_negative_5_sec_pull_up",
+      "name": "Jumping Negative 5-Sec Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_band_assisted_strict_pull_up",
+      "harderVariationId": "calisthenics_scapular_hang_pull_up_shrug",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "5-1-1",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calisthenics",
+        "eccentric",
+        "gym",
+        "progression",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_standard_strict_bodyweight_pull_up",
+      "name": "Standard Strict Bodyweight Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_skin_the_cat_bar_shoulder_rotation",
+      "harderVariationId": "calisthenics_tuck_back_lever_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calisthenics",
+        "classic",
+        "gym",
+        "intermediate",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_chest_to_bar_high_pull_up",
+      "name": "Chest-to-Bar High Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_band_assisted_bar_muscle_up",
+      "harderVariationId": "calisthenics_explosive_belly_to_bar_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "explosive",
+        "gym",
+        "muscle-up-prep",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_commando_alternating_side_pull_up",
+      "name": "Commando Alternating Side Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_scapular_hang_pull_up_shrug",
+      "harderVariationId": "calisthenics_skin_the_cat_bar_shoulder_rotation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "biceps",
+        "calisthenics",
+        "core",
+        "gym",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_archer_wide_pull_up",
+      "name": "Archer Wide Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_advanced_tuck_front_lever_hold",
+      "harderVariationId": "calisthenics_band_assisted_bar_muscle_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "gym",
+        "one-arm-prep",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "calisthenics_typewriter_bar_pull_up",
+      "name": "Typewriter Bar Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.5,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_strict_bar_muscle_up",
+      "harderVariationId": "calisthenics_weighted_belt_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "gym",
+        "isometric",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_l_sit_strict_pull_up",
+      "name": "L-Sit Strict Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_full_front_lever_isometric_hold",
+      "harderVariationId": "calisthenics_single_leg_front_lever_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "core",
+        "gym",
+        "lats",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_weighted_belt_pull_up",
+      "name": "Weighted Belt Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar",
+        "dumbbell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_typewriter_bar_pull_up",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "gym",
+        "reps",
+        "streetlifting",
+        "strength"
+      ]
+    },
+    {
+      "id": "calisthenics_explosive_belly_to_bar_pull_up",
+      "name": "Explosive Belly-to-Bar Pull-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_chest_to_bar_high_pull_up",
+      "harderVariationId": "calisthenics_false_grip_gymnastic_ring_muscle_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "gym",
+        "muscle-up-prep",
+        "power",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_band_assisted_bar_muscle_up",
+      "name": "Band-Assisted Bar Muscle-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar",
+        "band"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_archer_wide_pull_up",
+      "harderVariationId": "calisthenics_chest_to_bar_high_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "gym",
+        "muscle-up-prep",
+        "reps",
+        "skill"
+      ]
+    },
+    {
+      "id": "calisthenics_strict_bar_muscle_up",
+      "name": "Strict Bar Muscle-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 3,
+      "restSeconds": 180,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_straddle_front_lever_hold",
+      "harderVariationId": "calisthenics_typewriter_bar_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "elite",
+        "gym",
+        "reps",
+        "skill"
+      ]
+    },
+    {
+      "id": "calisthenics_false_grip_gymnastic_ring_muscle_up",
+      "name": "False-Grip Gymnastic Ring Muscle-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 3,
+      "restSeconds": 180,
+      "caloriesPerMinute": 9.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_explosive_belly_to_bar_pull_up",
+      "harderVariationId": "calisthenics_full_back_lever_isometric_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "elite",
+        "gym",
+        "reps",
+        "rings"
+      ]
+    },
+    {
+      "id": "calisthenics_parallel_bar_support_isometric_hold",
+      "name": "Parallel Bar Support Isometric Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_eccentric_4_second_parallel_dip",
+      "harderVariationId": "calisthenics_gymnastic_ring_support_turn_out_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calisthenics",
+        "dip-prep",
+        "gym",
+        "progression",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_eccentric_4_second_parallel_dip",
+      "name": "Eccentric 4-Second Parallel Dip",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "calisthenics_parallel_bar_support_isometric_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "4-1-1",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calisthenics",
+        "eccentric",
+        "gym",
+        "progression",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_straight_bar_front_dip",
+      "name": "Straight-Bar Front Dip",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_ring_push_up_with_turn_out",
+      "harderVariationId": "calisthenics_assisted_one_arm_archer_floor_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calisthenics",
+        "chest",
+        "gym",
+        "intermediate",
+        "muscle-up-prep",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_korean_behind_back_bar_dip",
+      "name": "Korean Behind-Back Bar Dip",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_gymnastic_ring_strict_dip",
+      "harderVariationId": "calisthenics_strict_one_arm_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "gym",
+        "reps",
+        "shoulders",
+        "skill"
+      ]
+    },
+    {
+      "id": "calisthenics_gymnastic_ring_support_turn_out_hold",
+      "name": "Gymnastic Ring Support Turn-Out Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_parallel_bar_support_isometric_hold",
+      "harderVariationId": "calisthenics_ring_push_up_with_turn_out",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calisthenics",
+        "gym",
+        "intermediate",
+        "rings",
+        "stability",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_gymnastic_ring_strict_dip",
+      "name": "Gymnastic Ring Strict Dip",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_bulgarian_wide_ring_dip",
+      "harderVariationId": "calisthenics_korean_behind_back_bar_dip",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "chest",
+        "gym",
+        "reps",
+        "rings"
+      ]
+    },
+    {
+      "id": "calisthenics_bulgarian_wide_ring_dip",
+      "name": "Bulgarian Wide Ring Dip",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_assisted_one_arm_archer_floor_push_up",
+      "harderVariationId": "calisthenics_gymnastic_ring_strict_dip",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "chest",
+        "gym",
+        "reps",
+        "rings"
+      ]
+    },
+    {
+      "id": "calisthenics_ring_push_up_with_turn_out",
+      "name": "Ring Push-Up with Turn-Out",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_gymnastic_ring_support_turn_out_hold",
+      "harderVariationId": "calisthenics_straight_bar_front_dip",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calisthenics",
+        "chest",
+        "home",
+        "intermediate",
+        "reps",
+        "rings"
+      ]
+    },
+    {
+      "id": "calisthenics_assisted_one_arm_archer_floor_push_up",
+      "name": "Assisted One-Arm Archer Floor Push-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_straight_bar_front_dip",
+      "harderVariationId": "calisthenics_bulgarian_wide_ring_dip",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "home",
+        "no-equipment",
+        "one-arm-prep",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calisthenics_strict_one_arm_push_up",
+      "name": "Strict One-Arm Push-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_korean_behind_back_bar_dip",
+      "harderVariationId": "calisthenics_tuck_planche_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "elite",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calisthenics_crow_frog_balance_tuck_hold",
+      "name": "Crow Frog Balance Tuck Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "calisthenics_floor_tuck_l_sit_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "calisthenics",
+        "handstand-prep",
+        "home",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_box_elevated_pike_handstand_hold",
+      "name": "Box-Elevated Pike Handstand Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "calisthenics_back_to_wall_kick_up_handstand_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calisthenics",
+        "handstand-prep",
+        "home",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_chest_to_wall_handstand_hold",
+      "name": "Chest-to-Wall Handstand Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "calisthenics_back_to_wall_kick_up_handstand_hold",
+      "harderVariationId": "calisthenics_wall_handstand_heel_pull_balance_drill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "alignment",
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_back_to_wall_kick_up_handstand_hold",
+      "name": "Back-to-Wall Kick-Up Handstand Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "calisthenics_box_elevated_pike_handstand_hold",
+      "harderVariationId": "calisthenics_chest_to_wall_handstand_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "handstand-prep",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_wall_handstand_heel_pull_balance_drill",
+      "name": "Wall Handstand Heel-Pull Balance Drill",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "calisthenics_chest_to_wall_handstand_hold",
+      "harderVariationId": "calisthenics_freestanding_handstand_balance_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "bodyweight",
+        "calisthenics",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calisthenics_wall_supported_handstand_push_up",
+      "name": "Wall-Supported Handstand Push-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "calisthenics_freestanding_strict_handstand_push_up",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "home",
+        "no-equipment",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "calisthenics_freestanding_handstand_balance_hold",
+      "name": "Freestanding Handstand Balance Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "calisthenics_wall_handstand_heel_pull_balance_drill",
+      "harderVariationId": "calisthenics_freestanding_strict_handstand_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "home",
+        "no-equipment",
+        "silent",
+        "skill",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_freestanding_strict_handstand_push_up",
+      "name": "Freestanding Strict Handstand Push-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "calisthenics_freestanding_handstand_balance_hold",
+      "harderVariationId": "calisthenics_wall_supported_handstand_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "elite",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calisthenics_planche_lean_protracted_hold",
+      "name": "Planche Lean Protracted Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_floor_tuck_l_sit_hold",
+      "harderVariationId": "calisthenics_full_straight_leg_floor_l_sit",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calisthenics",
+        "home",
+        "planche-prep",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_tuck_planche_floor_hold",
+      "name": "Tuck Planche Floor Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_full_straight_leg_floor_l_sit",
+      "harderVariationId": "calisthenics_advanced_tuck_planche_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "calisthenics",
+        "home",
+        "intermediate",
+        "planche-prep",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_advanced_tuck_planche_hold",
+      "name": "Advanced Tuck Planche Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_tuck_planche_floor_hold",
+      "harderVariationId": "calisthenics_full_straight_body_planche_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "calisthenics",
+        "home",
+        "planche-prep",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_single_leg_extended_planche_hold",
+      "name": "Single-Leg Extended Planche Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_full_straight_body_planche_hold",
+      "harderVariationId": "calisthenics_straddle_planche_isometric_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "calisthenics",
+        "home",
+        "planche-prep",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_straddle_planche_isometric_hold",
+      "name": "Straddle Planche Isometric Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_single_leg_extended_planche_hold",
+      "harderVariationId": "calisthenics_v_sit_compression_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "calisthenics",
+        "elite",
+        "home",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_full_straight_body_planche_hold",
+      "name": "Full Straight-Body Planche Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_advanced_tuck_planche_hold",
+      "harderVariationId": "calisthenics_single_leg_extended_planche_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "calisthenics",
+        "elite",
+        "home",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_tuck_planche_push_up",
+      "name": "Tuck Planche Push-Up",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "calisthenics_strict_one_arm_push_up",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "calisthenics",
+        "home",
+        "planche-prep",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calisthenics_floor_tuck_l_sit_hold",
+      "name": "Floor Tuck L-Sit Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_crow_frog_balance_tuck_hold",
+      "harderVariationId": "calisthenics_planche_lean_protracted_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calisthenics",
+        "core",
+        "home",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_full_straight_leg_floor_l_sit",
+      "name": "Full Straight-Leg Floor L-Sit",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_planche_lean_protracted_hold",
+      "harderVariationId": "calisthenics_tuck_planche_floor_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "calisthenics",
+        "core",
+        "home",
+        "intermediate",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_v_sit_compression_hold",
+      "name": "V-Sit Compression Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_straddle_planche_isometric_hold",
+      "harderVariationId": "calisthenics_vertical_pole_clutch_human_flag",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "calisthenics",
+        "core",
+        "home",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_skin_the_cat_bar_shoulder_rotation",
+      "name": "Skin-the-Cat Bar Shoulder Rotation",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_commando_alternating_side_pull_up",
+      "harderVariationId": "calisthenics_standard_strict_bodyweight_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back-lever-prep",
+        "calisthenics",
+        "gym",
+        "intermediate",
+        "mobility",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_tuck_front_lever_hold",
+      "name": "Tuck Front Lever Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_tuck_back_lever_hold",
+      "harderVariationId": "calisthenics_advanced_tuck_front_lever_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calisthenics",
+        "front-lever-prep",
+        "gym",
+        "intermediate",
+        "lats",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_advanced_tuck_front_lever_hold",
+      "name": "Advanced Tuck Front Lever Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_tuck_front_lever_hold",
+      "harderVariationId": "calisthenics_archer_wide_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "front-lever-prep",
+        "gym",
+        "lats",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_single_leg_front_lever_hold",
+      "name": "Single-Leg Front Lever Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_l_sit_strict_pull_up",
+      "harderVariationId": "calisthenics_straddle_back_lever_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "core",
+        "front-lever-prep",
+        "gym",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_straddle_front_lever_hold",
+      "name": "Straddle Front Lever Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_straddle_back_lever_hold",
+      "harderVariationId": "calisthenics_strict_bar_muscle_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "elite",
+        "front-lever-prep",
+        "gym",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_full_front_lever_isometric_hold",
+      "name": "Full Front Lever Isometric Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 150,
+      "caloriesPerMinute": 9.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_full_back_lever_isometric_hold",
+      "harderVariationId": "calisthenics_l_sit_strict_pull_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "elite",
+        "gym",
+        "lats",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_tuck_back_lever_hold",
+      "name": "Tuck Back Lever Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_standard_strict_bodyweight_pull_up",
+      "harderVariationId": "calisthenics_tuck_front_lever_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "back-lever-prep",
+        "biceps",
+        "calisthenics",
+        "gym",
+        "intermediate",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_straddle_back_lever_hold",
+      "name": "Straddle Back Lever Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_single_leg_front_lever_hold",
+      "harderVariationId": "calisthenics_straddle_front_lever_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "back-lever-prep",
+        "calisthenics",
+        "gym",
+        "shoulders",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_full_back_lever_isometric_hold",
+      "name": "Full Back Lever Isometric Hold",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "calisthenics_false_grip_gymnastic_ring_muscle_up",
+      "harderVariationId": "calisthenics_full_front_lever_isometric_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "elite",
+        "gym",
+        "shoulders",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_tuck_dragon_flag_negative",
+      "name": "Tuck Dragon Flag Negative",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "calisthenics_full_straight_body_dragon_flag",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "4-1-1",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calisthenics",
+        "core",
+        "home",
+        "intermediate",
+        "progression",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_full_straight_body_dragon_flag",
+      "name": "Full Straight-Body Dragon Flag",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "calisthenics_tuck_dragon_flag_negative",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "core",
+        "elite",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "calisthenics_vertical_pole_clutch_human_flag",
+      "name": "Vertical Pole Clutch Human Flag",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "calisthenics_v_sit_compression_hold",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "human-flag-prep",
+        "obliques",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "calisthenics_full_bodyweight_pistol_squat",
+      "name": "Full Bodyweight Pistol Squat",
+      "aliases": [],
+      "category": "calisthenics",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "bodyweight",
+        "calisthenics",
+        "home",
+        "legs",
+        "no-equipment",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    }
+  ]
+}

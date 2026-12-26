@@ -1,0 +1,3063 @@
+{
+  "category": "kettlebell",
+  "title": "Kettlebell",
+  "count": 50,
+  "exercises": [
+    {
+      "id": "kettlebell_two_hand_russian_kettlebell_swing",
+      "name": "Two-Hand Russian Kettlebell Swing",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 10.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_sumo_deadlift",
+      "harderVariationId": "kettlebell_hand_to_hand_alternating_kettlebell_swing",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "posterior-chain",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_single_arm_kettlebell_swing",
+      "name": "Single-Arm Kettlebell Swing",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 10.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_standing_windmill",
+      "harderVariationId": "kettlebell_single_leg_kettlebell_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "grip",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "kettlebell_hand_to_hand_alternating_kettlebell_swing",
+      "name": "Hand-to-Hand Alternating Kettlebell Swing",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 60,
+      "caloriesPerMinute": 10.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_two_hand_russian_kettlebell_swing",
+      "harderVariationId": "kettlebell_kettlebell_dead_stop_power_swing",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "conditioning",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_american_overhead_kettlebell_swing",
+      "name": "American Overhead Kettlebell Swing",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 11.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_single_leg_kettlebell_romanian_deadlift",
+      "harderVariationId": "kettlebell_double_kettlebell_rack_clean",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "conditioning",
+        "home",
+        "kettlebell",
+        "reps",
+        "shoulders"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_dead_stop_power_swing",
+      "name": "Kettlebell Dead-Stop Power Swing",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 9.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_hand_to_hand_alternating_kettlebell_swing",
+      "harderVariationId": "kettlebell_kettlebell_single_arm_clean",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "explosive",
+        "glutes",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_goblet_squat",
+      "name": "Kettlebell Goblet Squat",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_goblet_prying_squat",
+      "harderVariationId": "kettlebell_kettlebell_cossack_side_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "legs",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_goblet_prying_squat",
+      "name": "Kettlebell Goblet Prying Squat",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kettlebell_kettlebell_goblet_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_single_kettlebell_front_rack_squat",
+      "name": "Single-Kettlebell Front-Rack Squat",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_squat_thruster",
+      "harderVariationId": "kettlebell_double_kettlebell_front_rack_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_double_kettlebell_front_rack_squat",
+      "name": "Double-Kettlebell Front-Rack Squat",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kettlebell_single_kettlebell_front_rack_squat",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "home",
+        "kettlebell",
+        "legs",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_sumo_deadlift",
+      "name": "Kettlebell Sumo Deadlift",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_suitcase_deadlift",
+      "harderVariationId": "kettlebell_two_hand_russian_kettlebell_swing",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_romanian_deadlift",
+      "name": "Kettlebell Romanian Deadlift",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_figure_8_through_legs_pass",
+      "harderVariationId": "kettlebell_kettlebell_suitcase_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_single_leg_kettlebell_romanian_deadlift",
+      "name": "Single-Leg Kettlebell Romanian Deadlift",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_single_arm_kettlebell_swing",
+      "harderVariationId": "kettlebell_american_overhead_kettlebell_swing",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_b_stance_staggered_rdl",
+      "name": "Kettlebell B-Stance Staggered RDL",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.9,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kettlebell_kettlebell_figure_8_through_legs_pass",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_suitcase_deadlift",
+      "name": "Kettlebell Suitcase Deadlift",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_romanian_deadlift",
+      "harderVariationId": "kettlebell_kettlebell_sumo_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_goblet_reverse_lunge",
+      "name": "Kettlebell Goblet Reverse Lunge",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kettlebell_kettlebell_racked_forward_lunge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "legs",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_racked_forward_lunge",
+      "name": "Kettlebell Racked Forward Lunge",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_goblet_reverse_lunge",
+      "harderVariationId": "kettlebell_kettlebell_overhead_walking_lunge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_overhead_walking_lunge",
+      "name": "Kettlebell Overhead Walking Lunge",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_racked_forward_lunge",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "core",
+        "home",
+        "kettlebell",
+        "reps",
+        "shoulder-stability"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_cossack_side_squat",
+      "name": "Kettlebell Cossack Side Squat",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_goblet_squat",
+      "harderVariationId": "kettlebell_kettlebell_squat_thruster",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_single_arm_clean",
+      "name": "Kettlebell Single-Arm Clean",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_dead_stop_power_swing",
+      "harderVariationId": "kettlebell_kettlebell_standing_windmill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "power",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_double_kettlebell_rack_clean",
+      "name": "Double-Kettlebell Rack Clean",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_american_overhead_kettlebell_swing",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "home",
+        "kettlebell",
+        "power",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_clean_and_strict_press",
+      "name": "Kettlebell Clean and Strict Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_bottom_up_strict_press",
+      "harderVariationId": "kettlebell_kettlebell_double_overhead_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "full-body",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_single_arm_strict_overhead_press",
+      "name": "Kettlebell Single-Arm Strict Overhead Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_single_arm_floor_press",
+      "harderVariationId": "kettlebell_kettlebell_two_hand_crush_floor_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_double_overhead_press",
+      "name": "Kettlebell Double Overhead Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_clean_and_strict_press",
+      "harderVariationId": "kettlebell_kettlebell_push_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "shoulders",
+        "strength"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_push_press",
+      "name": "Kettlebell Push Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_double_overhead_press",
+      "harderVariationId": "kettlebell_kettlebell_bent_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "home",
+        "intermediate",
+        "kettlebell",
+        "power",
+        "reps",
+        "shoulders"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_single_arm_jerk",
+      "name": "Kettlebell Single-Arm Jerk",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 9.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_bent_press",
+      "harderVariationId": "kettlebell_kettlebell_single_arm_snatch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "home",
+        "kettlebell",
+        "kettlebell-sport",
+        "power",
+        "reps"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_bottom_up_strict_press",
+      "name": "Kettlebell Bottom-Up Strict Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_two_hand_crush_floor_press",
+      "harderVariationId": "kettlebell_kettlebell_clean_and_strict_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "grip",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "rotator-cuff"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_half_kneeling_press",
+      "name": "Kettlebell Half-Kneeling Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_half_get_up_to_bridge",
+      "harderVariationId": "kettlebell_kettlebell_single_arm_floor_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_single_arm_snatch",
+      "name": "Kettlebell Single-Arm Snatch",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 90,
+      "caloriesPerMinute": 10.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_single_arm_jerk",
+      "harderVariationId": "kettlebell_kettlebell_turkish_get_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "conditioning",
+        "explosive",
+        "home",
+        "kettlebell",
+        "reps"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_high_pull",
+      "name": "Kettlebell High Pull",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 9.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_single_arm_bent_over_row",
+      "harderVariationId": "kettlebell_kettlebell_renegade_plank_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "home",
+        "intermediate",
+        "kettlebell",
+        "power",
+        "reps",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_squat_thruster",
+      "name": "Kettlebell Squat Thruster",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_cossack_side_squat",
+      "harderVariationId": "kettlebell_single_kettlebell_front_rack_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "metcon",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_turkish_get_up",
+      "name": "Kettlebell Turkish Get-Up",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 90,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_single_arm_snatch",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "classic",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent",
+        "stability"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_half_get_up_to_bridge",
+      "name": "Kettlebell Half Get-Up to Bridge",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kettlebell_kettlebell_half_kneeling_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_standing_windmill",
+      "name": "Kettlebell Standing Windmill",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_single_arm_clean",
+      "harderVariationId": "kettlebell_single_arm_kettlebell_swing",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "mobility",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_bent_press",
+      "name": "Kettlebell Bent Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_push_press",
+      "harderVariationId": "kettlebell_kettlebell_single_arm_jerk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "home",
+        "kettlebell",
+        "mobility",
+        "old-school",
+        "reps"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_around_the_head_halo",
+      "name": "Kettlebell Around-the-Head Halo",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kettlebell_kettlebell_overhead_arm_bar_rotation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "mobility",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_slingshot_around_the_world",
+      "name": "Kettlebell Slingshot Around-the-World",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_overhead_arm_bar_rotation",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "grip",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_figure_8_through_legs_pass",
+      "name": "Kettlebell Figure-8 Through-Legs Pass",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_b_stance_staggered_rdl",
+      "harderVariationId": "kettlebell_kettlebell_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "coordination",
+        "hips",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_gorilla_alternating_row",
+      "name": "Kettlebell Gorilla Alternating Row",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kettlebell_kettlebell_single_arm_bent_over_row",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_single_arm_bent_over_row",
+      "name": "Kettlebell Single-Arm Bent-Over Row",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_gorilla_alternating_row",
+      "harderVariationId": "kettlebell_kettlebell_high_pull",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "lats",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_renegade_plank_row",
+      "name": "Kettlebell Renegade Plank Row",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_high_pull",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "core",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_single_arm_floor_press",
+      "name": "Kettlebell Single-Arm Floor Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_half_kneeling_press",
+      "harderVariationId": "kettlebell_kettlebell_single_arm_strict_overhead_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "chest",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_two_hand_crush_floor_press",
+      "name": "Kettlebell Two-Hand Crush Floor Press",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_single_arm_strict_overhead_press",
+      "harderVariationId": "kettlebell_kettlebell_bottom_up_strict_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "chest",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_crush_grip_biceps_curl",
+      "name": "Kettlebell Crush-Grip Biceps Curl",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "biceps",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_overhead_triceps_extension",
+      "name": "Kettlebell Overhead Triceps Extension",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "reps",
+        "silent",
+        "triceps"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_plank_pull_through_drag",
+      "name": "Kettlebell Plank Pull-Through Drag",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "anti-rotation",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_dead_bug_pullover",
+      "name": "Kettlebell Dead Bug Pullover",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_suitcase_carry_march",
+      "name": "Kettlebell Suitcase Carry March",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kettlebell_kettlebell_bottom_up_waiter_carry",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "grip",
+        "home",
+        "kettlebell",
+        "obliques",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_front_rack_carry",
+      "name": "Kettlebell Front-Rack Carry",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_bottom_up_waiter_carry",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_bottom_up_waiter_carry",
+      "name": "Kettlebell Bottom-Up Waiter Carry",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_suitcase_carry_march",
+      "harderVariationId": "kettlebell_kettlebell_front_rack_carry",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "kettlebell",
+        "rotator-cuff",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kettlebell_kettlebell_overhead_arm_bar_rotation",
+      "name": "Kettlebell Overhead Arm-Bar Rotation",
+      "aliases": [],
+      "category": "kettlebell",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "kettlebell_kettlebell_around_the_head_halo",
+      "harderVariationId": "kettlebell_kettlebell_slingshot_around_the_world",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kettlebell",
+        "shoulder-stability",
+        "silent",
+        "timed"
+      ]
+    }
+  ]
+}

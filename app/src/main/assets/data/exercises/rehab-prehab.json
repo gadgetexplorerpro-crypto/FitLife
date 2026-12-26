@@ -1,0 +1,1868 @@
+{
+  "category": "rehab-prehab",
+  "title": "Rehab & Prehab",
+  "count": 30,
+  "exercises": [
+    {
+      "id": "rehab_prehab_band_external_shoulder_rotation_at_side",
+      "name": "Band External Shoulder Rotation at Side",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "rehab_prehab_band_internal_shoulder_rotation_at_side",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "rotator-cuff",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_band_internal_shoulder_rotation_at_side",
+      "name": "Band Internal Shoulder Rotation at Side",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "rehab_prehab_band_external_shoulder_rotation_at_side",
+      "harderVariationId": "rehab_prehab_banded_ankle_inversion_eversion",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "rotator-cuff",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_side_lying_dumbbell_external_rotation",
+      "name": "Side-Lying Dumbbell External Rotation",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "rehab_prehab_banded_ankle_inversion_eversion",
+      "harderVariationId": "rehab_prehab_90_90_band_external_shoulder_rotation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "rotator-cuff",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_90_90_band_external_shoulder_rotation",
+      "name": "90-90 Band External Shoulder Rotation",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "rehab_prehab_side_lying_dumbbell_external_rotation",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "overhead-prehab",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_serratus_wall_slide_foam_roll_reach",
+      "name": "Serratus Wall-Slide Foam-Roll Reach",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "scapula",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_scapular_push_up_plus_protraction",
+      "name": "Scapular Push-Up Plus Protraction",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "serratus",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_prone_lower_trap_y_lift",
+      "name": "Prone Lower-Trap Y-Lift",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "rehab_prehab_banded_ankle_dorsiflexion_pull",
+      "harderVariationId": "rehab_prehab_prone_mid_trap_t_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "posture",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_prone_mid_trap_t_lift",
+      "name": "Prone Mid-Trap T-Lift",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "rehab_prehab_prone_lower_trap_y_lift",
+      "harderVariationId": "rehab_prehab_prone_w_external_rotation_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "posture",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_prone_w_external_rotation_lift",
+      "name": "Prone W-External Rotation Lift",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "rehab_prehab_prone_mid_trap_t_lift",
+      "harderVariationId": "rehab_prehab_short_foot_arch_strengthening_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "prehab",
+        "rehab-prehab",
+        "reps",
+        "rotator-cuff",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_mcgill_curl_up_spine_neutral_crunch",
+      "name": "McGill Curl-Up Spine-Neutral Crunch",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "rehab_prehab_heel_slide_supine_core_control",
+      "harderVariationId": "rehab_prehab_supine_chin_tuck_isometric_head_hover",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back-rehab",
+        "beginner",
+        "home",
+        "mcgill",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_mcgill_side_bridge_spine_stabilizer",
+      "name": "McGill Side-Bridge Spine Stabilizer",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back-rehab",
+        "beginner",
+        "home",
+        "mcgill",
+        "rehab-prehab",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "rehab_prehab_mcgill_slow_pause_bird_dog",
+      "name": "McGill Slow-Pause Bird-Dog",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "rehab_prehab_eccentric_wrist_extensor_tennis_elbow_lower",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back-rehab",
+        "beginner",
+        "home",
+        "mcgill",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_supine_pelvic_tilt_transverse_activation",
+      "name": "Supine Pelvic Tilt Transverse Activation",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "rehab_prehab_supine_chin_tuck_isometric_head_hover",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lower-back",
+        "postpartum",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_deep_neck_flexor_chin_tuck",
+      "name": "Deep Neck Flexor Chin Tuck",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "rehab_prehab_diaphragmatic_360_degree_rib_breathing",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "office",
+        "rehab-prehab",
+        "reps",
+        "silent",
+        "tech-neck"
+      ]
+    },
+    {
+      "id": "rehab_prehab_supine_chin_tuck_isometric_head_hover",
+      "name": "Supine Chin Tuck Isometric Head-Hover",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 30,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "rehab_prehab_mcgill_curl_up_spine_neutral_crunch",
+      "harderVariationId": "rehab_prehab_supine_pelvic_tilt_transverse_activation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "neck-rehab",
+        "rehab-prehab",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "rehab_prehab_banded_terminal_knee_extension_tke",
+      "name": "Banded Terminal Knee Extension (TKE)",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "rehab_prehab_eccentric_wrist_extensor_tennis_elbow_lower",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "knee-rehab",
+        "rehab-prehab",
+        "reps",
+        "silent",
+        "vmo"
+      ]
+    },
+    {
+      "id": "rehab_prehab_patrick_poliquin_knee_over_toe_step_up",
+      "name": "Patrick Poliquin Knee-Over-Toe Step-Up",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "rehab_prehab_single_leg_star_excursion_toe_reach",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "knee-prehab",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_isometric_spanish_squat_band_hold",
+      "name": "Isometric Spanish Squat Band Hold",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "patellar-tendon",
+        "rehab-prehab",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "rehab_prehab_alfredson_eccentric_heel_drop",
+      "name": "Alfredson Eccentric Heel Drop",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "rehab_prehab_banded_ankle_dorsiflexion_pull",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "4-1-1",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "achilles-rehab",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_banded_ankle_inversion_eversion",
+      "name": "Banded Ankle Inversion-Eversion",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "rehab_prehab_band_internal_shoulder_rotation_at_side",
+      "harderVariationId": "rehab_prehab_side_lying_dumbbell_external_rotation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankle-rehab",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_banded_ankle_dorsiflexion_pull",
+      "name": "Banded Ankle Dorsiflexion Pull",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "rehab_prehab_alfredson_eccentric_heel_drop",
+      "harderVariationId": "rehab_prehab_prone_lower_trap_y_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankle-rehab",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_single_leg_eyes_open_balance_hold",
+      "name": "Single-Leg Eyes-Open Balance Hold",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "rehab_prehab_diaphragmatic_360_degree_rib_breathing",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "proprioception",
+        "rehab-prehab",
+        "senior-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "rehab_prehab_single_leg_star_excursion_toe_reach",
+      "name": "Single-Leg Star Excursion Toe Reach",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "rehab_prehab_patrick_poliquin_knee_over_toe_step_up",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankle-knee-stability",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_eccentric_wrist_extensor_tennis_elbow_lower",
+      "name": "Eccentric Wrist Extensor Tennis-Elbow Lower",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "rehab_prehab_banded_terminal_knee_extension_tke",
+      "harderVariationId": "rehab_prehab_mcgill_slow_pause_bird_dog",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "4-1-1",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "elbow-rehab",
+        "home",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_eccentric_wrist_flexor_golfer_elbow_lower",
+      "name": "Eccentric Wrist Flexor Golfer-Elbow Lower",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "4-1-1",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "elbow-rehab",
+        "home",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_standing_hip_hike_drop_pelvic_leveler",
+      "name": "Standing Hip Hike Drop (Pelvic Leveler)",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "rehab_prehab_short_foot_arch_strengthening_hold",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-med",
+        "home",
+        "rehab-prehab",
+        "reps",
+        "running-prehab",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_quadruped_adductor_ball_squeeze",
+      "name": "Quadruped Adductor Ball Squeeze",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "groin-rehab",
+        "home",
+        "pelvic-floor",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_diaphragmatic_360_degree_rib_breathing",
+      "name": "Diaphragmatic 360-Degree Rib Breathing",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 15,
+      "caloriesPerMinute": 1.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "rehab_prehab_deep_neck_flexor_chin_tuck",
+      "harderVariationId": "rehab_prehab_single_leg_eyes_open_balance_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core-rehab",
+        "home",
+        "pregnancy-safe",
+        "rehab-prehab",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "rehab_prehab_heel_slide_supine_core_control",
+      "name": "Heel-Slide Supine Core Control",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "rehab_prehab_mcgill_curl_up_spine_neutral_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back-rehab",
+        "beginner",
+        "home",
+        "postpartum",
+        "rehab-prehab",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "rehab_prehab_short_foot_arch_strengthening_hold",
+      "name": "Short-Foot Arch-Strengthening Hold",
+      "aliases": [],
+      "category": "rehab-prehab",
+      "primaryMuscles": [
+        "core",
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "rehab_prehab_prone_w_external_rotation_lift",
+      "harderVariationId": "rehab_prehab_standing_hip_hike_drop_pelvic_leveler",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "plantar-prehab",
+        "rehab-prehab",
+        "running",
+        "silent",
+        "timed"
+      ]
+    }
+  ]
+}

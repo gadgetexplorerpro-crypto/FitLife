@@ -1,0 +1,3919 @@
+{
+  "category": "abs-core",
+  "title": "Abs & Core",
+  "count": 65,
+  "exercises": [
+    {
+      "id": "abs_core_forearm_front_plank",
+      "name": "Forearm Front Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_bear_crawl_hover_hold",
+      "harderVariationId": "abs_core_half_kneeling_cable_pallof_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "silent",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_high_straight_arm_plank",
+      "name": "High Straight-Arm Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_half_kneeling_cable_pallof_hold",
+      "harderVariationId": "abs_core_incline_wall_or_bench_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "silent",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_incline_wall_or_bench_plank",
+      "name": "Incline Wall-or-Bench Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_high_straight_arm_plank",
+      "harderVariationId": "abs_core_knee_supported_side_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_rkc_max_tension_plank",
+      "name": "RKC Max-Tension Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_plank_reach_out_alternating",
+      "harderVariationId": "abs_core_reverse_plank_bridge_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "silent",
+        "strength",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_long_lever_extended_forearm_plank",
+      "name": "Long-Lever Extended Forearm Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_copenhagen_adductor_side_plank",
+      "harderVariationId": "abs_core_star_elevated_leg_side_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "anti-extension",
+        "apartment-friendly",
+        "home",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_side_forearm_plank",
+      "name": "Side Forearm Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_plank_shoulder_tap",
+      "harderVariationId": "abs_core_ab_wheel_kneeling_rollout",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "obliques",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_knee_supported_side_plank",
+      "name": "Knee-Supported Side Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_incline_wall_or_bench_plank",
+      "harderVariationId": "abs_core_plank_shoulder_tap",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "home",
+        "obliques",
+        "pregnancy-safe",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_star_elevated_leg_side_plank",
+      "name": "Star Elevated-Leg Side Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_long_lever_extended_forearm_plank",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "obliques",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_side_plank_hip_dip",
+      "name": "Side Plank Hip Dip",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_scissor_cross_over_kick",
+      "harderVariationId": "abs_core_supine_straight_leg_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_side_plank_thread_the_needle",
+      "name": "Side Plank Thread-the-Needle",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_hanging_oblique_corner_knee_raise",
+      "harderVariationId": "abs_core_supine_windshield_wiper_bent_knee",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "mobility",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_plank_shoulder_tap",
+      "name": "Plank Shoulder Tap",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_knee_supported_side_plank",
+      "harderVariationId": "abs_core_side_forearm_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "abs-core",
+        "anti-rotation",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_plank_commandos_up_down",
+      "name": "Plank Commandos Up-Down",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_plank_body_saw_rock",
+      "name": "Plank Body Saw Rock",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_hollow_body_isometric_hold",
+      "harderVariationId": "abs_core_plank_reach_out_alternating",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "anti-extension",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_plank_reach_out_alternating",
+      "name": "Plank Reach-Out Alternating",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_plank_body_saw_rock",
+      "harderVariationId": "abs_core_rkc_max_tension_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "anti-rotation",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_three_point_single_leg_plank",
+      "name": "Three-Point Single-Leg Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_stability_ball_stir_the_pot_plank",
+      "harderVariationId": "abs_core_copenhagen_adductor_side_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_reverse_plank_bridge_hold",
+      "name": "Reverse Plank Bridge Hold",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_rkc_max_tension_plank",
+      "harderVariationId": "abs_core_stability_ball_stir_the_pot_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "posterior-core",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_bear_crawl_hover_hold",
+      "name": "Bear Crawl Hover Hold",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "abs_core_forearm_front_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "deep-core",
+        "home",
+        "low-impact",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_copenhagen_adductor_side_plank",
+      "name": "Copenhagen Adductor Side Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_three_point_single_leg_plank",
+      "harderVariationId": "abs_core_long_lever_extended_forearm_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "adductors",
+        "advanced",
+        "home",
+        "obliques",
+        "sports",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_dead_bug_alternating_limb_lower",
+      "name": "Dead Bug Alternating Limb Lower",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_captain_s_chair_knee_raise",
+      "harderVariationId": "abs_core_dumbbell_standing_side_bend",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "deep-core",
+        "home",
+        "low-impact",
+        "lower-back-friendly",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_bird_dog_opposite_reach",
+      "name": "Bird-Dog Opposite Reach",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "abs_core_dumbbell_hollow_pullover",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "deep-core",
+        "home",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_basic_abdominal_crunch",
+      "name": "Basic Abdominal Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "abs_core_bent_knee_leg_lowering",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "silent",
+        "small-space",
+        "upper-abs"
+      ]
+    },
+    {
+      "id": "abs_core_reverse_pelvic_tilt_crunch",
+      "name": "Reverse Pelvic-Tilt Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_kneeling_cable_rope_crunch",
+      "harderVariationId": "abs_core_seated_ab_crunch_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lower-abs",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_bicycle_alternating_crunch",
+      "name": "Bicycle Alternating Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "abs_core_seated_russian_twist",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_heel_touch_penguin_crunch",
+      "name": "Heel Touch Penguin Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.7,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_hanging_knee_raise",
+      "harderVariationId": "abs_core_kneeling_cable_rope_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_seated_russian_twist",
+      "name": "Seated Russian Twist",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_bicycle_alternating_crunch",
+      "harderVariationId": "abs_core_seated_torso_rotation_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_supine_straight_leg_raise",
+      "name": "Supine Straight-Leg Raise",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_side_plank_hip_dip",
+      "harderVariationId": "abs_core_weighted_dumbbell_dead_bug",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "lower-abs",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_bent_knee_leg_lowering",
+      "name": "Bent-Knee Leg Lowering",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_basic_abdominal_crunch",
+      "harderVariationId": "abs_core_captain_s_chair_knee_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lower-abs",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_flutter_kick_core_drill",
+      "name": "Flutter Kick Core Drill",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_dumbbell_sit_up_overhead_press",
+      "harderVariationId": "abs_core_hanging_straight_leg_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "lower-abs",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_scissor_cross_over_kick",
+      "name": "Scissor Cross-Over Kick",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_hanging_straight_leg_raise",
+      "harderVariationId": "abs_core_side_plank_hip_dip",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "lower-abs",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_hollow_body_isometric_hold",
+      "name": "Hollow Body Isometric Hold",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_barbell_kneeling_ab_rollout",
+      "harderVariationId": "abs_core_plank_body_saw_rock",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "deep-core",
+        "gymnastics",
+        "home",
+        "intermediate",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_hollow_body_rock",
+      "name": "Hollow Body Rock",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_hanging_toes_to_bar",
+      "harderVariationId": "abs_core_stability_ball_pike_roll_in",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "apartment-friendly",
+        "gymnastics",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_tuck_up_core_snap",
+      "name": "Tuck-Up Core Snap",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_toe_touch_vertical_crunch",
+      "harderVariationId": "abs_core_alternating_single_leg_v_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "full-abs",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_v_up_pike_snap",
+      "name": "V-Up Pike Snap",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_trx_atomic_suspended_pike",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "apartment-friendly",
+        "full-abs",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_alternating_single_leg_v_up",
+      "name": "Alternating Single-Leg V-Up",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_tuck_up_core_snap",
+      "harderVariationId": "abs_core_decline_bench_weighted_sit_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "full-abs",
+        "home",
+        "intermediate",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_toe_touch_vertical_crunch",
+      "name": "Toe Touch Vertical Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_standing_side_oblique_crunch",
+      "harderVariationId": "abs_core_tuck_up_core_snap",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "silent",
+        "upper-abs"
+      ]
+    },
+    {
+      "id": "abs_core_supine_windshield_wiper_bent_knee",
+      "name": "Supine Windshield Wiper Bent-Knee",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_side_plank_thread_the_needle",
+      "harderVariationId": "abs_core_weighted_dumbbell_russian_twist",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_supine_straight_leg_windshield_wiper",
+      "name": "Supine Straight-Leg Windshield Wiper",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_weighted_dumbbell_russian_twist",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "apartment-friendly",
+        "home",
+        "obliques",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_standing_cross_body_knee_to_elbow_crunch",
+      "name": "Standing Cross-Body Knee-to-Elbow Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_seated_torso_rotation_machine",
+      "harderVariationId": "abs_core_cable_high_to_low_diagonal_woodchop",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent",
+        "standing-abs"
+      ]
+    },
+    {
+      "id": "abs_core_standing_side_oblique_crunch",
+      "name": "Standing Side Oblique Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_stability_ball_crunch",
+      "harderVariationId": "abs_core_toe_touch_vertical_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent",
+        "standing-abs"
+      ]
+    },
+    {
+      "id": "abs_core_slow_controlled_mountain_climber",
+      "name": "Slow Controlled Mountain Climber",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_weighted_dumbbell_russian_twist",
+      "name": "Weighted Dumbbell Russian Twist",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_supine_windshield_wiper_bent_knee",
+      "harderVariationId": "abs_core_supine_straight_leg_windshield_wiper",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "home",
+        "intermediate",
+        "obliques",
+        "reps",
+        "weighted"
+      ]
+    },
+    {
+      "id": "abs_core_weighted_dumbbell_dead_bug",
+      "name": "Weighted Dumbbell Dead Bug",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_supine_straight_leg_raise",
+      "harderVariationId": "abs_core_hanging_toes_to_bar",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "deep-core",
+        "home",
+        "intermediate",
+        "reps",
+        "weighted"
+      ]
+    },
+    {
+      "id": "abs_core_dumbbell_standing_side_bend",
+      "name": "Dumbbell Standing Side Bend",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_dead_bug_alternating_limb_lower",
+      "harderVariationId": "abs_core_hanging_knee_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "obliques",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_dumbbell_woodchopper_high_to_low",
+      "name": "Dumbbell Woodchopper High-to-Low",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_cable_low_to_high_reverse_woodchop",
+      "harderVariationId": "abs_core_hanging_oblique_corner_knee_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "home",
+        "intermediate",
+        "obliques",
+        "reps",
+        "rotational-power"
+      ]
+    },
+    {
+      "id": "abs_core_dumbbell_sit_up_overhead_press",
+      "name": "Dumbbell Sit-Up Overhead Press",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_decline_bench_weighted_sit_up",
+      "harderVariationId": "abs_core_flutter_kick_core_drill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "full-abs",
+        "home",
+        "intermediate",
+        "reps",
+        "weighted"
+      ]
+    },
+    {
+      "id": "abs_core_dumbbell_hollow_pullover",
+      "name": "Dumbbell Hollow Pullover",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "abs_core_bird_dog_opposite_reach",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "anti-extension",
+        "home",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_hanging_knee_raise",
+      "name": "Hanging Knee Raise",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_dumbbell_standing_side_bend",
+      "harderVariationId": "abs_core_heel_touch_penguin_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "beginner",
+        "grip",
+        "gym",
+        "lower-abs",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_hanging_straight_leg_raise",
+      "name": "Hanging Straight-Leg Raise",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_flutter_kick_core_drill",
+      "harderVariationId": "abs_core_scissor_cross_over_kick",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "calisthenics",
+        "gym",
+        "intermediate",
+        "lower-abs",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_hanging_toes_to_bar",
+      "name": "Hanging Toes-to-Bar",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_weighted_dumbbell_dead_bug",
+      "harderVariationId": "abs_core_hollow_body_rock",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "calisthenics",
+        "full-abs",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_hanging_oblique_corner_knee_raise",
+      "name": "Hanging Oblique Corner Knee Raise",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_dumbbell_woodchopper_high_to_low",
+      "harderVariationId": "abs_core_side_plank_thread_the_needle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "gym",
+        "intermediate",
+        "obliques",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_captain_s_chair_knee_raise",
+      "name": "Captain's Chair Knee Raise",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_bent_knee_leg_lowering",
+      "harderVariationId": "abs_core_dead_bug_alternating_limb_lower",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "beginner",
+        "gym",
+        "lower-abs",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_decline_bench_weighted_sit_up",
+      "name": "Decline Bench Weighted Sit-Up",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench",
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_alternating_single_leg_v_up",
+      "harderVariationId": "abs_core_dumbbell_sit_up_overhead_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "gym",
+        "intermediate",
+        "reps",
+        "upper-abs",
+        "weighted"
+      ]
+    },
+    {
+      "id": "abs_core_kneeling_cable_rope_crunch",
+      "name": "Kneeling Cable Rope Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_heel_touch_penguin_crunch",
+      "harderVariationId": "abs_core_reverse_pelvic_tilt_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "beginner",
+        "cable",
+        "gym",
+        "hypertrophy",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_standing_cable_pallof_anti_rotation_press",
+      "name": "Standing Cable Pallof Anti-Rotation Press",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "anti-rotation",
+        "beginner",
+        "cable",
+        "core-stability",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_cable_high_to_low_diagonal_woodchop",
+      "name": "Cable High-to-Low Diagonal Woodchop",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_standing_cross_body_knee_to_elbow_crunch",
+      "harderVariationId": "abs_core_cable_low_to_high_reverse_woodchop",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "cable",
+        "gym",
+        "intermediate",
+        "obliques",
+        "reps",
+        "sports"
+      ]
+    },
+    {
+      "id": "abs_core_cable_low_to_high_reverse_woodchop",
+      "name": "Cable Low-to-High Reverse Woodchop",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_cable_high_to_low_diagonal_woodchop",
+      "harderVariationId": "abs_core_dumbbell_woodchopper_high_to_low",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "cable",
+        "gym",
+        "intermediate",
+        "obliques",
+        "reps",
+        "sports"
+      ]
+    },
+    {
+      "id": "abs_core_half_kneeling_cable_pallof_hold",
+      "name": "Half-Kneeling Cable Pallof Hold",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_forearm_front_plank",
+      "harderVariationId": "abs_core_high_straight_arm_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "anti-rotation",
+        "beginner",
+        "cable",
+        "gym",
+        "timed"
+      ]
+    },
+    {
+      "id": "abs_core_seated_ab_crunch_machine",
+      "name": "Seated Ab Crunch Machine",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_reverse_pelvic_tilt_crunch",
+      "harderVariationId": "abs_core_stability_ball_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "beginner",
+        "beginner-friendly",
+        "gym",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_seated_torso_rotation_machine",
+      "name": "Seated Torso Rotation Machine",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "abs_core_seated_russian_twist",
+      "harderVariationId": "abs_core_standing_cross_body_knee_to_elbow_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "beginner",
+        "gym",
+        "machine",
+        "obliques",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_ab_wheel_kneeling_rollout",
+      "name": "Ab Wheel Kneeling Rollout",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_side_forearm_plank",
+      "harderVariationId": "abs_core_barbell_kneeling_ab_rollout",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "anti-extension",
+        "home",
+        "intermediate",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "abs_core_barbell_kneeling_ab_rollout",
+      "name": "Barbell Kneeling Ab Rollout",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_ab_wheel_kneeling_rollout",
+      "harderVariationId": "abs_core_hollow_body_isometric_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "anti-extension",
+        "gym",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_stability_ball_crunch",
+      "name": "Stability Ball Crunch",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_seated_ab_crunch_machine",
+      "harderVariationId": "abs_core_standing_side_oblique_crunch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "abs_core_stability_ball_stir_the_pot_plank",
+      "name": "Stability Ball Stir-the-Pot Plank",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "abs_core_reverse_plank_bridge_hold",
+      "harderVariationId": "abs_core_three_point_single_leg_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "anti-extension",
+        "deep-core",
+        "home",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "abs_core_stability_ball_pike_roll_in",
+      "name": "Stability Ball Pike Roll-In",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_hollow_body_rock",
+      "harderVariationId": "abs_core_trx_atomic_suspended_pike",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "home",
+        "lower-abs",
+        "reps",
+        "stability"
+      ]
+    },
+    {
+      "id": "abs_core_trx_atomic_suspended_pike",
+      "name": "TRX Atomic Suspended Pike",
+      "aliases": [],
+      "category": "abs-core",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "trx"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "abs_core_stability_ball_pike_roll_in",
+      "harderVariationId": "abs_core_v_up_pike_snap",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs-core",
+        "advanced",
+        "core",
+        "home",
+        "reps",
+        "suspension"
+      ]
+    }
+  ]
+}

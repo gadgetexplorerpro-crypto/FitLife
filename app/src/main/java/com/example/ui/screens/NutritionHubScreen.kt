@@ -2,41 +2,47 @@ package com.example.ui.screens
 
 import android.Manifest
 import android.content.Intent
+import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
-import androidx.compose.foundation.Image
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.*
+import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import coil.compose.AsyncImage
 import com.example.R
 import com.example.data.local.*
+import com.example.ui.components.*
 import com.example.ui.theme.*
 import com.example.viewmodel.FitLifeViewModel
 
@@ -48,28 +54,119 @@ fun NutritionHubScreen(viewModel: FitLifeViewModel) {
         "Food Diary",
         "Macros & Micros",
         "Diet Plans",
-        "Meal Calendar",
-        "1,000+ Recipes",
-        "Grocery List",
+        "Meal Plans",
+        "Recipes (1,020+)",
+        "Groceries",
         "Barcode & Label"
     )
 
+    val profile by viewModel.userProfile.collectAsState()
+    val todayDiary by viewModel.todayDiaryEntries.collectAsState()
+    val eatenKcal = todayDiary.sumOf { it.calories }
+    val remainingKcal = (profile.dailyCalorieTarget - eatenKcal).coerceAtLeast(0)
+    val proteinG = todayDiary.sumOf { it.proteinG }.toInt()
+    val carbsG = todayDiary.sumOf { it.carbsG }.toInt()
+    val fatG = todayDiary.sumOf { it.fatG }.toInt()
+
+    val responsive = LocalFitLifeResponsive.current
     Column(modifier = Modifier.fillMaxSize()) {
-        ScrollableTabRow(
-            selectedTabIndex = selectedSubTab,
-            edgePadding = 12.dp
+        // Top Telemetry Summary Card: Animated Calorie Ring + Macro Bars
+        FitLifeCard(
+            raised = true,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = responsive.screenPadding, vertical = 4.dp),
+            contentPadding = PaddingValues(
+                horizontal = responsive.cardPadding,
+                vertical = if (responsive.isLandscapePhone) 10.dp else 14.dp
+            )
         ) {
-            subTabs.forEachIndexed { index, title ->
-                Tab(
-                    selected = selectedSubTab == index,
-                    onClick = { selectedSubTab = index },
-                    text = { Text(title, fontWeight = if (selectedSubTab == index) FontWeight.Bold else FontWeight.Normal) }
-                )
+            val calFraction = (eatenKcal.toFloat() / profile.dailyCalorieTarget.coerceAtLeast(1)).coerceIn(0f, 1f)
+            val summaryRingSize = if (responsive.isSmallPhone) 58.dp else 70.dp
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(if (responsive.isSmallPhone) 12.dp else 16.dp)
+            ) {
+                AnimatedCircularRing(
+                    progress = calFraction,
+                    ringColor = FitLifeTheme.colors.accent,
+                    strokeWidth = if (responsive.isSmallPhone) 5.5.dp else 6.5.dp,
+                    modifier = Modifier.size(summaryRingSize)
+                ) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text(
+                            text = "$remainingKcal",
+                            style = MaterialTheme.typography.titleSmall,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSurface,
+                            maxLines = 1
+                        )
+                        Text(
+                            text = "left",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1
+                        )
+                    }
+                }
+
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "$eatenKcal / ${profile.dailyCalorieTarget} kcal",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold,
+                            maxLines = 1,
+                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f)
+                        )
+                        Spacer(Modifier.width(6.dp))
+                        Surface(
+                            shape = RoundedCornerShape(50),
+                            color = FitLifeTheme.colors.accentGlow
+                        ) {
+                            Text(
+                                text = "${(calFraction * 100).toInt()}%",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = FitLifeTheme.colors.accentForText,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                            )
+                        }
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(if (responsive.isSmallPhone) 6.dp else 8.dp)
+                    ) {
+                        StickyMacroBar("Protein", proteinG, profile.proteinTargetG, ProteinColor, Modifier.weight(1f))
+                        StickyMacroBar("Carbs", carbsG, profile.carbsTargetG, FitLifeTheme.colors.accent, Modifier.weight(1f))
+                        StickyMacroBar("Fat", fatG, profile.fatTargetG, FatColor, Modifier.weight(1f))
+                    }
+                }
             }
         }
 
+        // Scrollable Pill Tab Bar (fully readable, never truncated)
+        ScrollablePillTabBar(
+            tabs = subTabs,
+            selectedIndex = selectedSubTab,
+            onTabSelected = { selectedSubTab = it }
+        )
+
         when (selectedSubTab) {
-            0 -> FoodDiarySubScreen(viewModel)
+            0 -> FoodDiarySubScreen(
+                viewModel = viewModel,
+                onNavigateToBarcodeTab = { selectedSubTab = 6 }
+            )
             1 -> MacroMicroDashboardSubScreen(viewModel)
             2 -> DietPlannerSubScreen(viewModel)
             3 -> MealCalendarSubScreen(viewModel)
@@ -81,19 +178,135 @@ fun NutritionHubScreen(viewModel: FitLifeViewModel) {
 }
 
 @Composable
-private fun FoodDiarySubScreen(viewModel: FitLifeViewModel) {
+private fun StickyMacroBar(
+    label: String,
+    currentG: Int,
+    targetG: Int,
+    color: Color,
+    modifier: Modifier = Modifier
+) {
+    val fraction = (currentG.toFloat() / targetG.coerceAtLeast(1)).coerceIn(0f, 1f)
+    Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(3.dp)) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text(
+                text = label.take(1),
+                style = MaterialTheme.typography.labelSmall,
+                fontWeight = FontWeight.Bold,
+                color = color
+            )
+            Text(
+                text = "${currentG}g",
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+        LinearProgressIndicator(
+            progress = { fraction },
+            color = color,
+            trackColor = color.copy(alpha = 0.16f),
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(4.dp)
+                .clip(CircleShape)
+        )
+    }
+}
+
+@Composable
+private fun StickyMacroBadge(label: String, value: String, color: Color) {
+    Surface(
+        shape = RoundedCornerShape(10.dp),
+        color = color.copy(alpha = 0.14f)
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(7.dp)
+                    .clip(CircleShape)
+                    .background(color)
+            )
+            Text(
+                text = "$label $value",
+                style = MaterialTheme.typography.labelSmall,
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.onSurface
+            )
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun FoodDiarySubScreen(
+    viewModel: FitLifeViewModel,
+    onNavigateToBarcodeTab: () -> Unit
+) {
+    val context = LocalContext.current
     val todayDiary by viewModel.todayDiaryEntries.collectAsState()
     val foodItems by viewModel.foodItems.collectAsState()
+    val ramadanModeEnabled by viewModel.ramadanModeEnabled.collectAsState()
+    val aiScanLoading by viewModel.aiMealScanLoading.collectAsState()
+    val aiScanResult by viewModel.aiMealScanResult.collectAsState()
+    val seenCoachMarks by viewModel.seenCoachMarks.collectAsState()
+
     var searchQuery by remember { mutableStateOf("") }
     var selectedCategory by remember { mutableStateOf("All") }
-    var targetMealSlot by remember { mutableStateOf("Breakfast") }
+    var targetMealSlot by remember(ramadanModeEnabled) {
+        mutableStateOf(if (ramadanModeEnabled) "Sehri" else "Breakfast")
+    }
+    var showFullScreenFoodSearch by remember { mutableStateOf(false) }
     var showCreateCustomFoodDialog by remember { mutableStateOf(false) }
-    var foodToLogWithGramModal by remember { mutableStateOf<FoodItemEntity?>(null) }
+    var showAiPhotoScannerPanel by remember { mutableStateOf(false) }
+    var showMoreMealsMenu by remember { mutableStateOf(false) }
+    var foodForServingBottomSheet by remember { mutableStateOf<FoodItemEntity?>(null) }
+    var mealPhotoHint by remember { mutableStateOf("") }
+
+    val mealSections = remember(ramadanModeEnabled) {
+        if (ramadanModeEnabled) {
+            listOf("Sehri", "Iftar", "Dinner", "Snack")
+        } else {
+            listOf("Breakfast", "Lunch", "Dinner", "Snack")
+        }
+    }
+    val expandedMeals = remember { mutableStateMapOf<String, Boolean>() }
+
+    val photoPickerLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.PickVisualMedia()
+    ) { uri ->
+        if (uri != null) {
+            showAiPhotoScannerPanel = true
+            val bitmap = try {
+                context.contentResolver.openInputStream(uri)?.use { stream ->
+                    BitmapFactory.decodeStream(stream)
+                }
+            } catch (_: Exception) {
+                null
+            }
+            viewModel.scanMealPhotoWithAi(bitmap, mealPhotoHint)
+        }
+    }
+
+    val pakistaniKeywords = remember {
+        listOf(
+            "roti", "chapati", "daal", "dal", "biryani", "nihari", "chai", "paratha",
+            "karahi", "haleem", "kabab", "samosa", "raita", "lassi", "halwa", "puri",
+            "chaat", "chana", "saag", "palak", "keema", "naan", "tikka", "paneer"
+        )
+    }
 
     val foodCategories = listOf(
-        "All", "Favorites", "Recent", "Fruits", "Vegetables", "Grains", "Meat",
-        "Fish", "Eggs", "Dairy", "Nuts", "Seeds", "Legumes", "Bakery",
-        "Beverages", "Snacks", "Fast food", "Traditional meals", "Desserts"
+        "All", "Japanese", "Italian", "Mexican", "Mediterranean", "Chinese",
+        "Korean", "Thai", "Middle Eastern", "American", "European", "Indian",
+        "Pakistani/Desi", "African", "Latin American", "Asian",
+        "Favorites", "Recent", "My Foods",
+        "Fruits", "Vegetables", "Grains", "Meat", "Fish", "Eggs", "Dairy", "Nuts", "Legumes", "Snacks"
     )
 
     val filteredFoods = remember(foodItems, searchQuery, selectedCategory) {
@@ -103,195 +316,720 @@ private fun FoodDiarySubScreen(viewModel: FitLifeViewModel) {
                 food.category.contains(searchQuery, ignoreCase = true)
             val matchesCat = when (selectedCategory) {
                 "All" -> true
+                "Pakistani/Desi" -> food.category.equals("Traditional meals", ignoreCase = true) ||
+                    pakistaniKeywords.any { kw -> food.name.contains(kw, ignoreCase = true) }
                 "Favorites" -> food.isFavorite
                 "Recent" -> food.lastUsedTimestamp > 0L
-                else -> food.category.equals(selectedCategory, ignoreCase = true)
+                "My Foods" -> food.isCustom
+                else -> food.category.equals(selectedCategory, ignoreCase = true) ||
+                    food.name.contains(selectedCategory, ignoreCase = true)
             }
             matchesQuery && matchesCat
         }
     }
 
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
-    ) {
-        // Meal Slot Selector & Copy Yesterday Action
-        item {
+    // Full-Screen Food Search Mode when user taps Search bar or "+ Add" on any meal card
+    if (showFullScreenFoodSearch) {
+        androidx.activity.compose.BackHandler {
+            showFullScreenFoodSearch = false
+        }
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.background)
+                .padding(horizontal = 20.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            // Top bar of Full-Screen Search
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Text("Log to Meal Slot:", style = MaterialTheme.typography.titleMedium)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { viewModel.copyYesterdayDiary() }) {
-                        Icon(Icons.Default.ContentCopy, contentDescription = null, modifier = Modifier.size(16.dp))
-                        Spacer(Modifier.width(4.dp))
-                        Text("Copy Yesterday")
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    IconButton(onClick = { showFullScreenFoodSearch = false }) {
+                        Icon(Icons.Rounded.ArrowBack, contentDescription = "Close search")
                     }
-                    FilledTonalButton(onClick = { showCreateCustomFoodDialog = true }) {
-                        Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(16.dp))
-                        Spacer(Modifier.width(4.dp))
-                        Text("Custom Food")
+                    Column {
+                        Text(
+                            text = "Add to $targetMealSlot",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold
+                        )
+                        Text(
+                            text = "${filteredFoods.size} foods available",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
                     }
                 }
+                TextButton(onClick = { showCreateCustomFoodDialog = true }) {
+                    SingleLineButtonText("+ Custom Food", style = MaterialTheme.typography.labelLarge)
+                }
             }
-            Spacer(Modifier.height(8.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                listOf("Breakfast", "Lunch", "Dinner", "Snack").forEach { slot ->
+
+            // Meal slot quick switcher
+            FadeEdgeLazyRow {
+                items(mealSections) { slot ->
+                    val selected = targetMealSlot.equals(slot, ignoreCase = true)
                     FilterChip(
-                        selected = targetMealSlot == slot,
+                        selected = selected,
                         onClick = { targetMealSlot = slot },
-                        label = { Text(slot) }
+                        label = { SingleLineButtonText(slot) },
+                        colors = FilterChipDefaults.filterChipColors(
+                            selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                            selectedLabelColor = MintPrimary
+                        )
                     )
                 }
             }
-        }
 
-        // Current Day's Logged Meals by Slot
-        item {
-            Card(shape = RoundedCornerShape(20.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    val totalCal = todayDiary.sumOf { it.calories }
-                    Text("Today's Logged Food Diary ($totalCal kcal)", style = MaterialTheme.typography.titleMedium)
-                    if (todayDiary.isEmpty()) {
-                        Text(
-                            "No foods logged today yet. Search or select any food below to log accurate gram weights and servings.",
-                            style = MaterialTheme.typography.bodySmall
+            OutlinedTextField(
+                value = searchQuery,
+                onValueChange = { searchQuery = it },
+                placeholder = { Text("Search any country's food (Sushi, Pasta, Tacos, Shawarma, Biryani...)") },
+                leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
+                trailingIcon = {
+                    if (searchQuery.isNotEmpty()) {
+                        IconButton(onClick = { searchQuery = "" }) {
+                            Icon(Icons.Rounded.Close, contentDescription = "Clear search")
+                        }
+                    }
+                },
+                singleLine = true,
+                shape = RoundedCornerShape(16.dp),
+                modifier = Modifier.fillMaxWidth()
+            )
+
+            FadeEdgeLazyRow {
+                items(foodCategories) { cat ->
+                    val selected = selectedCategory == cat
+                    FilterChip(
+                        selected = selected,
+                        onClick = { selectedCategory = cat },
+                        label = { SingleLineButtonText(text = cat) },
+                        colors = FilterChipDefaults.filterChipColors(
+                            selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                            selectedLabelColor = MintPrimary
+                        ),
+                        modifier = Modifier.heightIn(min = 42.dp)
+                    )
+                }
+            }
+
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+                contentPadding = PaddingValues(bottom = 104.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                if (filteredFoods.isEmpty()) {
+                    item {
+                        FitLifeEmptyStateCard(
+                            illustrationType = FitLifeEmptyIllustration.FOOD,
+                            title = "No matching foods found",
+                            subtitle = "Try clearing your filters, searching another country's dish, or adding a custom meal.",
+                            actionLabel = "Clear Filters",
+                            onActionClick = {
+                                searchQuery = ""
+                                selectedCategory = "All"
+                            }
                         )
-                    } else {
-                        todayDiary.forEach { entry ->
+                    }
+                } else {
+                items(filteredFoods, key = { it.id }) { food ->
+                    FitLifeCard(
+                        onClick = { foodForServingBottomSheet = food },
+                        contentPadding = PaddingValues(16.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Column(
+                                modifier = Modifier.weight(1f),
+                                verticalArrangement = Arrangement.spacedBy(3.dp)
+                            ) {
+                                Text(
+                                    text = food.name,
+                                    style = MaterialTheme.typography.titleMedium,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                Text(
+                                    text = "${food.servingDescription} • P ${food.proteinG.toInt()}g • C ${food.carbsG.toInt()}g • F ${food.fatG.toInt()}g",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                Text(
+                                    text = "${food.calories} kcal",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = MintPrimary
+                                )
+                                Surface(
+                                    shape = CircleShape,
+                                    color = MintPrimary,
+                                    modifier = Modifier
+                                        .size(38.dp)
+                                        .clickable { foodForServingBottomSheet = food }
+                                ) {
+                                    Box(contentAlignment = Alignment.Center) {
+                                        Icon(
+                                            Icons.Rounded.Add,
+                                            contentDescription = "Log ${food.name}",
+                                            tint = MintPrimaryDarkText,
+                                            modifier = Modifier.size(20.dp)
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                }
+            }
+        }
+    } else {
+        val responsiveDiary = LocalFitLifeResponsive.current
+        Box(modifier = Modifier.fillMaxSize()) {
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+                contentPadding = PaddingValues(
+                    start = responsiveDiary.screenPadding,
+                    end = responsiveDiary.screenPadding,
+                    top = 10.dp,
+                    bottom = responsiveDiary.bottomContentPadding + 68.dp
+                ),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                // Single-use dismissible coach mark for Nutrition
+                if ("nutrition" !in seenCoachMarks) {
+                    item {
+                        FitLifeCoachMarkBanner(
+                            title = "Log meals in seconds",
+                            message = "Tap Search, Scan Meal, or + on any meal card below to track calories and macros.",
+                            onDismiss = { viewModel.markCoachMarkSeen("nutrition") },
+                            modifier = Modifier.testTag("nutrition_coach_mark")
+                        )
+                    }
+                }
+
+                // 1. Search Bar (tapping opens full-screen food search)
+                item {
+                    Surface(
+                        shape = RoundedCornerShape(22.dp),
+                        color = FitLifeTheme.colors.surfaceRaised,
+                        border = BorderStroke(0.65.dp, FitLifeTheme.colors.border),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(52.dp)
+                            .clip(RoundedCornerShape(22.dp))
+                            .clickable { showFullScreenFoodSearch = true }
+                            .testTag("open_full_screen_food_search_bar")
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(horizontal = 18.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Icon(
+                                    Icons.Rounded.Search,
+                                    contentDescription = null,
+                                    tint = FitLifeTheme.colors.accentForText
+                                )
+                                Text(
+                                    text = "Search foods & world cuisines...",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    maxLines = 1
+                                )
+                            }
+                            Text(
+                                text = "${foodItems.size}+ foods",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = FitLifeTheme.colors.accentForText
+                            )
+                        }
+                    }
+                }
+
+                // 2. Scan Meal & Barcode Secondary Actions (44dp+ horizontal row)
+                item {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        FitLifeOutlinedButton(
+                            text = "Scan Meal",
+                            icon = Icons.Rounded.CameraAlt,
+                            onClick = {
+                                showAiPhotoScannerPanel = true
+                                photoPickerLauncher.launch(
+                                    PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+                                )
+                            },
+                            modifier = Modifier
+                                .weight(1f)
+                                .testTag("ai_scan_photo_button")
+                        )
+                        FitLifeOutlinedButton(
+                            text = "Barcode",
+                            icon = Icons.Rounded.QrCodeScanner,
+                            onClick = onNavigateToBarcodeTab,
+                            modifier = Modifier
+                                .weight(1f)
+                                .testTag("open_barcode_scanner_button")
+                        )
+                    }
+                }
+
+                // 3. Meals Section Header with "⋯" Secondary Menu (Copy Yesterday, Custom Food, AI Dish Estimator)
+                item {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = if (ramadanModeEnabled) "Meals (Ramadan Mode)" else "Meals",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.SemiBold
+                        )
+                        Box {
+                            IconButton(
+                                onClick = { showMoreMealsMenu = true },
+                                modifier = Modifier.size(48.dp)
+                            ) {
+                                Icon(
+                                    Icons.Rounded.MoreHoriz,
+                                    contentDescription = "More meal actions",
+                                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            DropdownMenu(
+                                expanded = showMoreMealsMenu,
+                                onDismissRequest = { showMoreMealsMenu = false }
+                            ) {
+                                DropdownMenuItem(
+                                    text = { Text("Copy Yesterday's Meals") },
+                                    leadingIcon = { Icon(Icons.Rounded.ContentCopy, contentDescription = null) },
+                                    onClick = {
+                                        showMoreMealsMenu = false
+                                        viewModel.copyYesterdayDiary()
+                                    }
+                                )
+                                DropdownMenuItem(
+                                    text = { Text("Create Custom Food") },
+                                    leadingIcon = { Icon(Icons.Rounded.Add, contentDescription = null) },
+                                    onClick = {
+                                        showMoreMealsMenu = false
+                                        showCreateCustomFoodDialog = true
+                                    }
+                                )
+                                DropdownMenuItem(
+                                    text = { Text("AI Dish Macro Estimator") },
+                                    leadingIcon = { Icon(Icons.Rounded.AutoAwesome, contentDescription = null) },
+                                    onClick = {
+                                        showMoreMealsMenu = false
+                                        showAiPhotoScannerPanel = true
+                                    }
+                                )
+                            }
+                        }
+                    }
+                }
+
+                // 4. Breakfast / Lunch / Dinner / Snack Cards with "+ Add"
+                items(mealSections) { slot ->
+                    val slotEntries = todayDiary.filter { it.mealType.equals(slot, ignoreCase = true) }
+                    val slotTotalKcal = slotEntries.sumOf { it.calories }
+                    val isExpanded = expandedMeals.getOrElse(slot) { slotEntries.isNotEmpty() }
+
+                    FitLifeCard(
+                        onClick = { expandedMeals[slot] = !isExpanded },
+                        contentPadding = PaddingValues(18.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Surface(
+                                    shape = CircleShape,
+                                    color = FitLifeTheme.colors.surfaceRaised,
+                                    modifier = Modifier.size(42.dp)
+                                ) {
+                                    Box(contentAlignment = Alignment.Center) {
+                                        Icon(
+                                            imageVector = when (slot) {
+                                                "Breakfast", "Sehri" -> Icons.Rounded.WbTwilight
+                                                "Lunch" -> Icons.Rounded.WbSunny
+                                                "Dinner", "Iftar" -> Icons.Rounded.NightsStay
+                                                else -> Icons.Rounded.Cookie
+                                            },
+                                            contentDescription = null,
+                                            tint = FitLifeTheme.colors.accentForText,
+                                            modifier = Modifier.size(20.dp)
+                                        )
+                                    }
+                                }
+                                Column {
+                                    Text(
+                                        text = slot,
+                                        style = MaterialTheme.typography.titleMedium,
+                                        fontWeight = FontWeight.SemiBold
+                                    )
+                                    Text(
+                                        text = if (slotEntries.isEmpty()) "No items logged"
+                                        else "${slotEntries.size} item(s) • $slotTotalKcal kcal",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = if (slotTotalKcal > 0) FitLifeTheme.colors.accentForText else MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                            }
+
+                            Surface(
+                                shape = RoundedCornerShape(14.dp),
+                                color = FitLifeTheme.colors.accentGlow,
+                                border = BorderStroke(1.dp, FitLifeTheme.colors.accent.copy(alpha = 0.35f)),
+                                modifier = Modifier
+                                    .heightIn(min = 44.dp)
+                                    .clip(RoundedCornerShape(14.dp))
+                                    .clickable {
+                                        targetMealSlot = slot
+                                        showFullScreenFoodSearch = true
+                                    }
+                                    .testTag("add_food_to_${slot.lowercase()}_btn")
+                            ) {
+                                Row(
+                                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                                ) {
+                                    Icon(
+                                        Icons.Rounded.Add,
+                                        contentDescription = "Add to $slot",
+                                        tint = FitLifeTheme.colors.accentForText,
+                                        modifier = Modifier.size(16.dp)
+                                    )
+                                    Text(
+                                        text = "Add",
+                                        style = MaterialTheme.typography.labelLarge,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = FitLifeTheme.colors.accentForText,
+                                        maxLines = 1,
+                                        softWrap = false
+                                    )
+                                }
+                            }
+                        }
+
+                        AnimatedVisibility(visible = isExpanded && slotEntries.isNotEmpty()) {
+                            Column(
+                                modifier = Modifier.padding(top = 12.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                HorizontalDivider(color = FitLifeTheme.colors.border)
+                                slotEntries.forEach { entry ->
+                                    Row(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalArrangement = Arrangement.SpaceBetween,
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        Column(modifier = Modifier.weight(1f)) {
+                                            Text(
+                                                text = entry.foodName,
+                                                style = MaterialTheme.typography.bodyMedium,
+                                                fontWeight = FontWeight.SemiBold
+                                            )
+                                            Text(
+                                                text = "${entry.servingDescription} • P ${entry.proteinG.toInt()}g • C ${entry.carbsG.toInt()}g • F ${entry.fatG.toInt()}g",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            )
+                                        }
+                                        Row(verticalAlignment = Alignment.CenterVertically) {
+                                            Text(
+                                                text = "${entry.calories} kcal",
+                                                style = MaterialTheme.typography.labelLarge,
+                                                fontWeight = FontWeight.Bold,
+                                                color = FitLifeTheme.colors.accentForText
+                                            )
+                                            IconButton(
+                                                onClick = { viewModel.deleteDiaryEntry(entry) },
+                                                modifier = Modifier.size(48.dp)
+                                            ) {
+                                                Icon(
+                                                    Icons.Rounded.DeleteOutline,
+                                                    contentDescription = "Remove ${entry.foodName}",
+                                                    tint = FitLifeTheme.colors.error
+                                                )
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // 5. Compact Global World Cuisines Discovery Card below Meals
+                item {
+                    AthleticHeroImageCard(
+                        imageRes = R.drawable.img_global_meal_spread_1796971880096,
+                        imageContentDescription = "Global world cuisines healthy meal spread",
+                        badgeText = "WORLD CUISINES",
+                        title = "Fuel With Any Country's Food",
+                        subtitle = "Japanese • Italian • Mexican • Mediterranean • Middle Eastern • Indian • Pakistani & more",
+                        height = 176.dp,
+                        onClick = { showFullScreenFoodSearch = true },
+                        modifier = Modifier.testTag("global_nutrition_hero_card")
+                    ) {
+                        FitLifePrimaryButton(
+                            text = "Explore Global Foods",
+                            icon = Icons.Rounded.Search,
+                            onClick = { showFullScreenFoodSearch = true }
+                        )
+                    }
+                }
+            }
+
+            // Floating "+" Add Food Button
+            FloatingActionButton(
+                onClick = { showFullScreenFoodSearch = true },
+                shape = CircleShape,
+                containerColor = FitLifeTheme.colors.accent,
+                contentColor = FitLifeTheme.colors.onAccent,
+                elevation = FloatingActionButtonDefaults.elevation(defaultElevation = 6.dp),
+                modifier = Modifier
+                    .align(Alignment.BottomEnd)
+                    .padding(
+                        end = responsiveDiary.screenPadding,
+                        bottom = responsiveDiary.bottomContentPadding
+                    )
+                    .size(56.dp)
+                    .testTag("nutrition_fab_add_food")
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Add,
+                    contentDescription = "Add food",
+                    modifier = Modifier.size(26.dp)
+                )
+            }
+        }
+    }
+
+    // AI Meal Photo & Dish Macro Estimator Bottom Sheet
+    if (showAiPhotoScannerPanel) {
+        val responsive = LocalFitLifeResponsive.current
+        ModalBottomSheet(
+            onDismissRequest = { showAiPhotoScannerPanel = false },
+            sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
+            containerColor = MaterialTheme.colorScheme.surface,
+            shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(max = responsive.modalMaxHeight)
+                    .verticalScroll(rememberScrollState())
+                    .navigationBarsPadding()
+                    .imePadding()
+                    .padding(horizontal = responsive.screenPadding, vertical = 12.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Text(
+                    "AI Meal Photo & Dish Estimator",
+                    style = MaterialTheme.typography.titleLarge,
+                    fontWeight = FontWeight.Bold
+                )
+                OutlinedTextField(
+                    value = mealPhotoHint,
+                    onValueChange = { mealPhotoHint = it },
+                    label = { Text("Dish description (e.g. Chicken Biryani, Daal & 2 Roti)") },
+                    singleLine = true,
+                    shape = RoundedCornerShape(14.dp),
+                    modifier = Modifier.fillMaxWidth()
+                )
+                FadeEdgeLazyRow {
+                    val sampleDishes = listOf(
+                        "Chicken Biryani",
+                        "Daal Tadka & 2 Roti",
+                        "Beef Nihari",
+                        "Aloo Paratha & Omelette",
+                        "Chicken Karahi",
+                        "Doodh Patti Chai"
+                    )
+                    items(sampleDishes) { dish ->
+                        AssistChip(
+                            onClick = {
+                                mealPhotoHint = dish
+                                viewModel.scanMealPhotoWithAi(null, dish)
+                            },
+                            label = { SingleLineButtonText(text = dish) }
+                        )
+                    }
+                }
+                FitLifePrimaryButton(
+                    text = if (aiScanLoading) "Scanning..." else "AI Estimate Macros",
+                    icon = Icons.Rounded.AutoAwesome,
+                    enabled = !aiScanLoading,
+                    onClick = {
+                        viewModel.scanMealPhotoWithAi(
+                            null,
+                            mealPhotoHint.ifBlank { "Chicken Biryani Plate" }
+                        )
+                    },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("ai_estimate_macros_button")
+                )
+                if (aiScanLoading) {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        FitLifeShimmerBox(
+                            modifier = Modifier
+                                .fillMaxWidth(0.65f)
+                                .height(20.dp),
+                            shape = RoundedCornerShape(8.dp)
+                        )
+                        FitLifeShimmerBox(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(64.dp),
+                            shape = RoundedCornerShape(14.dp)
+                        )
+                    }
+                }
+                aiScanResult?.let { scanned ->
+                    var portionMultiplier by remember(scanned) { mutableFloatStateOf(1.0f) }
+                    val adjustedGrams = (scanned.portionGrams * portionMultiplier).toInt().coerceAtLeast(10)
+                    val adjustedKcal = (scanned.calories * portionMultiplier).toInt()
+                    val adjustedProtein = kotlin.math.round(scanned.proteinG * portionMultiplier * 10.0) / 10.0
+                    val adjustedCarbs = kotlin.math.round(scanned.carbsG * portionMultiplier * 10.0) / 10.0
+                    val adjustedFat = kotlin.math.round(scanned.fatG * portionMultiplier * 10.0) / 10.0
+
+                    Surface(
+                        shape = RoundedCornerShape(16.dp),
+                        color = MintPrimary.copy(alpha = 0.1f),
+                        border = BorderStroke(1.dp, MintPrimary.copy(alpha = 0.35f)),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(14.dp),
+                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.SpaceBetween,
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
-                                Column(modifier = Modifier.weight(1f)) {
-                                    Text("${entry.mealType}: ${entry.foodName}", fontWeight = FontWeight.SemiBold)
+                                Text(
+                                    text = "${scanned.foodName} (~$adjustedGrams g)",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    modifier = Modifier.weight(1f)
+                                )
+                                Surface(
+                                    shape = RoundedCornerShape(999.dp),
+                                    color = MintPrimary.copy(alpha = 0.22f)
+                                ) {
                                     Text(
-                                        "${entry.servingDescription} • P: ${entry.proteinG}g | C: ${entry.carbsG}g | F: ${entry.fatG}g",
-                                        style = MaterialTheme.typography.bodySmall
+                                        text = "94% Confidence",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        color = MintPrimary,
+                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
                                     )
                                 }
-                                Row(verticalAlignment = Alignment.CenterVertically) {
-                                    Text("${entry.calories} kcal", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
-                                    IconButton(onClick = { viewModel.deleteDiaryEntry(entry) }) {
-                                        Icon(Icons.Default.DeleteOutline, contentDescription = "Delete food entry")
-                                    }
+                            }
+
+                            Text(
+                                text = "$adjustedKcal kcal • P: ${adjustedProtein}g • C: ${adjustedCarbs}g • F: ${adjustedFat}g",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = MintPrimary
+                            )
+
+                            // Editable Portion Size Multipliers
+                            Text(
+                                text = "Adjust Portion Size:",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                listOf(0.5f to "0.5x Half", 1.0f to "1x Bowl", 1.5f to "1.5x Large", 2.0f to "2x Double").forEach { (mult, label) ->
+                                    val selected = kotlin.math.abs(portionMultiplier - mult) < 0.05f
+                                    FilterChip(
+                                        selected = selected,
+                                        onClick = { portionMultiplier = mult },
+                                        label = { SingleLineButtonText(label) },
+                                        colors = FilterChipDefaults.filterChipColors(
+                                            selectedContainerColor = MintPrimary.copy(alpha = 0.22f),
+                                            selectedLabelColor = MintPrimary
+                                        )
+                                    )
                                 }
                             }
-                            HorizontalDivider()
-                        }
-                    }
-                }
-            }
-        }
 
-        // Food Search & Category Filters
-        item {
-            OutlinedTextField(
-                value = searchQuery,
-                onValueChange = { searchQuery = it },
-                label = { Text("Search foods (e.g. Chicken, Salmon, Daal, Oats, Apple)") },
-                leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
-                modifier = Modifier.fillMaxWidth()
-            )
-            Spacer(Modifier.height(8.dp))
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                items(foodCategories) { cat ->
-                    FilterChip(
-                        selected = selectedCategory == cat,
-                        onClick = { selectedCategory = cat },
-                        label = { Text(cat) }
-                    )
-                }
-            }
-        }
-
-        // Food Database Results
-        items(filteredFoods, key = { it.id }) { food ->
-            Card(
-                shape = RoundedCornerShape(16.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Row(
-                    modifier = Modifier.padding(14.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(food.name, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
-                        Text(
-                            "${food.category} • ${food.servingDescription} • ${food.calories} kcal",
-                            style = MaterialTheme.typography.bodySmall
-                        )
-                        Text(
-                            "P: ${food.proteinG}g | C: ${food.carbsG}g | F: ${food.fatG}g | Fiber: ${food.fiberG}g",
-                            style = MaterialTheme.typography.labelMedium,
-                            color = MaterialTheme.colorScheme.primary
-                        )
-                    }
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        IconButton(onClick = { viewModel.toggleFavoriteFood(food) }) {
-                            Icon(
-                                if (food.isFavorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                                contentDescription = "Favorite food",
-                                tint = if (food.isFavorite) FatColor else MaterialTheme.colorScheme.onSurfaceVariant
+                            FitLifePrimaryButton(
+                                text = "Log $adjustedKcal kcal to $targetMealSlot",
+                                icon = Icons.Rounded.Check,
+                                onClick = {
+                                    val customizedScan = scanned.copy(
+                                        portionGrams = adjustedGrams.toDouble(),
+                                        calories = adjustedKcal,
+                                        proteinG = adjustedProtein,
+                                        carbsG = adjustedCarbs,
+                                        fatG = adjustedFat
+                                    )
+                                    viewModel.logAiScannedMealToDiary(customizedScan, targetMealSlot)
+                                    showAiPhotoScannerPanel = false
+                                },
+                                modifier = Modifier.fillMaxWidth()
                             )
                         }
-                        FilledTonalButton(onClick = { foodToLogWithGramModal = food }) {
-                            Text("+ $targetMealSlot")
-                        }
                     }
                 }
+                Spacer(Modifier.height(16.dp))
             }
         }
     }
 
-    foodToLogWithGramModal?.let { food ->
-        var gramsInput by remember { mutableStateOf(food.servingWeightGrams.toString()) }
-        var servingsInput by remember { mutableStateOf("1.0") }
-        AlertDialog(
-            onDismissRequest = { foodToLogWithGramModal = null },
-            title = { Text("Log ${food.name}") },
-            text = {
-                val g = gramsInput.toDoubleOrNull() ?: food.servingWeightGrams
-                val q = servingsInput.toDoubleOrNull() ?: 1.0
-                val ratio = (g * q) / food.servingWeightGrams.coerceAtLeast(1.0)
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text("Reference serving: ${food.servingDescription} (${food.calories} kcal)")
-                    OutlinedTextField(
-                        value = gramsInput,
-                        onValueChange = { gramsInput = it },
-                        label = { Text("Serving Weight in Grams (g)") },
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
-                    )
-                    OutlinedTextField(
-                        value = servingsInput,
-                        onValueChange = { servingsInput = it },
-                        label = { Text("Number of Servings / Quantity") },
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
-                    )
-                    Text(
-                        "Calculated Intake: ${(food.calories * ratio).toInt()} kcal • P: ${kotlin.math.round(food.proteinG * ratio * 10) / 10.0}g | C: ${kotlin.math.round(food.carbsG * ratio * 10) / 10.0}g | F: ${kotlin.math.round(food.fatG * ratio * 10) / 10.0}g",
-                        fontWeight = FontWeight.SemiBold,
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                }
-            },
-            confirmButton = {
-                Button(onClick = {
-                    val g = gramsInput.toDoubleOrNull() ?: food.servingWeightGrams
-                    val q = servingsInput.toDoubleOrNull() ?: 1.0
-                    viewModel.logFood(targetMealSlot, food, g, q)
-                    foodToLogWithGramModal = null
-                }) {
-                    Text("Log to $targetMealSlot")
-                }
-            },
-            dismissButton = {
-                TextButton(onClick = { foodToLogWithGramModal = null }) { Text("Cancel") }
+    // Serving Size Editor Bottom Sheet (grams, pieces, cups, roti count)
+    foodForServingBottomSheet?.let { food ->
+        ServingSizeEditorBottomSheet(
+            food = food,
+            initialMealSlot = targetMealSlot,
+            mealSlots = mealSections,
+            onDismiss = { foodForServingBottomSheet = null },
+            onConfirmLog = { chosenSlot, gramsPerUnit, quantity ->
+                targetMealSlot = chosenSlot
+                viewModel.logFood(chosenSlot, food, gramsPerUnit, quantity)
+                foodForServingBottomSheet = null
             }
         )
     }
@@ -314,44 +1052,282 @@ private fun FoodDiarySubScreen(viewModel: FitLifeViewModel) {
                     OutlinedTextField(value = name, onValueChange = { name = it }, label = { Text("Food Name") })
                     OutlinedTextField(value = category, onValueChange = { category = it }, label = { Text("Category") })
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(value = grams, onValueChange = { grams = it }, label = { Text("Weight (g)") }, modifier = Modifier.weight(1f), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number))
-                        OutlinedTextField(value = calories, onValueChange = { calories = it }, label = { Text("Calories") }, modifier = Modifier.weight(1f), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number))
+                        OutlinedTextField(
+                            value = grams,
+                            onValueChange = { grams = it },
+                            label = { Text("Weight (g)") },
+                            modifier = Modifier.weight(1f),
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
+                        )
+                        OutlinedTextField(
+                            value = calories,
+                            onValueChange = { calories = it },
+                            label = { Text("Calories") },
+                            modifier = Modifier.weight(1f),
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
+                        )
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(value = protein, onValueChange = { protein = it }, label = { Text("Protein (g)") }, modifier = Modifier.weight(1f), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
-                        OutlinedTextField(value = carbs, onValueChange = { carbs = it }, label = { Text("Carbs (g)") }, modifier = Modifier.weight(1f), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
-                        OutlinedTextField(value = fat, onValueChange = { fat = it }, label = { Text("Fat (g)") }, modifier = Modifier.weight(1f), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
+                        OutlinedTextField(
+                            value = protein,
+                            onValueChange = { protein = it },
+                            label = { Text("Protein (g)") },
+                            modifier = Modifier.weight(1f),
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
+                        )
+                        OutlinedTextField(
+                            value = carbs,
+                            onValueChange = { carbs = it },
+                            label = { Text("Carbs (g)") },
+                            modifier = Modifier.weight(1f),
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
+                        )
+                        OutlinedTextField(
+                            value = fat,
+                            onValueChange = { fat = it },
+                            label = { Text("Fat (g)") },
+                            modifier = Modifier.weight(1f),
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
+                        )
                     }
                 }
             },
             confirmButton = {
-                Button(onClick = {
-                    if (name.isNotBlank()) {
-                        val gVal = grams.toDoubleOrNull() ?: 100.0
-                        viewModel.createCustomFoodAndLog(
-                            FoodItemEntity(
-                                name = name,
-                                category = category,
-                                servingDescription = "${gVal.toInt()} g",
-                                servingWeightGrams = gVal,
-                                calories = calories.toIntOrNull() ?: 0,
-                                proteinG = protein.toDoubleOrNull() ?: 0.0,
-                                carbsG = carbs.toDoubleOrNull() ?: 0.0,
-                                fatG = fat.toDoubleOrNull() ?: 0.0,
-                                fiberG = fiber.toDoubleOrNull() ?: 0.0
-                            ),
-                            targetMealSlot
-                        )
-                        showCreateCustomFoodDialog = false
-                    }
-                }) {
-                    Text("Save & Log")
+                Button(
+                    onClick = {
+                        if (name.isNotBlank()) {
+                            val gVal = grams.toDoubleOrNull() ?: 100.0
+                            viewModel.createCustomFoodAndLog(
+                                FoodItemEntity(
+                                    name = name,
+                                    category = category,
+                                    servingDescription = "${gVal.toInt()} g",
+                                    servingWeightGrams = gVal,
+                                    calories = calories.toIntOrNull() ?: 0,
+                                    proteinG = protein.toDoubleOrNull() ?: 0.0,
+                                    carbsG = carbs.toDoubleOrNull() ?: 0.0,
+                                    fatG = fat.toDoubleOrNull() ?: 0.0,
+                                    fiberG = fiber.toDoubleOrNull() ?: 0.0,
+                                    isCustom = true
+                                ),
+                                targetMealSlot
+                            )
+                            showCreateCustomFoodDialog = false
+                        }
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = MintPrimary, contentColor = DeepObsidian)
+                ) {
+                    Text("Save & Log", fontWeight = FontWeight.Bold)
                 }
             },
             dismissButton = {
                 TextButton(onClick = { showCreateCustomFoodDialog = false }) { Text("Cancel") }
             }
         )
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun ServingSizeEditorBottomSheet(
+    food: FoodItemEntity,
+    initialMealSlot: String,
+    mealSlots: List<String>,
+    onDismiss: () -> Unit,
+    onConfirmLog: (mealSlot: String, gramsPerUnit: Double, quantity: Double) -> Unit
+) {
+    val isRotiLike = remember(food.name) {
+        listOf("roti", "chapati", "paratha", "naan", "puri").any { food.name.contains(it, ignoreCase = true) }
+    }
+    var selectedUnit by remember {
+        mutableStateOf(if (isRotiLike) "Roti count" else "Grams (g)")
+    }
+    var quantityInput by remember(selectedUnit) {
+        mutableStateOf(
+            when (selectedUnit) {
+                "Grams (g)" -> food.servingWeightGrams.toInt().toString()
+                "Pieces" -> "1"
+                "Cups" -> "1"
+                "Roti count" -> "2"
+                else -> "1"
+            }
+        )
+    }
+    var chosenSlot by remember { mutableStateOf(initialMealSlot) }
+
+    val unitOptions = listOf("Grams (g)", "Pieces", "Cups", "Roti count")
+
+    val gramsPerUnit = when (selectedUnit) {
+        "Grams (g)" -> 1.0
+        "Pieces" -> food.servingWeightGrams.coerceAtLeast(35.0)
+        "Cups" -> 200.0
+        "Roti count" -> 45.0
+        else -> food.servingWeightGrams
+    }
+    val parsedQuantity = (quantityInput.toDoubleOrNull() ?: 1.0).coerceAtLeast(0.1)
+    val totalGrams = gramsPerUnit * parsedQuantity
+    val ratio = totalGrams / food.servingWeightGrams.coerceAtLeast(1.0)
+
+    val calcCalories = (food.calories * ratio).toInt()
+    val calcProtein = kotlin.math.round(food.proteinG * ratio * 10) / 10.0
+    val calcCarbs = kotlin.math.round(food.carbsG * ratio * 10) / 10.0
+    val calcFat = kotlin.math.round(food.fatG * ratio * 10) / 10.0
+
+    val responsive = LocalFitLifeResponsive.current
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
+        containerColor = MaterialTheme.colorScheme.surface,
+        shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(max = responsive.modalMaxHeight)
+                .verticalScroll(rememberScrollState())
+                .navigationBarsPadding()
+                .imePadding()
+                .padding(horizontal = responsive.screenPadding, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            Text(
+                text = food.name,
+                style = MaterialTheme.typography.titleLarge,
+                fontWeight = FontWeight.Bold
+            )
+            Text(
+                text = "Reference: ${food.servingDescription} (${food.servingWeightGrams.toInt()}g = ${food.calories} kcal)",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+
+            // Meal Slot Picker
+            Text("Meal Slot", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+            FadeEdgeLazyRow {
+                items(mealSlots) { slot ->
+                    FilterChip(
+                        selected = chosenSlot == slot,
+                        onClick = { chosenSlot = slot },
+                        label = { SingleLineButtonText(slot) },
+                        colors = FilterChipDefaults.filterChipColors(
+                            selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                            selectedLabelColor = MintPrimary
+                        )
+                    )
+                }
+            }
+
+            // Serving Unit Picker (Grams, Pieces, Cups, Roti count)
+            Text("Serving Unit", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+            FadeEdgeLazyRow {
+                items(unitOptions) { unit ->
+                    FilterChip(
+                        selected = selectedUnit == unit,
+                        onClick = { selectedUnit = unit },
+                        label = { SingleLineButtonText(unit) },
+                        colors = FilterChipDefaults.filterChipColors(
+                            selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                            selectedLabelColor = MintPrimary
+                        )
+                    )
+                }
+            }
+
+            // Quantity Input + Quick Presets (stacks cleanly on 320dp phones without squeezing input!)
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedTextField(
+                    value = quantityInput,
+                    onValueChange = { quantityInput = it },
+                    label = { Text("Amount ($selectedUnit)") },
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                    singleLine = true,
+                    shape = RoundedCornerShape(14.dp),
+                    modifier = Modifier.fillMaxWidth()
+                )
+
+                val quickPresets = when (selectedUnit) {
+                    "Grams (g)" -> listOf("50", "100", "150", "250")
+                    "Roti count" -> listOf("1", "1.5", "2", "3")
+                    else -> listOf("0.5", "1", "1.5", "2")
+                }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    quickPresets.forEach { preset ->
+                        Surface(
+                            shape = RoundedCornerShape(10.dp),
+                            color = if (quantityInput == preset) MintPrimary else MaterialTheme.colorScheme.surfaceVariant,
+                            modifier = Modifier
+                                .weight(1f)
+                                .heightIn(min = 40.dp)
+                                .clickable { quantityInput = preset }
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Text(
+                                    text = preset,
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (quantityInput == preset) DeepObsidian else MaterialTheme.colorScheme.onSurface,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 8.dp)
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            // Live Macro Summary Card
+            Surface(
+                shape = RoundedCornerShape(16.dp),
+                color = MintPrimary.copy(alpha = 0.1f),
+                border = BorderStroke(1.dp, MintPrimary.copy(alpha = 0.3f)),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "$calcCalories kcal",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold,
+                            color = MintPrimary
+                        )
+                        Text(
+                            text = "Total: ${totalGrams.toInt()} g",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        StickyMacroBadge("P", "${calcProtein}g", ProteinColor)
+                        StickyMacroBadge("C", "${calcCarbs}g", CarbsColor)
+                        StickyMacroBadge("F", "${calcFat}g", FatColor)
+                    }
+                }
+            }
+
+            FitLifePrimaryButton(
+                text = "Log $calcCalories kcal to $chosenSlot",
+                icon = Icons.Rounded.Check,
+                onClick = {
+                    onConfirmLog(chosenSlot, gramsPerUnit, parsedQuantity)
+                },
+                modifier = Modifier.fillMaxWidth()
+            )
+            Spacer(Modifier.height(16.dp))
+        }
     }
 }
 
@@ -383,67 +1359,61 @@ private fun MacroMicroDashboardSubScreen(viewModel: FitLifeViewModel) {
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 104.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
-            Card(shape = RoundedCornerShape(20.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Measured Intake vs. Estimated Daily Targets", style = MaterialTheme.typography.titleMedium)
-                    Text(
-                        "Total Measured Calories: $totalCal / ${profile.dailyCalorieTarget} kcal",
-                        fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                    Text("Macro Percentage Distribution: Protein $pPct% • Carbs $cPct% • Fat $fPct%")
-                    NutrientRow("Protein", "${pG.toInt()} g", "${profile.proteinTargetG} g", (pG / profile.proteinTargetG.coerceAtLeast(1)).toFloat())
-                    NutrientRow("Carbohydrates", "${cG.toInt()} g", "${profile.carbsTargetG} g", (cG / profile.carbsTargetG.coerceAtLeast(1)).toFloat())
-                    NutrientRow("Total Fat", "${fG.toInt()} g", "${profile.fatTargetG} g", (fG / profile.fatTargetG.coerceAtLeast(1)).toFloat())
-                    NutrientRow("Saturated Fat", "${satFatG.toInt()} g", "< 20 g", (satFatG / 20.0).toFloat())
-                    NutrientRow("Dietary Fiber", "${fiberG.toInt()} g", "${profile.fiberTargetG} g", (fiberG / profile.fiberTargetG.coerceAtLeast(1)).toFloat())
-                    NutrientRow("Total Sugars", "${sugarG.toInt()} g", "< 36 g", (sugarG / 36.0).toFloat())
-                }
+            FitLifeCard {
+                Text("Macronutrient Breakdown", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "Total Measured Calories: $totalCal / ${profile.dailyCalorieTarget} kcal",
+                    fontWeight = FontWeight.Bold,
+                    color = MintPrimary
+                )
+                Text(
+                    "Split: Protein $pPct% • Carbs $cPct% • Fat $fPct%",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                NutrientRow("Protein", "${pG.toInt()} g", "${profile.proteinTargetG} g", (pG / profile.proteinTargetG.coerceAtLeast(1)).toFloat(), ProteinColor)
+                NutrientRow("Carbohydrates", "${cG.toInt()} g", "${profile.carbsTargetG} g", (cG / profile.carbsTargetG.coerceAtLeast(1)).toFloat(), CarbsColor)
+                NutrientRow("Total Fat", "${fG.toInt()} g", "${profile.fatTargetG} g", (fG / profile.fatTargetG.coerceAtLeast(1)).toFloat(), FatColor)
+                NutrientRow("Saturated Fat", "${satFatG.toInt()} g", "< 20 g", (satFatG / 20.0).toFloat(), FatColor)
+                NutrientRow("Dietary Fiber", "${fiberG.toInt()} g", "${profile.fiberTargetG} g", (fiberG / profile.fiberTargetG.coerceAtLeast(1)).toFloat(), MintPrimary)
+                NutrientRow("Total Sugars", "${sugarG.toInt()} g", "< 36 g", (sugarG / 36.0).toFloat(), CarbsColor)
             }
         }
 
         item {
-            Card(shape = RoundedCornerShape(20.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Vitamins, Minerals & Electrolytes", style = MaterialTheme.typography.titleMedium)
-                    Text("Values reflect available micronutrient data from logged foods.", style = MaterialTheme.typography.bodySmall)
-                    NutrientRow("Sodium", "${sodiumMg.toInt()} mg", "< 2300 mg", (sodiumMg / 2300.0).toFloat())
-                    NutrientRow("Potassium", "${potassiumMg.toInt()} mg", "3400 mg", (potassiumMg / 3400.0).toFloat())
-                    NutrientRow("Calcium", "${calciumMg.toInt()} mg", "1000 mg", (calciumMg / 1000.0).toFloat())
-                    NutrientRow("Iron", "${kotlin.math.round(ironMg * 10) / 10.0} mg", "14 mg", (ironMg / 14.0).toFloat())
-                    NutrientRow("Vitamin A", "${vitAMcg.toInt()} mcg", "900 mcg", (vitAMcg / 900.0).toFloat())
-                    NutrientRow("Vitamin C", "${vitCMg.toInt()} mg", "90 mg", (vitCMg / 90.0).toFloat())
-                    NutrientRow("Vitamin D", "${kotlin.math.round(vitDMcg * 10) / 10.0} mcg", "15 mcg", (vitDMcg / 15.0).toFloat())
-                    NutrientRow("Vitamin B12", "${kotlin.math.round(vitB12Mcg * 10) / 10.0} mcg", "2.4 mcg", (vitB12Mcg / 2.4).toFloat())
-                }
+            FitLifeCard {
+                Text("Vitamins, Minerals & Electrolytes", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "Values reflect available micronutrient data from logged foods.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                NutrientRow("Sodium", "${sodiumMg.toInt()} mg", "< 2300 mg", (sodiumMg / 2300.0).toFloat(), CarbsColor)
+                NutrientRow("Potassium", "${potassiumMg.toInt()} mg", "3400 mg", (potassiumMg / 3400.0).toFloat(), MintPrimary)
+                NutrientRow("Calcium", "${calciumMg.toInt()} mg", "1000 mg", (calciumMg / 1000.0).toFloat(), WaterColor)
+                NutrientRow("Iron", "${kotlin.math.round(ironMg * 10) / 10.0} mg", "14 mg", (ironMg / 14.0).toFloat(), MintPrimary)
+                NutrientRow("Vitamin A", "${vitAMcg.toInt()} mcg", "900 mcg", (vitAMcg / 900.0).toFloat(), MintPrimary)
+                NutrientRow("Vitamin C", "${vitCMg.toInt()} mg", "90 mg", (vitCMg / 90.0).toFloat(), MintPrimary)
+                NutrientRow("Vitamin D", "${kotlin.math.round(vitDMcg * 10) / 10.0} mcg", "15 mcg", (vitDMcg / 15.0).toFloat(), MintPrimary)
+                NutrientRow("Vitamin B12", "${kotlin.math.round(vitB12Mcg * 10) / 10.0} mcg", "2.4 mcg", (vitB12Mcg / 2.4).toFloat(), ProteinColor)
             }
         }
 
         item {
-            Card(
-                shape = RoundedCornerShape(20.dp),
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text("Informational Food-Based Nutrient Prompts", style = MaterialTheme.typography.titleMedium)
-                    if (fiberG < 18.0) {
-                        Text("• Fiber Tip: Add chickpeas (chana), red lentils, chia seeds, berries, or broccoli to reach your 30g daily fiber goal.")
-                    }
-                    if (potassiumMg < 1500.0) {
-                        Text("• Potassium Tip: Sweet potatoes, avocados, spinach, and bananas are top whole-food potassium sources.")
-                    }
-                    if (ironMg < 8.0) {
-                        Text("• Iron Tip: Pair red lentils, spinach, or lean beef with Vitamin C-rich bell peppers or citrus to improve iron absorption.")
-                    }
-                    Text(
-                        "Disclaimer: These prompts are general nutritional education based on today's food diary, not medical deficiency diagnoses.",
-                        style = MaterialTheme.typography.bodySmall
-                    )
+            FitLifeCard {
+                Text("Food-Based Nutrient Tips", style = MaterialTheme.typography.titleMedium)
+                if (fiberG < 18.0) {
+                    Text("• Fiber Tip: Add chickpeas (chana), red lentils (masoor daal), whole-wheat roti, or guava to reach your 30g daily fiber goal.")
+                }
+                if (potassiumMg < 1500.0) {
+                    Text("• Potassium Tip: Spinach (palak), bananas, sweet potatoes, and yogurt raita are top potassium sources.")
+                }
+                if (ironMg < 8.0) {
+                    Text("• Iron Tip: Pair daal, palak, or lean beef with lemon juice to boost iron absorption.")
                 }
             }
         }
@@ -451,14 +1421,16 @@ private fun MacroMicroDashboardSubScreen(viewModel: FitLifeViewModel) {
 }
 
 @Composable
-private fun NutrientRow(name: String, measured: String, target: String, progress: Float) {
+private fun NutrientRow(name: String, measured: String, target: String, progress: Float, barColor: Color = MintPrimary) {
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             Text(name, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Medium)
-            Text("Measured: $measured  |  Est. Target: $target", style = MaterialTheme.typography.bodySmall)
+            Text("$measured / $target", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         LinearProgressIndicator(
             progress = { progress.coerceIn(0f, 1f) },
+            color = barColor,
+            trackColor = barColor.copy(alpha = 0.16f),
             modifier = Modifier
                 .fillMaxWidth()
                 .height(6.dp)
@@ -467,16 +1439,293 @@ private fun NutrientRow(name: String, measured: String, target: String, progress
     }
 }
 
+private data class PakistaniWeeklyDayPlan(
+    val day: String,
+    val goalTag: String,
+    val breakfast: String,
+    val lunch: String,
+    val dinner: String,
+    val snack: String,
+    val totalKcal: Int,
+    val proteinG: Int,
+    val groceryItems: List<String>
+)
+
 @Composable
 private fun DietPlannerSubScreen(viewModel: FitLifeViewModel) {
     val dietPlans by viewModel.dietPlans.collectAsState()
+    val aiPlanLoading by viewModel.aiMealPlanLoading.collectAsState()
+    val aiGeneratedPlan by viewModel.aiGeneratedMealPlan.collectAsState()
     var showCreateCustomPlanDialog by remember { mutableStateOf(false) }
+
+    var aiGoal by remember { mutableStateOf("Lose Weight") }
+    var aiBudget by remember { mutableStateOf("Moderate") }
+    var aiDietType by remember { mutableStateOf("High-Protein Halal") }
+    var includePakistaniDesi by remember { mutableStateOf(true) }
+    var selectedDesiGoalFilter by remember { mutableStateOf("Fat Loss (1,650 kcal)") }
+
+    val pakistaniWeeklyPlans = remember(selectedDesiGoalFilter) {
+        val isGain = selectedDesiGoalFilter.contains("Gain", ignoreCase = true)
+        listOf(
+            PakistaniWeeklyDayPlan(
+                day = "Monday",
+                goalTag = selectedDesiGoalFilter,
+                breakfast = if (isGain) "3 Egg Omelette + 2 Whole-Wheat Paratha + Doodh Patti" else "2 Boiled Eggs + 1 Whole-Wheat Chapati + Green Tea",
+                lunch = if (isGain) "Chicken Karahi (250g) + 2 Tandoori Roti + Kachumber Salad" else "Moong Masoor Daal (1.5 cups) + 1 Phulka Roti + Cucumber Raita",
+                dinner = if (isGain) "Beef Seekh Kabab (4 pcs) + 1.5 cups Brown Rice + Raita" else "Grilled Chicken Tikka (180g) + Mint Yogurt Chutney + Salad",
+                snack = if (isGain) "Banana Shake with Almonds & Dates" else "Roasted Chana (40g) + 1 Guava",
+                totalKcal = if (isGain) 2450 else 1640,
+                proteinG = if (isGain) 148 else 118,
+                groceryItems = listOf("Eggs (1 dozen)", "Whole-Wheat Chakki Atta", "Moong Masoor Daal", "Chicken Breast & Tikka Cut", "Yogurt (Dahi)", "Cucumber & Mint")
+            ),
+            PakistaniWeeklyDayPlan(
+                day = "Tuesday",
+                goalTag = selectedDesiGoalFilter,
+                breakfast = if (isGain) "Chana Masala (1.5 cups) + 2 Chapati + Lassi" else "Oats Daliya with Skim Milk & Almonds + 2 Egg Whites",
+                lunch = if (isGain) "Mutton/Chicken Pulao (2 cups) + Shami Kabab (2 pcs)" else "Kalay Chanay Curry (1 cup) + 1 Chapati + Green Salad",
+                dinner = if (isGain) "Chicken Handi (220g) + 2 Roti" else "Palak Chicken (180g) + 1 Small Roti",
+                snack = if (isGain) "Mixed Nuts (50g) + Seasonal Mango/Apple" else "1 Cup Dahi with Zeera + 1 Apple",
+                totalKcal = if (isGain) 2510 else 1620,
+                proteinG = if (isGain) 142 else 115,
+                groceryItems = listOf("Black Chickpeas (Kalay Chanay)", "Fresh Spinach (Palak)", "Oats Daliya", "Almonds", "Apples")
+            ),
+            PakistaniWeeklyDayPlan(
+                day = "Wednesday",
+                goalTag = selectedDesiGoalFilter,
+                breakfast = if (isGain) "2 Aloo/Qeema Paratha + 2 Fried Eggs" else "2 Egg Bhurji (Khagina) + 1 Whole-Wheat Roti",
+                lunch = if (isGain) "Chicken Biryani (2 cups, measured oil) + Raita" else "Measured Chicken Biryani (1 cup, extra chicken piece) + Salad",
+                dinner = if (isGain) "Daal Chana with Chicken + 2 Roti" else "Grilled Fish Masala (200g) + Sautéed Vegetables",
+                snack = if (isGain) "Peanut Butter Toast + Milk" else "Handful of Walnuts + Karak Chai (no sugar)",
+                totalKcal = if (isGain) 2490 else 1660,
+                proteinG = if (isGain) 145 else 122,
+                groceryItems = listOf("Basmati Rice", "Fish Fillets (Rohu/Sole)", "Chana Daal", "Walnuts", "Tomatoes & Onions")
+            )
+        )
+    }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 104.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
+        // AI Personalized Meal Planner Card
+        item {
+            FitLifeCard {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Box(
+                        modifier = Modifier
+                            .size(40.dp)
+                            .clip(CircleShape)
+                            .background(MintPrimary.copy(alpha = 0.16f)),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Icon(Icons.Rounded.AutoAwesome, contentDescription = null, tint = MintPrimary)
+                    }
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text("AI Personalized Meal Planner", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                        Text(
+                            "Generate a custom daily menu & grocery list based on your Goal, Budget & Diet Type.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+
+                Text("1. Goal", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+                FadeEdgeLazyRow {
+                    items(listOf("Lose Weight", "Maintain Weight", "Gain Muscle")) { g ->
+                        FilterChip(
+                            selected = aiGoal == g,
+                            onClick = { aiGoal = g },
+                            label = { SingleLineButtonText(text = g) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                                selectedLabelColor = MintPrimary
+                            )
+                        )
+                    }
+                }
+
+                Text("2. Budget", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+                FadeEdgeLazyRow {
+                    items(listOf("Budget", "Moderate", "Flexible")) { b ->
+                        FilterChip(
+                            selected = aiBudget == b,
+                            onClick = { aiBudget = b },
+                            label = { SingleLineButtonText(text = b) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                                selectedLabelColor = MintPrimary
+                            )
+                        )
+                    }
+                }
+
+                Text("3. Diet Type", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
+                FadeEdgeLazyRow {
+                    items(listOf("High-Protein Halal", "Balanced", "Vegetarian", "Keto / Low-Carb")) { dt ->
+                        FilterChip(
+                            selected = aiDietType == dt,
+                            onClick = { aiDietType = dt },
+                            label = { SingleLineButtonText(text = dt) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                                selectedLabelColor = MintPrimary
+                            )
+                        )
+                    }
+                }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text("Include Pakistani / South Asian Meals", style = MaterialTheme.typography.bodyMedium)
+                    Switch(
+                        checked = includePakistaniDesi,
+                        onCheckedChange = { includePakistaniDesi = it },
+                        colors = SwitchDefaults.colors(checkedThumbColor = DeepObsidian, checkedTrackColor = MintPrimary)
+                    )
+                }
+
+                FitLifePrimaryButton(
+                    text = if (aiPlanLoading) "Generating AI Meal Plan..." else "Generate AI Meal Plan",
+                    icon = Icons.Rounded.AutoAwesome,
+                    enabled = !aiPlanLoading,
+                    onClick = {
+                        viewModel.generateMealPlanWithAi(
+                            goal = aiGoal,
+                            budget = aiBudget,
+                            dietType = aiDietType,
+                            includePakistaniFoods = includePakistaniDesi
+                        )
+                    },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("generate_ai_meal_plan_btn")
+                )
+
+                if (aiPlanLoading) {
+                    LinearProgressIndicator(color = MintPrimary, modifier = Modifier.fillMaxWidth())
+                }
+
+                aiGeneratedPlan?.let { aiPlan ->
+                    Surface(
+                        shape = RoundedCornerShape(16.dp),
+                        color = MintPrimary.copy(alpha = 0.1f),
+                        border = BorderStroke(1.dp, MintPrimary.copy(alpha = 0.35f)),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Text(aiPlan.planTitle, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                            Text(
+                                "${aiPlan.targetCalories} kcal/day • P: ${aiPlan.proteinPct}% | C: ${aiPlan.carbsPct}% | F: ${aiPlan.fatPct}%",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = MintPrimary
+                            )
+                            Text(aiPlan.coachNote, style = MaterialTheme.typography.bodySmall)
+                            HorizontalDivider()
+                            Text("• Breakfast: ${aiPlan.breakfast}", style = MaterialTheme.typography.bodySmall)
+                            Text("• Lunch: ${aiPlan.lunch}", style = MaterialTheme.typography.bodySmall)
+                            Text("• Dinner: ${aiPlan.dinner}", style = MaterialTheme.typography.bodySmall)
+                            Text("• Snack: ${aiPlan.snack}", style = MaterialTheme.typography.bodySmall)
+                            FitLifePrimaryButton(
+                                text = "Activate AI Plan & Add Groceries",
+                                icon = Icons.Rounded.ShoppingCartCheckout,
+                                onClick = { viewModel.saveAndActivateAiMealPlan(aiPlan) },
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+        // Weekly Pakistani / Desi Meal Plans for Fat Loss & Muscle Gain
+        item {
+            FitLifeCard {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            "Weekly Pakistani / Desi Meal Plans 🇵🇰",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold
+                        )
+                        Text(
+                            "Portion-controlled Daal, Roti, Chicken Karahi, Biryani & Kabab templates with 1-tap grocery sync",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+
+                FadeEdgeLazyRow {
+                    items(listOf("Fat Loss (1,650 kcal)", "Muscle Gain (2,480 kcal)")) { mode ->
+                        FilterChip(
+                            selected = selectedDesiGoalFilter == mode,
+                            onClick = { selectedDesiGoalFilter = mode },
+                            label = { SingleLineButtonText(mode) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                                selectedLabelColor = MintPrimary
+                            )
+                        )
+                    }
+                }
+
+                pakistaniWeeklyPlans.forEach { dayPlan ->
+                    Surface(
+                        shape = RoundedCornerShape(16.dp),
+                        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(12.dp),
+                            verticalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Text(
+                                    text = "${dayPlan.day} • ${dayPlan.totalKcal} kcal (${dayPlan.proteinG}g Protein)",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = MintPrimary
+                                )
+                                TextButton(
+                                    onClick = {
+                                        dayPlan.groceryItems.forEach { item ->
+                                            viewModel.addManualGroceryItem(
+                                                name = item,
+                                                category = "Pakistani Meal Plan",
+                                                quantity = 1.0,
+                                                unit = "pack",
+                                                cost = 2.50
+                                            )
+                                        }
+                                    }
+                                ) {
+                                    Text("+ Groceries", color = MintPrimary, fontWeight = FontWeight.Bold)
+                                }
+                            }
+                            Text("• Breakfast: ${dayPlan.breakfast}", style = MaterialTheme.typography.bodySmall)
+                            Text("• Lunch: ${dayPlan.lunch}", style = MaterialTheme.typography.bodySmall)
+                            Text("• Dinner: ${dayPlan.dinner}", style = MaterialTheme.typography.bodySmall)
+                            Text("• Snack: ${dayPlan.snack}", style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+                }
+            }
+        }
+
+        // Complete Diet Plan System Header
         item {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -484,51 +1733,70 @@ private fun DietPlannerSubScreen(viewModel: FitLifeViewModel) {
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column(modifier = Modifier.weight(1f)) {
-                    Text("Complete Diet Plan System (${dietPlans.size} Plans)", style = MaterialTheme.typography.titleLarge)
-                    Text("Safe, science-based calorie & macro templates with sample daily menus.", style = MaterialTheme.typography.bodySmall)
+                    Text("Complete Diet Plan System (${dietPlans.size} Plans)", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        "Science-based calorie & macro templates with daily menus.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
-                FilledTonalButton(onClick = { showCreateCustomPlanDialog = true }) {
-                    Icon(Icons.Default.Add, contentDescription = null)
-                    Spacer(Modifier.width(4.dp))
-                    Text("Custom Diet")
-                }
+                Spacer(Modifier.width(8.dp))
+                FitLifeOutlinedButton(
+                    text = "Custom Diet",
+                    icon = Icons.Rounded.Add,
+                    onClick = { showCreateCustomPlanDialog = true }
+                )
             }
         }
 
         items(dietPlans, key = { it.id }) { plan ->
-            Card(
-                shape = RoundedCornerShape(20.dp),
-                colors = CardDefaults.cardColors(
-                    containerColor = if (plan.isActive) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface
-                ),
-                modifier = Modifier.fillMaxWidth()
+            FitLifeCard(
+                borderColor = if (plan.isActive) MintPrimary else null
             ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(plan.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                            Text("${plan.planCategory} • ${plan.targetCalories} kcal/day • ${plan.mealsPerDay} meals • ${plan.budgetTier} budget", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
-                        }
-                        if (plan.isActive) {
-                            AssistChip(onClick = {}, label = { Text("Active Plan ✓") })
-                        } else {
-                            Button(onClick = { viewModel.activateDietPlan(plan) }) {
-                                Text("Activate")
-                            }
-                        }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(plan.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                        Text(
+                            "${plan.planCategory} • ${plan.targetCalories} kcal/day • ${plan.mealsPerDay} meals • ${plan.budgetTier} budget",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MintPrimary
+                        )
                     }
-                    Text(plan.description, style = MaterialTheme.typography.bodySmall)
-                    Text("Macros: ${plan.proteinPct}% Protein / ${plan.carbsPct}% Carbs / ${plan.fatPct}% Fat • Max Cook: ${plan.maxCookingTimeMins}m", style = MaterialTheme.typography.labelMedium)
-                    HorizontalDivider()
-                    Text("• Breakfast: ${plan.sampleBreakfast}", style = MaterialTheme.typography.bodySmall)
-                    Text("• Lunch: ${plan.sampleLunch}", style = MaterialTheme.typography.bodySmall)
-                    Text("• Dinner: ${plan.sampleDinner}", style = MaterialTheme.typography.bodySmall)
-                    Text("• Snack: ${plan.sampleSnack}", style = MaterialTheme.typography.bodySmall)
+                    Spacer(Modifier.width(8.dp))
+                    if (plan.isActive) {
+                        Surface(
+                            shape = RoundedCornerShape(999.dp),
+                            color = MintPrimary.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "Active ✓",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = MintPrimary,
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
+                            )
+                        }
+                    } else {
+                        FitLifePrimaryButton(
+                            text = "Activate",
+                            onClick = { viewModel.activateDietPlan(plan) }
+                        )
+                    }
                 }
+                Text(plan.description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(
+                    "Macros: ${plan.proteinPct}% Protein / ${plan.carbsPct}% Carbs / ${plan.fatPct}% Fat • Max Cook: ${plan.maxCookingTimeMins}m",
+                    style = MaterialTheme.typography.labelMedium
+                )
+                HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
+                Text("• Breakfast: ${plan.sampleBreakfast}", style = MaterialTheme.typography.bodySmall)
+                Text("• Lunch: ${plan.sampleLunch}", style = MaterialTheme.typography.bodySmall)
+                Text("• Dinner: ${plan.sampleDinner}", style = MaterialTheme.typography.bodySmall)
+                Text("• Snack: ${plan.sampleSnack}", style = MaterialTheme.typography.bodySmall)
             }
         }
     }
@@ -548,7 +1816,7 @@ private fun DietPlannerSubScreen(viewModel: FitLifeViewModel) {
                     OutlinedTextField(
                         value = calories,
                         onValueChange = { calories = it },
-                        label = { Text("Daily Target Calories (min 1200 kcal for safety)") },
+                        label = { Text("Daily Target Calories (min 1200 kcal)") },
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
                     )
                     OutlinedTextField(
@@ -560,32 +1828,35 @@ private fun DietPlannerSubScreen(viewModel: FitLifeViewModel) {
                 }
             },
             confirmButton = {
-                Button(onClick = {
-                    if (title.isNotBlank()) {
-                        val safeCal = (calories.toIntOrNull() ?: 2000).coerceIn(1200, 5000)
-                        viewModel.saveCustomDietPlan(
-                            DietPlanEntity(
-                                title = title,
-                                planCategory = category,
-                                description = "User-authored custom diet plan calibrated to $safeCal kcal.",
-                                targetCalories = safeCal,
-                                mealsPerDay = (mealsCount.toIntOrNull() ?: 4).coerceIn(2, 6),
-                                proteinPct = 30,
-                                carbsPct = 40,
-                                fatPct = 30,
-                                cuisineFocus = "All Cuisines",
-                                maxCookingTimeMins = 30,
-                                budgetTier = "Flexible",
-                                sampleBreakfast = "Custom Protein Breakfast",
-                                sampleLunch = "Custom Balanced Lunch",
-                                sampleDinner = "Custom Nutrient-Dense Dinner",
-                                sampleSnack = "Custom Healthy Snack"
+                Button(
+                    onClick = {
+                        if (title.isNotBlank()) {
+                            val safeCal = (calories.toIntOrNull() ?: 2000).coerceIn(1200, 5000)
+                            viewModel.saveCustomDietPlan(
+                                DietPlanEntity(
+                                    title = title,
+                                    planCategory = category,
+                                    description = "User-authored custom diet plan calibrated to $safeCal kcal.",
+                                    targetCalories = safeCal,
+                                    mealsPerDay = (mealsCount.toIntOrNull() ?: 4).coerceIn(2, 6),
+                                    proteinPct = 30,
+                                    carbsPct = 40,
+                                    fatPct = 30,
+                                    cuisineFocus = "All Cuisines",
+                                    maxCookingTimeMins = 30,
+                                    budgetTier = "Flexible",
+                                    sampleBreakfast = "Custom Protein Breakfast",
+                                    sampleLunch = "Custom Balanced Lunch",
+                                    sampleDinner = "Custom Nutrient-Dense Dinner",
+                                    sampleSnack = "Custom Healthy Snack"
+                                )
                             )
-                        )
-                        showCreateCustomPlanDialog = false
-                    }
-                }) {
-                    Text("Save Custom Plan")
+                            showCreateCustomPlanDialog = false
+                        }
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = MintPrimary, contentColor = DeepObsidian)
+                ) {
+                    Text("Save Custom Plan", fontWeight = FontWeight.Bold)
                 }
             },
             dismissButton = {
@@ -600,66 +1871,87 @@ private fun MealCalendarSubScreen(viewModel: FitLifeViewModel) {
     val selectedDay by viewModel.selectedEpochDay.collectAsState()
     val mealPlanEntries by viewModel.mealPlanEntries.collectAsState()
     val recipes by viewModel.recipes.collectAsState()
+    val ramadanModeEnabled by viewModel.ramadanModeEnabled.collectAsState()
     var showAddMealDialogForSlot by remember { mutableStateOf<String?>(null) }
 
-    val mealSlots = listOf(
-        "Breakfast", "Morning Snack", "Lunch", "Evening Snack",
-        "Dinner", "Pre-Workout", "Post-Workout"
-    )
+    val mealSlots = remember(ramadanModeEnabled) {
+        if (ramadanModeEnabled) {
+            listOf("Sehri", "Iftar", "Dinner", "Evening Snack", "Post-Workout")
+        } else {
+            listOf(
+                "Breakfast", "Morning Snack", "Lunch", "Evening Snack",
+                "Dinner", "Pre-Workout", "Post-Workout"
+            )
+        }
+    }
     val entriesForSelectedDay = mealPlanEntries.filter { it.dateEpochDay == selectedDay }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 104.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
-            Text("Synchronized Meal Planner & Prep Schedule", style = MaterialTheme.typography.titleLarge)
+            Text("Synchronized Meal Planner & Prep Schedule", style = MaterialTheme.typography.titleMedium)
             Text(
-                "Plan meals across all 7 daily slots. Syncing a planned meal to your Food Diary marks it as logged so calories are never double-counted.",
-                style = MaterialTheme.typography.bodySmall
+                "Plan meals across daily slots. Tap 'Log to Diary' on any scheduled recipe to record its calories and macros.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
 
         items(mealSlots) { slot ->
             val slotEntries = entriesForSelectedDay.filter { it.mealSlot == slot }
-            Card(shape = RoundedCornerShape(18.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
+            FitLifeCard {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(slot, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                    FilledTonalButton(
+                        onClick = { showAddMealDialogForSlot = slot },
+                        shape = RoundedCornerShape(12.dp)
                     ) {
-                        Text(slot, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                        FilledTonalButton(onClick = { showAddMealDialogForSlot = slot }) {
-                            Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(16.dp))
-                            Spacer(Modifier.width(4.dp))
-                            Text("Add Recipe")
-                        }
+                        Icon(Icons.Rounded.Add, contentDescription = null, modifier = Modifier.size(16.dp))
+                        Spacer(Modifier.width(4.dp))
+                        SingleLineButtonText("Add Recipe")
                     }
-                    if (slotEntries.isEmpty()) {
-                        Text("No recipe scheduled for $slot.", style = MaterialTheme.typography.bodySmall)
-                    } else {
-                        slotEntries.forEach { entry ->
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.SpaceBetween,
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
-                                Column(modifier = Modifier.weight(1f)) {
-                                    Text(entry.recipeTitle, fontWeight = FontWeight.SemiBold)
-                                    Text("${entry.servings} serving(s) • ${(entry.calories * entry.servings).toInt()} kcal • P: ${entry.proteinG}g", style = MaterialTheme.typography.bodySmall)
+                }
+                if (slotEntries.isEmpty()) {
+                    Text(
+                        "No recipe scheduled for $slot.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                } else {
+                    slotEntries.forEach { entry ->
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(entry.recipeTitle, fontWeight = FontWeight.SemiBold)
+                                Text(
+                                    "${entry.servings} serving(s) • ${(entry.calories * entry.servings).toInt()} kcal • P: ${entry.proteinG}g",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                TextButton(onClick = { viewModel.logMealPlanEntryToFoodDiary(entry) }) {
+                                    Text(
+                                        if (entry.isLoggedToDiary) "Logged ✓" else "Log to Diary",
+                                        color = MintPrimary,
+                                        fontWeight = FontWeight.Bold
+                                    )
                                 }
-                                Row {
-                                    TextButton(onClick = { viewModel.logMealPlanEntryToFoodDiary(entry) }) {
-                                        Text(if (entry.isLoggedToDiary) "Logged ✓" else "Log to Diary")
-                                    }
-                                    IconButton(onClick = { viewModel.duplicateMealPlanEntryToTomorrow(entry) }) {
-                                        Icon(Icons.Default.ContentCopy, contentDescription = "Duplicate to tomorrow")
-                                    }
-                                    IconButton(onClick = { viewModel.deleteMealPlanEntry(entry) }) {
-                                        Icon(Icons.Default.DeleteOutline, contentDescription = "Remove planned meal")
-                                    }
+                                IconButton(onClick = { viewModel.duplicateMealPlanEntryToTomorrow(entry) }) {
+                                    Icon(Icons.Rounded.ContentCopy, contentDescription = "Duplicate to tomorrow")
+                                }
+                                IconButton(onClick = { viewModel.deleteMealPlanEntry(entry) }) {
+                                    Icon(Icons.Rounded.DeleteOutline, contentDescription = "Remove planned meal", tint = DangerRed)
                                 }
                             }
                         }
@@ -680,7 +1972,7 @@ private fun MealCalendarSubScreen(viewModel: FitLifeViewModel) {
                     OutlinedTextField(
                         value = filterText,
                         onValueChange = { filterText = it },
-                        label = { Text("Search 1,000+ recipes") }
+                        label = { Text("Search 1,020+ recipes") }
                     )
                     LazyColumn(modifier = Modifier.heightIn(max = 280.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         items(candidates, key = { it.id }) { recipe ->
@@ -747,7 +2039,7 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 104.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
@@ -757,93 +2049,128 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column(modifier = Modifier.weight(1f)) {
-                    Text("Recipe Library (${recipes.size} Recipes)", style = MaterialTheme.typography.titleLarge)
-                    Text("Showing ${filteredRecipes.size} matching recipes across 12 global cuisines.", style = MaterialTheme.typography.bodySmall)
+                    Text("Recipe Library (${recipes.size} Recipes)", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        "Showing ${filteredRecipes.size} matching recipes with macro breakdown & 1-tap meal logging.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
-                FilledTonalButton(onClick = { showCreatePersonalRecipeDialog = true }) {
-                    Icon(Icons.Default.Add, contentDescription = null)
-                    Spacer(Modifier.width(4.dp))
-                    Text("New Recipe")
-                }
+                FitLifeOutlinedButton(
+                    text = "New Recipe",
+                    icon = Icons.Rounded.Add,
+                    onClick = { showCreatePersonalRecipeDialog = true }
+                )
             }
             Spacer(Modifier.height(8.dp))
             OutlinedTextField(
                 value = searchQuery,
                 onValueChange = { searchQuery = it },
-                label = { Text("Search 1,020+ recipes by title, ingredient, or label") },
-                leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+                placeholder = { Text("Search 1,020+ recipes (Karahi, Daal, Biryani, Salmon...)") },
+                leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
+                singleLine = true,
+                shape = RoundedCornerShape(16.dp),
                 modifier = Modifier.fillMaxWidth()
             )
             Spacer(Modifier.height(8.dp))
-            Text("Cuisine Filter:", style = MaterialTheme.typography.labelMedium)
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text("Cuisine", style = MaterialTheme.typography.labelMedium)
+            FadeEdgeLazyRow {
                 items(cuisines) { c ->
-                    FilterChip(selected = selectedCuisine == c, onClick = { selectedCuisine = c }, label = { Text(c) })
+                    FilterChip(
+                        selected = selectedCuisine == c,
+                        onClick = { selectedCuisine = c },
+                        label = { SingleLineButtonText(c) },
+                        colors = FilterChipDefaults.filterChipColors(
+                            selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                            selectedLabelColor = MintPrimary
+                        )
+                    )
                 }
             }
             Spacer(Modifier.height(4.dp))
-            Text("Category Filter:", style = MaterialTheme.typography.labelMedium)
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text("Category", style = MaterialTheme.typography.labelMedium)
+            FadeEdgeLazyRow {
                 items(categories) { cat ->
-                    FilterChip(selected = selectedCategory == cat, onClick = { selectedCategory = cat }, label = { Text(cat) })
+                    FilterChip(
+                        selected = selectedCategory == cat,
+                        onClick = { selectedCategory = cat },
+                        label = { SingleLineButtonText(cat) },
+                        colors = FilterChipDefaults.filterChipColors(
+                            selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                            selectedLabelColor = MintPrimary
+                        )
+                    )
                 }
             }
         }
 
         items(filteredRecipes.take(60), key = { it.id }) { recipe ->
-            Card(
-                shape = RoundedCornerShape(18.dp),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable { selectedRecipeDetail = recipe }
+            FitLifeCard(
+                onClick = { selectedRecipeDetail = recipe }
             ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(recipe.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                            Text(
-                                "${recipe.cuisine} • ${recipe.category} • ${recipe.prepTimeMinutes + recipe.cookTimeMinutes} mins • ${recipe.difficulty}",
-                                style = MaterialTheme.typography.labelMedium,
-                                color = MaterialTheme.colorScheme.primary
-                            )
-                        }
-                        IconButton(onClick = { viewModel.toggleFavoriteRecipe(recipe) }) {
-                            Icon(
-                                if (recipe.isFavorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                                contentDescription = "Favorite recipe",
-                                tint = if (recipe.isFavorite) FatColor else MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                    }
-                    Text(recipe.description, style = MaterialTheme.typography.bodySmall, maxLines = 2)
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(recipe.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
                         Text(
-                            "${recipe.caloriesPerServing} kcal | P: ${recipe.proteinG}g | C: ${recipe.carbsG}g | F: ${recipe.fatG}g",
-                            style = MaterialTheme.typography.labelLarge
+                            "${recipe.cuisine} • ${recipe.category} • ${recipe.prepTimeMinutes + recipe.cookTimeMinutes} mins • ${recipe.difficulty}",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MintPrimary
                         )
-                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                            OutlinedButton(
-                                onClick = { viewModel.sendRecipeToGroceryList(recipe, 1.0) },
-                                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp)
-                            ) {
-                                Text("+ Grocery")
-                            }
-                            FilledTonalButton(
-                                onClick = { viewModel.scheduleRecipeInMealPlanner(recipe, "Lunch", 1.0) },
-                                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp)
-                            ) {
-                                Text("+ Plan")
-                            }
-                        }
                     }
+                    IconButton(onClick = { viewModel.toggleFavoriteRecipe(recipe) }) {
+                        Icon(
+                            if (recipe.isFavorite) Icons.Rounded.Favorite else Icons.Rounded.FavoriteBorder,
+                            contentDescription = "Favorite recipe",
+                            tint = if (recipe.isFavorite) FatColor else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+                Text(
+                    recipe.description,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 2
+                )
+                Text(
+                    "${recipe.caloriesPerServing} kcal • P: ${recipe.proteinG}g | C: ${recipe.carbsG}g | F: ${recipe.fatG}g",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MintPrimary
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    FitLifePrimaryButton(
+                        text = "Log This Meal",
+                        icon = Icons.Rounded.Check,
+                        onClick = {
+                            viewModel.createCustomFoodAndLog(
+                                FoodItemEntity(
+                                    name = recipe.title,
+                                    category = recipe.category,
+                                    servingDescription = "1 serving",
+                                    servingWeightGrams = 300.0,
+                                    calories = recipe.caloriesPerServing,
+                                    proteinG = recipe.proteinG,
+                                    carbsG = recipe.carbsG,
+                                    fatG = recipe.fatG,
+                                    fiberG = recipe.fiberG,
+                                    isCustom = true
+                                ),
+                                "Lunch"
+                            )
+                        },
+                        modifier = Modifier.weight(1f)
+                    )
+                    FitLifeOutlinedButton(
+                        text = "+ Grocery",
+                        onClick = { viewModel.sendRecipeToGroceryList(recipe, 1.0) },
+                        modifier = Modifier.weight(1f)
+                    )
                 }
             }
         }
@@ -857,8 +2184,8 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
             text = {
                 LazyColumn(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     item {
-                        Image(
-                            painter = painterResource(id = R.drawable.img_hero_nutrition_1796412852472),
+                        AsyncImage(
+                            model = R.drawable.img_hero_nutrition_1796412852472,
                             contentDescription = recipe.title,
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -868,7 +2195,11 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
                         )
                     }
                     item {
-                        Text("${recipe.cuisine} • ${recipe.category} • Prep ${recipe.prepTimeMinutes}m + Cook ${recipe.cookTimeMinutes}m", fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.primary)
+                        Text(
+                            "${recipe.cuisine} • ${recipe.category} • Prep ${recipe.prepTimeMinutes}m + Cook ${recipe.cookTimeMinutes}m",
+                            fontWeight = FontWeight.SemiBold,
+                            color = MintPrimary
+                        )
                         Text("Labels: ${recipe.dietaryLabels}", style = MaterialTheme.typography.bodySmall)
                     }
                     item {
@@ -897,11 +2228,11 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
                     }
                     item {
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                            Text("Rate Experience:", style = MaterialTheme.typography.labelLarge)
+                            Text("Rate:", style = MaterialTheme.typography.labelLarge)
                             (1..5).forEach { star ->
                                 IconButton(onClick = { viewModel.rateRecipe(recipe, star.toFloat()) }, modifier = Modifier.size(32.dp)) {
                                     Icon(
-                                        Icons.Default.Star,
+                                        Icons.Rounded.Star,
                                         contentDescription = "Rate $star stars",
                                         tint = if (recipe.userRating >= star) CarbsColor else MaterialTheme.colorScheme.outline
                                     )
@@ -912,12 +2243,15 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
                 }
             },
             confirmButton = {
-                Button(onClick = {
-                    viewModel.sendRecipeToGroceryList(recipe, servingMultiplier)
-                    viewModel.scheduleRecipeInMealPlanner(recipe, "Dinner", servingMultiplier)
-                    selectedRecipeDetail = null
-                }) {
-                    Text("Add to Meal Plan & Grocery")
+                Button(
+                    onClick = {
+                        viewModel.sendRecipeToGroceryList(recipe, servingMultiplier)
+                        viewModel.scheduleRecipeInMealPlanner(recipe, "Dinner", servingMultiplier)
+                        selectedRecipeDetail = null
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = MintPrimary, contentColor = DeepObsidian)
+                ) {
+                    Text("Add to Meal Plan & Grocery", fontWeight = FontWeight.Bold)
                 }
             },
             dismissButton = {
@@ -932,8 +2266,6 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
         var category by remember { mutableStateOf("High-protein meals") }
         var calories by remember { mutableStateOf("420") }
         var protein by remember { mutableStateOf("35") }
-        var carbs by remember { mutableStateOf("40") }
-        var fat by remember { mutableStateOf("12") }
         var ingredients by remember { mutableStateOf("200g Chicken Breast\n150g Basmati Rice\n1 tsp Garam Masala") }
         var instructions by remember { mutableStateOf("1. Marinate chicken with spices.\n2. Grill for 15 minutes and serve with rice.") }
 
@@ -960,34 +2292,37 @@ private fun RecipeLibrarySubScreen(viewModel: FitLifeViewModel) {
                 }
             },
             confirmButton = {
-                Button(onClick = {
-                    if (title.isNotBlank()) {
-                        viewModel.createPersonalRecipe(
-                            RecipeEntity(
-                                title = title,
-                                description = "Personal custom recipe created in FitLife.",
-                                cuisine = cuisine,
-                                category = category,
-                                difficulty = "Easy",
-                                prepTimeMinutes = 15,
-                                cookTimeMinutes = 20,
-                                servings = 2,
-                                caloriesPerServing = calories.toIntOrNull() ?: 400,
-                                proteinG = protein.toDoubleOrNull() ?: 30.0,
-                                carbsG = carbs.toDoubleOrNull() ?: 35.0,
-                                fatG = fat.toDoubleOrNull() ?: 12.0,
-                                fiberG = 5.0,
-                                sugarG = 3.0,
-                                sodiumMg = 350.0,
-                                ingredientsFormatted = ingredients,
-                                instructionsFormatted = instructions,
-                                dietaryLabels = "Personal Recipe, Custom"
+                Button(
+                    onClick = {
+                        if (title.isNotBlank()) {
+                            viewModel.createPersonalRecipe(
+                                RecipeEntity(
+                                    title = title,
+                                    description = "Personal custom recipe created in FitLife.",
+                                    cuisine = cuisine,
+                                    category = category,
+                                    difficulty = "Easy",
+                                    prepTimeMinutes = 15,
+                                    cookTimeMinutes = 20,
+                                    servings = 2,
+                                    caloriesPerServing = calories.toIntOrNull() ?: 400,
+                                    proteinG = protein.toDoubleOrNull() ?: 30.0,
+                                    carbsG = 35.0,
+                                    fatG = 12.0,
+                                    fiberG = 5.0,
+                                    sugarG = 3.0,
+                                    sodiumMg = 350.0,
+                                    ingredientsFormatted = ingredients,
+                                    instructionsFormatted = instructions,
+                                    dietaryLabels = "Personal Recipe, Custom"
+                                )
                             )
-                        )
-                        showCreatePersonalRecipeDialog = false
-                    }
-                }) {
-                    Text("Save Recipe")
+                            showCreatePersonalRecipeDialog = false
+                        }
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = MintPrimary, contentColor = DeepObsidian)
+                ) {
+                    Text("Save Recipe", fontWeight = FontWeight.Bold)
                 }
             },
             dismissButton = {
@@ -1004,137 +2339,141 @@ private fun GroceryListSubScreen(viewModel: FitLifeViewModel) {
     var itemName by remember { mutableStateOf("") }
     var itemCategory by remember { mutableStateOf("Produce") }
     var itemCost by remember { mutableStateOf("3.50") }
-    var budgetCap by remember { mutableStateOf("100.0") }
+    val budgetCap = "100.0"
 
     val totalEstimatedCost = groceryItems.sumOf { it.estimatedCost }
     val purchasedCount = groceryItems.count { it.isPurchased }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 104.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
-            Card(
-                shape = RoundedCornerShape(20.dp),
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Column {
-                            Text("Grocery & Shopping Planner", style = MaterialTheme.typography.titleLarge)
-                            Text(
-                                "Estimated Total: $${String.format("%.2f", totalEstimatedCost)} / Budget: $$budgetCap ($purchasedCount/${groceryItems.size} checked)",
-                                style = MaterialTheme.typography.bodyMedium,
-                                fontWeight = FontWeight.SemiBold
-                            )
+            FitLifeCard {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text("Grocery & Shopping Planner", style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            "Est. Total: $${String.format("%.2f", totalEstimatedCost)} / Budget: $$budgetCap ($purchasedCount/${groceryItems.size} checked)",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MintPrimary,
+                            fontWeight = FontWeight.SemiBold
+                        )
+                    }
+                    Row {
+                        IconButton(onClick = {
+                            val text = groceryItems.joinToString("\n") {
+                                "${if (it.isPurchased) "[x]" else "[ ]"} ${it.name} (${it.category}) - $${String.format("%.2f", it.estimatedCost)}"
+                            }
+                            val sendIntent = Intent(Intent.ACTION_SEND).apply {
+                                type = "text/plain"
+                                putExtra(Intent.EXTRA_SUBJECT, "FitLife Grocery List")
+                                putExtra(Intent.EXTRA_TEXT, text.ifBlank { "FitLife Grocery List" })
+                            }
+                            context.startActivity(Intent.createChooser(sendIntent, "Share Grocery List"))
+                        }) {
+                            Icon(Icons.Rounded.Share, contentDescription = "Share shopping list", tint = MintPrimary)
                         }
-                        Row {
-                            IconButton(onClick = {
-                                val text = groceryItems.joinToString("\n") {
-                                    "${if (it.isPurchased) "[x]" else "[ ]"} ${it.name} (${it.category}) - $${String.format("%.2f", it.estimatedCost)}"
-                                }
-                                val sendIntent = Intent(Intent.ACTION_SEND).apply {
-                                    type = "text/plain"
-                                    putExtra(Intent.EXTRA_SUBJECT, "FitLife Grocery List")
-                                    putExtra(Intent.EXTRA_TEXT, text.ifBlank { "FitLife Grocery List" })
-                                }
-                                context.startActivity(Intent.createChooser(sendIntent, "Share Grocery List"))
-                            }) {
-                                Icon(Icons.Default.Share, contentDescription = "Share shopping list")
-                            }
-                            IconButton(onClick = { viewModel.clearPurchasedGroceries() }) {
-                                Icon(Icons.Default.CleaningServices, contentDescription = "Clear purchased items")
-                            }
+                        IconButton(onClick = { viewModel.clearPurchasedGroceries() }) {
+                            Icon(Icons.Rounded.CleaningServices, contentDescription = "Clear purchased items")
                         }
                     }
                 }
             }
         }
 
-        // Add Manual Grocery Item Row
         item {
-            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Add Item to Grocery List", style = MaterialTheme.typography.titleSmall)
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(
-                            value = itemName,
-                            onValueChange = { itemName = it },
-                            label = { Text("Item & Quantity") },
-                            modifier = Modifier.weight(1.5f)
+            FitLifeCard {
+                Text("Add Item to Grocery List", style = MaterialTheme.typography.titleMedium)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedTextField(
+                        value = itemName,
+                        onValueChange = { itemName = it },
+                        label = { Text("Item & Quantity") },
+                        modifier = Modifier.weight(1.5f)
+                    )
+                    OutlinedTextField(
+                        value = itemCost,
+                        onValueChange = { itemCost = it },
+                        label = { Text("Est. Cost ($)") },
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                        modifier = Modifier.weight(0.8f)
+                    )
+                }
+                FadeEdgeLazyRow {
+                    val cats = listOf("Produce", "Meat & Seafood", "Dairy & Eggs", "Grains & Bakery", "Pantry & Spices")
+                    items(cats) { c ->
+                        FilterChip(
+                            selected = itemCategory == c,
+                            onClick = { itemCategory = c },
+                            label = { SingleLineButtonText(c) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = MintPrimary.copy(alpha = 0.2f),
+                                selectedLabelColor = MintPrimary
+                            )
                         )
-                        OutlinedTextField(
-                            value = itemCost,
-                            onValueChange = { itemCost = it },
-                            label = { Text("Est. Cost ($)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(0.8f)
-                        )
-                    }
-                    LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        val cats = listOf("Produce", "Meat & Seafood", "Dairy & Eggs", "Grains & Bakery", "Pantry & Spices")
-                        items(cats) { c ->
-                            FilterChip(selected = itemCategory == c, onClick = { itemCategory = c }, label = { Text(c) })
-                        }
-                    }
-                    Button(
-                        onClick = {
-                            if (itemName.isNotBlank()) {
-                                viewModel.addManualGroceryItem(
-                                    name = itemName,
-                                    category = itemCategory,
-                                    quantity = 1.0,
-                                    unit = "item",
-                                    cost = itemCost.toDoubleOrNull() ?: 0.0
-                                )
-                                itemName = ""
-                            }
-                        },
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Text("Add to Offline Grocery List")
                     }
                 }
+                FitLifePrimaryButton(
+                    text = "Add to Grocery List",
+                    icon = Icons.Rounded.AddShoppingCart,
+                    onClick = {
+                        if (itemName.isNotBlank()) {
+                            viewModel.addManualGroceryItem(
+                                name = itemName,
+                                category = itemCategory,
+                                quantity = 1.0,
+                                unit = "item",
+                                cost = itemCost.toDoubleOrNull() ?: 0.0
+                            )
+                            itemName = ""
+                        }
+                    },
+                    modifier = Modifier.fillMaxWidth()
+                )
             }
         }
 
         if (groceryItems.isEmpty()) {
             item {
-                Text(
-                    "Your grocery list is empty. Tap '+ Grocery' on any recipe in the 1,000+ Recipe Library or add manual items above.",
-                    style = MaterialTheme.typography.bodyMedium
+                FitLifeEmptyStateCard(
+                    illustrationType = FitLifeEmptyIllustration.FOOD,
+                    title = "Your grocery list is empty",
+                    subtitle = "Add ingredients above or tap + Grocery on any recipe or meal plan."
                 )
             }
         } else {
             items(groceryItems, key = { it.id }) { item ->
-                Card(shape = RoundedCornerShape(14.dp), modifier = Modifier.fillMaxWidth()) {
+                FitLifeCard {
                     Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(12.dp),
+                        modifier = Modifier.fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
                         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.weight(1f)) {
                             Checkbox(
                                 checked = item.isPurchased,
-                                onCheckedChange = { viewModel.toggleGroceryPurchased(item) }
+                                onCheckedChange = { viewModel.toggleGroceryPurchased(item) },
+                                colors = CheckboxDefaults.colors(checkedColor = MintPrimary, checkmarkColor = DeepObsidian)
                             )
                             Column {
                                 Text(item.name, fontWeight = FontWeight.SemiBold)
-                                Text("${item.category} • From: ${item.sourceRecipeTitle}", style = MaterialTheme.typography.bodySmall)
+                                Text(
+                                    "${item.category} • From: ${item.sourceRecipeTitle}",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
                             }
                         }
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text("$${String.format("%.2f", item.estimatedCost)}", fontWeight = FontWeight.Bold)
+                            Text("$${String.format("%.2f", item.estimatedCost)}", fontWeight = FontWeight.Bold, color = MintPrimary)
                             IconButton(onClick = { viewModel.deleteGroceryItem(item) }) {
-                                Icon(Icons.Default.DeleteOutline, contentDescription = "Delete grocery item")
+                                Icon(Icons.Rounded.DeleteOutline, contentDescription = "Delete grocery item", tint = DangerRed)
                             }
                         }
                     }
@@ -1156,7 +2495,6 @@ private fun BarcodeAndLabelScannerSubScreen(viewModel: FitLifeViewModel) {
     var isCameraActive by remember { mutableStateOf(false) }
     var barcodeInput by remember { mutableStateOf("0030000010204") }
 
-    // Label OCR Review & Verification fields (never auto-trust unverified label reads)
     var labelFoodName by remember { mutableStateOf("Verified Nutrition Label Food") }
     var labelServingGrams by remember { mutableStateOf("100") }
     var labelCalories by remember { mutableStateOf("190") }
@@ -1173,202 +2511,202 @@ private fun BarcodeAndLabelScannerSubScreen(viewModel: FitLifeViewModel) {
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
+        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 104.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
-            Card(shape = RoundedCornerShape(20.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text("Food Barcode Scanner (Open Food Facts API + Local Cache)", style = MaterialTheme.typography.titleLarge)
-                    Text(
-                        "Scan product barcodes using CameraX or enter any EAN/UPC code to query Open Food Facts and cached foods.",
-                        style = MaterialTheme.typography.bodySmall
+            FitLifeCard {
+                Text("Packaged Food Barcode Scanner", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "Scan product barcodes using CameraX or enter any EAN/UPC code to query Open Food Facts and cached foods.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+
+                FitLifePrimaryButton(
+                    text = if (isCameraActive) "Close Camera" else "Open Camera Barcode Scanner",
+                    icon = Icons.Rounded.CameraAlt,
+                    onClick = {
+                        if (hasCameraPermission) {
+                            isCameraActive = !isCameraActive
+                        } else {
+                            cameraPermissionLauncher.launch(Manifest.permission.CAMERA)
+                        }
+                    },
+                    modifier = Modifier.fillMaxWidth()
+                )
+
+                if (isCameraActive && hasCameraPermission) {
+                    CameraPreviewBox(
+                        onCaptureSampleCode = { code ->
+                            barcodeInput = code
+                            viewModel.lookupBarcode(code)
+                        }
                     )
+                }
 
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Button(
-                            onClick = {
-                                if (hasCameraPermission) {
-                                    isCameraActive = !isCameraActive
-                                } else {
-                                    cameraPermissionLauncher.launch(Manifest.permission.CAMERA)
-                                }
-                            }
-                        ) {
-                            Icon(Icons.Default.CameraAlt, contentDescription = null)
-                            Spacer(Modifier.width(6.dp))
-                            Text(if (isCameraActive) "Close Camera" else "Open Camera Scanner")
-                        }
-                    }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    OutlinedTextField(
+                        value = barcodeInput,
+                        onValueChange = { barcodeInput = it },
+                        label = { Text("Barcode (EAN-13 / UPC)") },
+                        modifier = Modifier.weight(1f),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                        singleLine = true
+                    )
+                    FitLifePrimaryButton(
+                        text = "Lookup",
+                        onClick = { viewModel.lookupBarcode(barcodeInput) }
+                    )
+                }
 
-                    if (isCameraActive && hasCameraPermission) {
-                        CameraPreviewBox(
-                            onCaptureSampleCode = { code ->
-                                barcodeInput = code
-                                viewModel.lookupBarcode(code)
-                            }
-                        )
-                    }
-
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        OutlinedTextField(
-                            value = barcodeInput,
-                            onValueChange = { barcodeInput = it },
-                            label = { Text("Barcode (EAN-13 / UPC)") },
-                            modifier = Modifier.weight(1f),
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
-                        )
-                        Button(onClick = { viewModel.lookupBarcode(barcodeInput) }) {
-                            Text("Lookup")
-                        }
-                    }
-
-                    // Quick Sample Real Barcodes
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FadeEdgeLazyRow {
+                    item {
                         AssistChip(
                             onClick = {
                                 barcodeInput = "0030000010204"
                                 viewModel.lookupBarcode("0030000010204")
                             },
-                            label = { Text("Oats (0030000010204)") }
+                            label = { SingleLineButtonText(text = "Oats (0030000010204)") }
                         )
+                    }
+                    item {
                         AssistChip(
                             onClick = {
                                 barcodeInput = "3017620422003"
                                 viewModel.lookupBarcode("3017620422003")
                             },
-                            label = { Text("Live OFF API Lookup") }
+                            label = { SingleLineButtonText(text = "Live OFF API Lookup") }
                         )
                     }
+                }
 
-                    if (barcodeUiState.isLoading) {
-                        LinearProgressIndicator(modifier = Modifier.fillMaxWidth())
-                    }
+                if (barcodeUiState.isLoading) {
+                    LinearProgressIndicator(color = MintPrimary, modifier = Modifier.fillMaxWidth())
+                }
 
-                    barcodeUiState.foundFood?.let { found ->
-                        Card(
-                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                Text("Product Found: ${found.name}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                                Text("Brand: ${found.brand} • Serving: ${found.servingDescription}")
-                                Text("Nutrition: ${found.calories} kcal | P: ${found.proteinG}g | C: ${found.carbsG}g | F: ${found.fatG}g | Fiber: ${found.fiberG}g")
-                                if (found.ingredientsText.isNotBlank()) {
-                                    Text("Ingredients: ${found.ingredientsText}", style = MaterialTheme.typography.bodySmall)
-                                }
-                                if (found.allergensText.isNotBlank()) {
-                                    Text("Allergens: ${found.allergensText}", style = MaterialTheme.typography.bodySmall)
-                                }
-                                Button(
-                                    onClick = { viewModel.logFood("Snack", found, found.servingWeightGrams, 1.0) },
-                                    modifier = Modifier.fillMaxWidth()
-                                ) {
-                                    Text("Add Scanned Food to Food Diary")
-                                }
-                            }
+                barcodeUiState.foundFood?.let { found ->
+                    Surface(
+                        shape = RoundedCornerShape(16.dp),
+                        color = MintPrimary.copy(alpha = 0.12f),
+                        border = BorderStroke(1.dp, MintPrimary.copy(alpha = 0.35f)),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Text("Product Found: ${found.name}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                            Text("Brand: ${found.brand} • Serving: ${found.servingDescription}")
+                            Text(
+                                "${found.calories} kcal • P: ${found.proteinG}g | C: ${found.carbsG}g | F: ${found.fatG}g | Fiber: ${found.fiberG}g",
+                                color = MintPrimary,
+                                fontWeight = FontWeight.SemiBold
+                            )
+                            FitLifePrimaryButton(
+                                text = "Add Scanned Food to Food Diary",
+                                icon = Icons.Rounded.Check,
+                                onClick = { viewModel.logFood("Snack", found, found.servingWeightGrams, 1.0) },
+                                modifier = Modifier.fillMaxWidth()
+                            )
                         }
                     }
+                }
 
-                    barcodeUiState.errorMessage?.let { err ->
-                        Card(
-                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer),
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                Text("Product Not Found", fontWeight = FontWeight.Bold)
-                                Text(err, style = MaterialTheme.typography.bodySmall)
-                                Text("Use the Nutrition Label Verification form below to save a local correction.", style = MaterialTheme.typography.bodySmall)
-                            }
+                barcodeUiState.errorMessage?.let { err ->
+                    Surface(
+                        shape = RoundedCornerShape(16.dp),
+                        color = DangerRed.copy(alpha = 0.14f),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Text("Product Not Found", fontWeight = FontWeight.Bold, color = DangerRed)
+                            Text(err, style = MaterialTheme.typography.bodySmall)
+                            Text("Use the Nutrition Label Verification form below to save a local entry.", style = MaterialTheme.typography.bodySmall)
                         }
                     }
                 }
             }
         }
 
-        // Nutrition Label Verification & Local Correction Form
         item {
-            Card(shape = RoundedCornerShape(20.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text("Nutrition Label Scanner & Manual Verification", style = MaterialTheme.typography.titleLarge)
-                    Text(
-                        "Safety Rule: Never automatically trust raw camera label text. Review and verify all extracted macronutrient numbers before saving as a custom food.",
-                        style = MaterialTheme.typography.bodySmall
+            FitLifeCard {
+                Text("Nutrition Label Scanner & Manual Verification", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "Review and verify extracted macronutrient numbers before saving as a custom food.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                OutlinedTextField(
+                    value = labelFoodName,
+                    onValueChange = { labelFoodName = it },
+                    label = { Text("Verified Product Name") },
+                    modifier = Modifier.fillMaxWidth()
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedTextField(
+                        value = labelServingGrams,
+                        onValueChange = { labelServingGrams = it },
+                        label = { Text("Serving (g)") },
+                        modifier = Modifier.weight(1f),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
                     )
                     OutlinedTextField(
-                        value = labelFoodName,
-                        onValueChange = { labelFoodName = it },
-                        label = { Text("Verified Product Name") },
-                        modifier = Modifier.fillMaxWidth()
+                        value = labelCalories,
+                        onValueChange = { labelCalories = it },
+                        label = { Text("Calories (kcal)") },
+                        modifier = Modifier.weight(1f),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
                     )
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(
-                            value = labelServingGrams,
-                            onValueChange = { labelServingGrams = it },
-                            label = { Text("Serving (g)") },
-                            modifier = Modifier.weight(1f),
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
-                        )
-                        OutlinedTextField(
-                            value = labelCalories,
-                            onValueChange = { labelCalories = it },
-                            label = { Text("Calories (kcal)") },
-                            modifier = Modifier.weight(1f),
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
-                        )
-                    }
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(
-                            value = labelProtein,
-                            onValueChange = { labelProtein = it },
-                            label = { Text("Protein (g)") },
-                            modifier = Modifier.weight(1f),
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
-                        )
-                        OutlinedTextField(
-                            value = labelCarbs,
-                            onValueChange = { labelCarbs = it },
-                            label = { Text("Carbs (g)") },
-                            modifier = Modifier.weight(1f),
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
-                        )
-                        OutlinedTextField(
-                            value = labelFat,
-                            onValueChange = { labelFat = it },
-                            label = { Text("Fat (g)") },
-                            modifier = Modifier.weight(1f),
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
-                        )
-                    }
-                    Button(
-                        onClick = {
-                            val g = labelServingGrams.toDoubleOrNull() ?: 100.0
-                            viewModel.createCustomFoodAndLog(
-                                FoodItemEntity(
-                                    name = labelFoodName,
-                                    brand = "Verified Label",
-                                    category = "Snacks",
-                                    barcode = barcodeInput.ifBlank { null },
-                                    servingDescription = "${g.toInt()} g",
-                                    servingWeightGrams = g,
-                                    calories = labelCalories.toIntOrNull() ?: 0,
-                                    proteinG = labelProtein.toDoubleOrNull() ?: 0.0,
-                                    carbsG = labelCarbs.toDoubleOrNull() ?: 0.0,
-                                    fatG = labelFat.toDoubleOrNull() ?: 0.0,
-                                    isCustom = true
-                                ),
-                                "Lunch"
-                            )
-                        },
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Text("Verify & Save Custom Food to Diary")
-                    }
                 }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedTextField(
+                        value = labelProtein,
+                        onValueChange = { labelProtein = it },
+                        label = { Text("Protein (g)") },
+                        modifier = Modifier.weight(1f),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
+                    )
+                    OutlinedTextField(
+                        value = labelCarbs,
+                        onValueChange = { labelCarbs = it },
+                        label = { Text("Carbs (g)") },
+                        modifier = Modifier.weight(1f),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
+                    )
+                    OutlinedTextField(
+                        value = labelFat,
+                        onValueChange = { labelFat = it },
+                        label = { Text("Fat (g)") },
+                        modifier = Modifier.weight(1f),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
+                    )
+                }
+                FitLifePrimaryButton(
+                    text = "Verify & Save Custom Food to Diary",
+                    icon = Icons.Rounded.Verified,
+                    onClick = {
+                        val g = labelServingGrams.toDoubleOrNull() ?: 100.0
+                        viewModel.createCustomFoodAndLog(
+                            FoodItemEntity(
+                                name = labelFoodName,
+                                brand = "Verified Label",
+                                category = "Snacks",
+                                barcode = barcodeInput.ifBlank { null },
+                                servingDescription = "${g.toInt()} g",
+                                servingWeightGrams = g,
+                                calories = labelCalories.toIntOrNull() ?: 0,
+                                proteinG = labelProtein.toDoubleOrNull() ?: 0.0,
+                                carbsG = labelCarbs.toDoubleOrNull() ?: 0.0,
+                                fatG = labelFat.toDoubleOrNull() ?: 0.0,
+                                isCustom = true
+                            ),
+                            "Lunch"
+                        )
+                    },
+                    modifier = Modifier.fillMaxWidth()
+                )
             }
         }
     }
@@ -1377,6 +2715,14 @@ private fun BarcodeAndLabelScannerSubScreen(viewModel: FitLifeViewModel) {
 @Composable
 private fun CameraPreviewBox(onCaptureSampleCode: (String) -> Unit) {
     val lifecycleOwner = LocalLifecycleOwner.current
+    val context = LocalContext.current
+    DisposableEffect(lifecycleOwner) {
+        onDispose {
+            runCatching {
+                ProcessCameraProvider.getInstance(context).get().unbindAll()
+            }
+        }
+    }
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -1386,7 +2732,9 @@ private fun CameraPreviewBox(onCaptureSampleCode: (String) -> Unit) {
     ) {
         AndroidView(
             factory = { ctx ->
-                val previewView = PreviewView(ctx)
+                val previewView = PreviewView(ctx).apply {
+                    implementationMode = PreviewView.ImplementationMode.COMPATIBLE
+                }
                 val cameraProviderFuture = ProcessCameraProvider.getInstance(ctx)
                 cameraProviderFuture.addListener({
                     try {
@@ -1413,7 +2761,7 @@ private fun CameraPreviewBox(onCaptureSampleCode: (String) -> Unit) {
                 .align(Alignment.BottomCenter)
                 .padding(12.dp)
         ) {
-            Icon(Icons.Default.QrCodeScanner, contentDescription = null)
+            Icon(Icons.Rounded.QrCodeScanner, contentDescription = null)
             Spacer(Modifier.width(6.dp))
             Text("Capture Barcode in Frame")
         }

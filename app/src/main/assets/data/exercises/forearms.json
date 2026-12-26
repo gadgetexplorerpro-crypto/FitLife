@@ -1,0 +1,1472 @@
+{
+  "category": "forearms",
+  "title": "Forearms",
+  "count": 25,
+  "exercises": [
+    {
+      "id": "forearms_dead_hang_bar_grip_hold",
+      "name": "Dead Hang Bar Grip Hold",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "forearms_dumbbell_hex_head_pinch_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "decompression",
+        "forearms",
+        "grip",
+        "gym",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_towel_dead_hang_grip_hold",
+      "name": "Towel Dead Hang Grip Hold",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "forearms_single_arm_assisted_bar_hang",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "calisthenics",
+        "crushing-grip",
+        "forearms",
+        "gym",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_single_arm_assisted_bar_hang",
+      "name": "Single-Arm Assisted Bar Hang",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "pull-up bar"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "forearms_weight_plate_two_hand_pinch_hold",
+      "harderVariationId": "forearms_towel_dead_hang_grip_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "pull_up_bar",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "forearms",
+        "grip",
+        "gym",
+        "timed",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "forearms_fingertip_plank_hold",
+      "name": "Fingertip Plank Hold",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "finger-strength",
+        "forearms",
+        "home",
+        "intermediate",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_fingertip_wall_push_up",
+      "name": "Fingertip Wall Push-Up",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "forearms",
+        "grip",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "forearms_towel_wringing_twist",
+      "name": "Towel Wringing Twist",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "forearms_dumbbell_radial_ulnar_wrist_deviation",
+      "harderVariationId": "forearms_wrist_roller_forearm_wind_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "forearms",
+        "home",
+        "no-equipment",
+        "office",
+        "silent",
+        "timed",
+        "travel"
+      ]
+    },
+    {
+      "id": "forearms_open_close_finger_extension_burnout",
+      "name": "Open-Close Finger Extension Burnout",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "forearms_barbell_seated_reverse_wrist_curl",
+      "harderVariationId": "forearms_seated_dumbbell_palms_down_reverse_wrist_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "forearms",
+        "home",
+        "no-equipment",
+        "office",
+        "rehab",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_seated_dumbbell_palms_up_wrist_curl",
+      "name": "Seated Dumbbell Palms-Up Wrist Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "forearms_ez_bar_reverse_grip_curl",
+      "harderVariationId": "forearms_standing_dumbbell_reverse_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "flexors",
+        "forearms",
+        "home",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_seated_dumbbell_palms_down_reverse_wrist_curl",
+      "name": "Seated Dumbbell Palms-Down Reverse Wrist Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.7,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "forearms_open_close_finger_extension_burnout",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "extensors",
+        "forearms",
+        "home",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_dumbbell_radial_ulnar_wrist_deviation",
+      "name": "Dumbbell Radial-Ulnar Wrist Deviation",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "forearms_dumbbell_forearm_pronation_supination_twist",
+      "harderVariationId": "forearms_towel_wringing_twist",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "forearms",
+        "home",
+        "reps",
+        "wrist-stability"
+      ]
+    },
+    {
+      "id": "forearms_dumbbell_forearm_pronation_supination_twist",
+      "name": "Dumbbell Forearm Pronation-Supination Twist",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.5,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "forearms_dumbbell_radial_ulnar_wrist_deviation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "elbow-health",
+        "forearms",
+        "home",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_standing_dumbbell_reverse_curl",
+      "name": "Standing Dumbbell Reverse Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "forearms_seated_dumbbell_palms_up_wrist_curl",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "brachioradialis",
+        "forearms",
+        "home",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_heavy_dumbbell_farmer_carry_walk",
+      "name": "Heavy Dumbbell Farmer Carry Walk",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "forearms_single_arm_dumbbell_suitcase_carry",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "core",
+        "forearms",
+        "grip",
+        "home",
+        "timed",
+        "traps"
+      ]
+    },
+    {
+      "id": "forearms_single_arm_dumbbell_suitcase_carry",
+      "name": "Single-Arm Dumbbell Suitcase Carry",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "forearms_heavy_dumbbell_farmer_carry_walk",
+      "harderVariationId": "forearms_weight_plate_pinch_farmer_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "forearms",
+        "grip",
+        "home",
+        "intermediate",
+        "obliques",
+        "timed",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "forearms_dumbbell_hex_head_pinch_hold",
+      "name": "Dumbbell Hex-Head Pinch Hold",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "forearms_dead_hang_bar_grip_hold",
+      "harderVariationId": "forearms_weight_plate_two_hand_pinch_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "forearms",
+        "home",
+        "intermediate",
+        "pinch-grip",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_barbell_behind_back_wrist_curl",
+      "name": "Barbell Behind-Back Wrist Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "forearms_barbell_seated_bench_wrist_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "flexors",
+        "forearms",
+        "gym",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "forearms_barbell_seated_bench_wrist_curl",
+      "name": "Barbell Seated Bench Wrist Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "forearms_barbell_behind_back_wrist_curl",
+      "harderVariationId": "forearms_cable_low_pulley_wrist_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "flexors",
+        "forearms",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_barbell_seated_reverse_wrist_curl",
+      "name": "Barbell Seated Reverse Wrist Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 3.9,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "forearms_open_close_finger_extension_burnout",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "extensors",
+        "forearms",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_ez_bar_reverse_grip_curl",
+      "name": "EZ-Bar Reverse Grip Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "forearms_cable_reverse_grip_straight_bar_curl",
+      "harderVariationId": "forearms_seated_dumbbell_palms_up_wrist_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "brachioradialis",
+        "forearms",
+        "gym",
+        "reps",
+        "wrist-friendly"
+      ]
+    },
+    {
+      "id": "forearms_barbell_static_timed_grip_hold",
+      "name": "Barbell Static Timed Grip Hold",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "forearms",
+        "gym",
+        "intermediate",
+        "strength",
+        "support-grip",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_weight_plate_two_hand_pinch_hold",
+      "name": "Weight Plate Two-Hand Pinch Hold",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "forearms_dumbbell_hex_head_pinch_hold",
+      "harderVariationId": "forearms_single_arm_assisted_bar_hang",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "forearms",
+        "gym",
+        "intermediate",
+        "pinch-grip",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_weight_plate_pinch_farmer_walk",
+      "name": "Weight Plate Pinch Farmer Walk",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "forearms_single_arm_dumbbell_suitcase_carry",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "conditioning",
+        "forearms",
+        "gym",
+        "pinch-grip",
+        "timed"
+      ]
+    },
+    {
+      "id": "forearms_cable_low_pulley_wrist_curl",
+      "name": "Cable Low-Pulley Wrist Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.9,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "forearms_barbell_seated_bench_wrist_curl",
+      "harderVariationId": "forearms_cable_reverse_grip_straight_bar_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cable",
+        "constant-tension",
+        "forearms",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_cable_reverse_grip_straight_bar_curl",
+      "name": "Cable Reverse-Grip Straight-Bar Curl",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "forearms_cable_low_pulley_wrist_curl",
+      "harderVariationId": "forearms_ez_bar_reverse_grip_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "brachioradialis",
+        "cable",
+        "forearms",
+        "gym",
+        "reps"
+      ]
+    },
+    {
+      "id": "forearms_wrist_roller_forearm_wind_up",
+      "name": "Wrist Roller Forearm Wind-Up",
+      "aliases": [],
+      "category": "forearms",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "forearms_towel_wringing_twist",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "burnout",
+        "forearms",
+        "grip",
+        "gym",
+        "intermediate",
+        "reps"
+      ]
+    }
+  ]
+}

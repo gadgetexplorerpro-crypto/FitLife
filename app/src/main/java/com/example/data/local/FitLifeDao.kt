@@ -28,6 +28,9 @@ interface FitLifeDao {
     @Query("SELECT COUNT(*) FROM food_items")
     suspend fun getFoodItemCount(): Int
 
+    @Query("SELECT name FROM food_items")
+    suspend fun getAllFoodItemNames(): List<String>
+
     @Query("SELECT * FROM food_items WHERE barcode = :barcode LIMIT 1")
     suspend fun getFoodByBarcode(barcode: String): FoodItemEntity?
 

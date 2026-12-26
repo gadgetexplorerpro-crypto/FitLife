@@ -1,0 +1,2825 @@
+{
+  "category": "mobility",
+  "title": "Mobility",
+  "count": 45,
+  "exercises": [
+    {
+      "id": "mobility_world_s_greatest_lunge_reach_stretch",
+      "name": "World's Greatest Lunge Reach Stretch",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "mobility_spiderman_lunge_elbow_to_instep",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "full-body",
+        "home",
+        "low-impact",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_90_90_seated_hip_internal_external_switch",
+      "name": "90-90 Seated Hip Internal-External Switch",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "mobility_ankle_alphabet_trace_mobility",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "low-impact",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_90_90_hip_shin_box_lift_off",
+      "name": "90-90 Hip Shin-Box Lift-Off",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "mobility_standing_figure_four_hip_hinge_balance",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hips",
+        "home",
+        "intermediate",
+        "low-impact",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_cat_cow_segmental_spinal_wave",
+      "name": "Cat-Cow Segmental Spinal Wave",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_bench_thoracic_extension_prayer_opener",
+      "harderVariationId": "mobility_cobra_to_child_s_pose_spinal_rock",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "mobility",
+        "pregnancy-safe",
+        "reps",
+        "silent",
+        "spine"
+      ]
+    },
+    {
+      "id": "mobility_quadruped_thoracic_open_book_rotation",
+      "name": "Quadruped Thoracic Open-Book Rotation",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_quadruped_hip_cars_circles",
+      "harderVariationId": "mobility_scorpion_prone_hip_crossover",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "mobility",
+        "reps",
+        "silent",
+        "t-spine"
+      ]
+    },
+    {
+      "id": "mobility_side_lying_thoracic_open_book_sweep",
+      "name": "Side-Lying Thoracic Open-Book Sweep",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_scorpion_prone_hip_crossover",
+      "harderVariationId": "mobility_standing_hip_cars_controlled_articular_rotations",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "mobility",
+        "pregnancy-safe",
+        "reps",
+        "silent",
+        "t-spine"
+      ]
+    },
+    {
+      "id": "mobility_thread_the_needle_shoulder_thoracic_reach",
+      "name": "Thread-the-Needle Shoulder Thoracic Reach",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_supine_windshield_wiper_hip_mobility",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "mobility",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_kneeling_ankle_dorsiflexion_wall_rock",
+      "name": "Kneeling Ankle Dorsiflexion Wall Rock",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "mobility_half_kneeling_hip_flexor_pulse_rock",
+      "harderVariationId": "mobility_spiderman_lunge_elbow_to_instep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankles",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "silent",
+        "squat-prep"
+      ]
+    },
+    {
+      "id": "mobility_standing_hip_cars_controlled_articular_rotations",
+      "name": "Standing Hip CARs (Controlled Articular Rotations)",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_side_lying_thoracic_open_book_sweep",
+      "harderVariationId": "mobility_supine_windshield_wiper_hip_mobility",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hips",
+        "home",
+        "mobility",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_quadruped_hip_cars_circles",
+      "name": "Quadruped Hip CARs Circles",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_iron_cross_supine_leg_sweep",
+      "harderVariationId": "mobility_quadruped_thoracic_open_book_rotation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "low-impact",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_standing_shoulder_cars_full_circle",
+      "name": "Standing Shoulder CARs Full Circle",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "mobility_pvc_or_broomstick_shoulder_pass_through",
+      "harderVariationId": "mobility_toe_spread_arch_doming_foot_mobility",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "office",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_neck_controlled_articular_circles",
+      "name": "Neck Controlled Articular Circles",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_frog_adductor_rock_back_mobility",
+      "harderVariationId": "mobility_rib_cage_seated_lateral_glide",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "neck",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_wrist_quadruped_rock_and_peel",
+      "name": "Wrist Quadruped Rock-and-Peel",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "handstand-prep",
+        "home",
+        "mobility",
+        "reps",
+        "silent",
+        "wrists"
+      ]
+    },
+    {
+      "id": "mobility_deep_squat_pry_and_reach_mobility",
+      "name": "Deep Squat Pry-and-Reach Mobility",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "mobility_standing_toe_touch_to_deep_squat_flow",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankles",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hips",
+        "home",
+        "mobility",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "mobility_deep_squat_thoracic_sky_reach",
+      "name": "Deep Squat Thoracic Sky Reach",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "mobility_cossack_assisted_side_to_side_flow",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "bodyweight",
+        "full-body",
+        "home",
+        "intermediate",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_spiderman_lunge_elbow_to_instep",
+      "name": "Spiderman Lunge Elbow-to-Instep",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "mobility_kneeling_ankle_dorsiflexion_wall_rock",
+      "harderVariationId": "mobility_world_s_greatest_lunge_reach_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "mobility",
+        "reps",
+        "silent",
+        "warmup"
+      ]
+    },
+    {
+      "id": "mobility_half_kneeling_hip_flexor_pulse_rock",
+      "name": "Half-Kneeling Hip Flexor Pulse Rock",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "mobility_kneeling_ankle_dorsiflexion_wall_rock",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "mobility",
+        "office",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_frog_adductor_rock_back_mobility",
+      "name": "Frog Adductor Rock-Back Mobility",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_cobra_to_child_s_pose_spinal_rock",
+      "harderVariationId": "mobility_neck_controlled_articular_circles",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "groin",
+        "home",
+        "low-impact",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_adductor_rock_back_single_leg_extend",
+      "name": "Adductor Rock-Back Single-Leg Extend",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "mobility_bear_to_downward_dog_heel_pedal",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "groin",
+        "hips",
+        "home",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_cossack_assisted_side_to_side_flow",
+      "name": "Cossack Assisted Side-to-Side Flow",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "mobility_standing_toe_touch_to_deep_squat_flow",
+      "harderVariationId": "mobility_deep_squat_thoracic_sky_reach",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "adductors",
+        "apartment-friendly",
+        "bodyweight",
+        "hips",
+        "home",
+        "intermediate",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_bretzel_lying_full_body_spiral_twist",
+      "name": "Bretzel Lying Full-Body Spiral Twist",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_standing_overhead_side_bend_reach",
+      "harderVariationId": "mobility_pigeon_active_lift_off_hip_prep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "mobility",
+        "quads",
+        "silent",
+        "t-spine",
+        "timed"
+      ]
+    },
+    {
+      "id": "mobility_wall_angel_scapular_slide",
+      "name": "Wall Angel Scapular Slide",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": "mobility_floor_angel_scapular_glide",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "office",
+        "posture",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_floor_angel_scapular_glide",
+      "name": "Floor Angel Scapular Glide",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "mobility_wall_angel_scapular_slide",
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "mobility",
+        "posture",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_pvc_or_broomstick_shoulder_pass_through",
+      "name": "PVC-or-Broomstick Shoulder Pass-Through",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "mobility_standing_shoulder_cars_full_circle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_broomstick_overhead_around_the_world",
+      "name": "Broomstick Overhead Around-the-World",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_ankle_alphabet_trace_mobility",
+      "harderVariationId": "mobility_half_kneeling_t_spine_wall_windmill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_bench_thoracic_extension_prayer_opener",
+      "name": "Bench Thoracic Extension Prayer Opener",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_bear_to_downward_dog_heel_pedal",
+      "harderVariationId": "mobility_cat_cow_segmental_spinal_wave",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "mobility",
+        "overhead",
+        "reps",
+        "silent",
+        "t-spine"
+      ]
+    },
+    {
+      "id": "mobility_scorpion_prone_hip_crossover",
+      "name": "Scorpion Prone Hip Crossover",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_quadruped_thoracic_open_book_rotation",
+      "harderVariationId": "mobility_side_lying_thoracic_open_book_sweep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "lower-back",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_iron_cross_supine_leg_sweep",
+      "name": "Iron Cross Supine Leg Sweep",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_half_kneeling_t_spine_wall_windmill",
+      "harderVariationId": "mobility_quadruped_hip_cars_circles",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "lower-back",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_supine_windshield_wiper_hip_mobility",
+      "name": "Supine Windshield Wiper Hip Mobility",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_standing_hip_cars_controlled_articular_rotations",
+      "harderVariationId": "mobility_thread_the_needle_shoulder_thoracic_reach",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "low-impact",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_seated_straddle_pancake_reach_through",
+      "name": "Seated Straddle Pancake Reach-Through",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_pigeon_active_lift_off_hip_prep",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "groin",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_jefferson_curl_bodyweight_spinal_roll",
+      "name": "Jefferson Curl Bodyweight Spinal Roll",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "mobility_shin_box_to_tall_kneeling_hip_thrust",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hamstrings",
+        "home",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "silent",
+        "spine"
+      ]
+    },
+    {
+      "id": "mobility_tabletop_reverse_crab_shoulder_opener",
+      "name": "Tabletop Reverse Crab Shoulder Opener",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "chest",
+        "home",
+        "mobility",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_seated_pike_hamstring_leg_lift_off",
+      "name": "Seated Pike Hamstring Leg Lift-Off",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hip-flexors",
+        "home",
+        "intermediate",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_half_kneeling_t_spine_wall_windmill",
+      "name": "Half-Kneeling T-Spine Wall Windmill",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_broomstick_overhead_around_the_world",
+      "harderVariationId": "mobility_iron_cross_supine_leg_sweep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "mobility",
+        "reps",
+        "silent",
+        "t-spine"
+      ]
+    },
+    {
+      "id": "mobility_standing_toe_touch_to_deep_squat_flow",
+      "name": "Standing Toe-Touch to Deep Squat Flow",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "mobility_deep_squat_pry_and_reach_mobility",
+      "harderVariationId": "mobility_cossack_assisted_side_to_side_flow",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_shin_box_to_tall_kneeling_hip_thrust",
+      "name": "Shin-Box to Tall-Kneeling Hip Thrust",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "mobility_jefferson_curl_bodyweight_spinal_roll",
+      "harderVariationId": "mobility_standing_figure_four_hip_hinge_balance",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_bear_to_downward_dog_heel_pedal",
+      "name": "Bear-to-Downward-Dog Heel Pedal",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_adductor_rock_back_single_leg_extend",
+      "harderVariationId": "mobility_bench_thoracic_extension_prayer_opener",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calves",
+        "home",
+        "mobility",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_pigeon_active_lift_off_hip_prep",
+      "name": "Pigeon Active Lift-Off Hip Prep",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_bretzel_lying_full_body_spiral_twist",
+      "harderVariationId": "mobility_seated_straddle_pancake_reach_through",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_standing_figure_four_hip_hinge_balance",
+      "name": "Standing Figure-Four Hip Hinge Balance",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "mobility_shin_box_to_tall_kneeling_hip_thrust",
+      "harderVariationId": "mobility_90_90_hip_shin_box_lift_off",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "glutes",
+        "home",
+        "mobility",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_scapular_protraction_retraction_quadruped_push",
+      "name": "Scapular Protraction-Retraction Quadruped Push",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "mobility",
+        "reps",
+        "shoulders",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_rib_cage_seated_lateral_glide",
+      "name": "Rib-Cage Seated Lateral Glide",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_neck_controlled_articular_circles",
+      "harderVariationId": "mobility_standing_overhead_side_bend_reach",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent",
+        "spine"
+      ]
+    },
+    {
+      "id": "mobility_toe_spread_arch_doming_foot_mobility",
+      "name": "Toe-Spread & Arch-Doming Foot Mobility",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "mobility_standing_shoulder_cars_full_circle",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "feet",
+        "home",
+        "mobility",
+        "no-equipment",
+        "reps",
+        "running",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_ankle_alphabet_trace_mobility",
+      "name": "Ankle Alphabet Trace Mobility",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "mobility_90_90_seated_hip_internal_external_switch",
+      "harderVariationId": "mobility_broomstick_overhead_around_the_world",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankles",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mobility",
+        "no-equipment",
+        "office",
+        "rehab",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "mobility_cobra_to_child_s_pose_spinal_rock",
+      "name": "Cobra-to-Child's-Pose Spinal Rock",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_cat_cow_segmental_spinal_wave",
+      "harderVariationId": "mobility_frog_adductor_rock_back_mobility",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lower-back",
+        "mobility",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "mobility_standing_overhead_side_bend_reach",
+      "name": "Standing Overhead Side-Bend Reach",
+      "aliases": [],
+      "category": "mobility",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "mobility_rib_cage_seated_lateral_glide",
+      "harderVariationId": "mobility_bretzel_lying_full_body_spiral_twist",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "lats",
+        "mobility",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2205 @@
+{
+  "category": "kids-and-seniors",
+  "title": "Kids, Seniors & Prenatal",
+  "count": 35,
+  "exercises": [
+    {
+      "id": "kids_and_seniors_chair_sit_to_stand_functional_squat",
+      "name": "Chair Sit-to-Stand Functional Squat",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_gentle_standing_weight_shift_sway",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "home",
+        "kids-and-seniors",
+        "low-impact",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_seated_chair_marching_knees",
+      "name": "Seated Chair Marching Knees",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_sideways_crab_walk",
+      "harderVariationId": "kids_and_seniors_tandem_heel_to_toe_tightrope_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "low-impact",
+        "office",
+        "senior-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_seated_chair_leg_extension",
+      "name": "Seated Chair Leg Extension",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "kids_and_seniors_prenatal_quadruped_bird_dog_balance",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "knee-friendly",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_chair_supported_standing_calf_raise",
+      "name": "Chair-Supported Standing Calf Raise",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "kids_and_seniors_chair_supported_side_leg_lift",
+      "harderVariationId": "kids_and_seniors_prenatal_side_lying_inner_thigh_clamshell",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_chair_supported_side_leg_lift",
+      "name": "Chair-Supported Side Leg Lift",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_chair_supported_standing_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "kids-and-seniors",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_chair_supported_back_leg_extension",
+      "name": "Chair-Supported Back Leg Extension",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_kids_superhero_prone_flying_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "kids-and-seniors",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kitchen_counter_assisted_wall_push_up",
+      "name": "Kitchen-Counter Assisted Wall Push-Up",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_inchworm_caterpillar_crawl",
+      "harderVariationId": "kids_and_seniors_prenatal_incline_bench_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "bodyweight",
+        "home",
+        "kids-and-seniors",
+        "no-equipment",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_tandem_heel_to_toe_tightrope_walk",
+      "name": "Tandem Heel-to-Toe Tightrope Walk",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "kids_and_seniors_seated_chair_marching_knees",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "bodyweight",
+        "fall-prevention",
+        "home",
+        "kids-and-seniors",
+        "no-equipment",
+        "senior-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_counter_supported_single_leg_balance",
+      "name": "Counter-Supported Single-Leg Balance",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_kids_flamingo_one_foot_balance",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "fall-prevention",
+        "home",
+        "kids-and-seniors",
+        "no-equipment",
+        "senior-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_seated_light_dumbbell_biceps_curl",
+      "name": "Seated Light-Dumbbell Biceps Curl",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_seated_light_dumbbell_overhead_reach",
+      "name": "Seated Light-Dumbbell Overhead Reach",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_seated_resistance_band_row_pull",
+      "name": "Seated Resistance-Band Row Pull",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "kids_and_seniors_prenatal_band_seated_posture_row",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "posture",
+        "reps",
+        "senior-friendly",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_seated_ankle_pump_circle_circulation",
+      "name": "Seated Ankle Pump & Circle Circulation",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "kids_and_seniors_prenatal_stability_ball_seated_pelvic_circles",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "office",
+        "reps",
+        "senior-friendly",
+        "silent",
+        "travel"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_gentle_standing_weight_shift_sway",
+      "name": "Gentle Standing Weight-Shift Sway",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kids_and_seniors_chair_sit_to_stand_functional_squat",
+      "harderVariationId": "kids_and_seniors_kids_monkey_side_to_side_squat_shuffle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "bodyweight",
+        "home",
+        "kids-and-seniors",
+        "no-equipment",
+        "senior-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_supported_wide_goblet_squat",
+      "name": "Prenatal Supported Wide Goblet Squat",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kids_and_seniors_prenatal_stability_ball_wall_squat",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "kids-and-seniors",
+        "low-impact",
+        "no-equipment",
+        "pelvic-floor",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_quadruped_cat_cow_pelvic_rock",
+      "name": "Prenatal Quadruped Cat-Cow Pelvic Rock",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_flamingo_one_foot_balance",
+      "harderVariationId": "kids_and_seniors_prenatal_standing_pelvic_floor_kegel_breath",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "lower-back",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_quadruped_bird_dog_balance",
+      "name": "Prenatal Quadruped Bird-Dog Balance",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_superhero_prone_flying_hold",
+      "harderVariationId": "kids_and_seniors_seated_chair_leg_extension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "kids-and-seniors",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_incline_bench_push_up",
+      "name": "Prenatal Incline Bench Push-Up",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "kids_and_seniors_kitchen_counter_assisted_wall_push_up",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "pregnancy-safe",
+        "reps",
+        "silent",
+        "upper-body"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_side_lying_inner_thigh_clamshell",
+      "name": "Prenatal Side-Lying Inner-Thigh Clamshell",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "kids_and_seniors_chair_supported_standing_calf_raise",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "kids-and-seniors",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_stability_ball_seated_pelvic_circles",
+      "name": "Prenatal Stability-Ball Seated Pelvic Circles",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_seated_ankle_pump_circle_circulation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "kids-and-seniors",
+        "pregnancy-safe",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_stability_ball_wall_squat",
+      "name": "Prenatal Stability-Ball Wall Squat",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_monkey_side_to_side_squat_shuffle",
+      "harderVariationId": "kids_and_seniors_prenatal_supported_wide_goblet_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "legs",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_band_seated_posture_row",
+      "name": "Prenatal Band Seated Posture Row",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "band",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_seated_resistance_band_row_pull",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "pregnancy-safe",
+        "reps",
+        "silent",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_standing_pelvic_floor_kegel_breath",
+      "name": "Prenatal Standing Pelvic-Floor Kegel Breath",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "kids_and_seniors_prenatal_quadruped_cat_cow_pelvic_rock",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "kids-and-seniors",
+        "no-equipment",
+        "pelvic-floor",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_side_lying_modified_plank_hold",
+      "name": "Prenatal Side-Lying Modified Plank Hold",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "obliques",
+        "pregnancy-safe",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_prenatal_supported_reverse_lunge",
+      "name": "Prenatal Supported Reverse Lunge",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "kids-and-seniors",
+        "legs",
+        "no-equipment",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_frog_jump_hop",
+      "name": "Kids Frog Jump Hop",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_kids_kangaroo_two_foot_bounce",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "fun",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "legs",
+        "no-equipment",
+        "reps"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_bear_walk_crawl",
+      "name": "Kids Bear Walk Crawl",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_kids_sideways_crab_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "fun",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_sideways_crab_walk",
+      "name": "Kids Sideways Crab Walk",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_bear_walk_crawl",
+      "harderVariationId": "kids_and_seniors_seated_chair_marching_knees",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "fun",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_kangaroo_two_foot_bounce",
+      "name": "Kids Kangaroo Two-Foot Bounce",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_frog_jump_hop",
+      "harderVariationId": "kids_and_seniors_kids_starfish_big_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "calves",
+        "fun",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "no-equipment",
+        "reps"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_flamingo_one_foot_balance",
+      "name": "Kids Flamingo One-Foot Balance",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "kids_and_seniors_counter_supported_single_leg_balance",
+      "harderVariationId": "kids_and_seniors_prenatal_quadruped_cat_cow_pelvic_rock",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "bodyweight",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_inchworm_caterpillar_crawl",
+      "name": "Kids Inchworm Caterpillar Crawl",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "kids_and_seniors_kitchen_counter_assisted_wall_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "fun",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_starfish_big_jump",
+      "name": "Kids Starfish Big Jump",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "kids_and_seniors_kids_kangaroo_two_foot_bounce",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "fun",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "no-equipment",
+        "reps"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_superhero_prone_flying_hold",
+      "name": "Kids Superhero Prone Flying Hold",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 25,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "kids_and_seniors_chair_supported_back_leg_extension",
+      "harderVariationId": "kids_and_seniors_prenatal_quadruped_bird_dog_balance",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_penguin_heel_touch_waddle",
+      "name": "Kids Penguin Heel-Touch Waddle",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 25,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "kids_and_seniors_kids_monkey_side_to_side_squat_shuffle",
+      "name": "Kids Monkey Side-to-Side Squat Shuffle",
+      "aliases": [],
+      "category": "kids-and-seniors",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "glutes"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "kids_and_seniors_gentle_standing_weight_shift_sway",
+      "harderVariationId": "kids_and_seniors_prenatal_stability_ball_wall_squat",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "fun",
+        "home",
+        "kids-and-seniors",
+        "kids-friendly",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    }
+  ]
+}

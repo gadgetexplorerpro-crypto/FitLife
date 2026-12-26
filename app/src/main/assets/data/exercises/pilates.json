@@ -1,0 +1,2166 @@
+{
+  "category": "pilates",
+  "title": "Pilates",
+  "count": 35,
+  "exercises": [
+    {
+      "id": "pilates_pilates_the_hundred_breath_pump",
+      "name": "Pilates The Hundred Breath Pump",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_single_leg_stretch",
+      "harderVariationId": "pilates_pilates_double_straight_leg_lower_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "low-impact",
+        "pilates",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "pilates_pilates_articulated_roll_up",
+      "name": "Pilates Articulated Roll-Up",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "pilates_pilates_half_roll_down_core_scoop",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "pilates",
+        "reps",
+        "silent",
+        "spine"
+      ]
+    },
+    {
+      "id": "pilates_pilates_half_roll_down_core_scoop",
+      "name": "Pilates Half Roll-Down Core Scoop",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_articulated_roll_up",
+      "harderVariationId": "pilates_pilates_rolling_like_a_ball",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "home",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_single_leg_circle",
+      "name": "Pilates Single-Leg Circle",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "pilates_pilates_side_lying_small_leg_circles",
+      "harderVariationId": "pilates_pilates_spine_twist_seated_tall",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "hips",
+        "home",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_rolling_like_a_ball",
+      "name": "Pilates Rolling Like a Ball",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_half_roll_down_core_scoop",
+      "harderVariationId": "pilates_pilates_seal_balance_clap",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "home",
+        "pilates",
+        "reps",
+        "silent",
+        "spine"
+      ]
+    },
+    {
+      "id": "pilates_pilates_single_leg_stretch",
+      "name": "Pilates Single-Leg Stretch",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_seal_balance_clap",
+      "harderVariationId": "pilates_pilates_the_hundred_breath_pump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "low-impact",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_double_leg_stretch",
+      "name": "Pilates Double-Leg Stretch",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_double_straight_leg_lower_lift",
+      "harderVariationId": "pilates_pilates_open_leg_rocker_balance",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs",
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_single_straight_leg_scissor_pull",
+      "name": "Pilates Single Straight-Leg Scissor Pull",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_open_leg_rocker_balance",
+      "harderVariationId": "pilates_pilates_teaser_prep_bent_knee",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "abs",
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_double_straight_leg_lower_lift",
+      "name": "Pilates Double Straight-Leg Lower-Lift",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_the_hundred_breath_pump",
+      "harderVariationId": "pilates_pilates_double_leg_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "lower-abs",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_criss_cross_oblique_twist",
+      "name": "Pilates Criss-Cross Oblique Twist",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "pilates_pilates_saw_seated_rotation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "obliques",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_spine_stretch_forward",
+      "name": "Pilates Spine Stretch Forward",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "pilates_pilates_mermaid_side_bend_stretch",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "pilates",
+        "reps",
+        "silent",
+        "spine"
+      ]
+    },
+    {
+      "id": "pilates_pilates_saw_seated_rotation",
+      "name": "Pilates Saw Seated Rotation",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "pilates_pilates_criss_cross_oblique_twist",
+      "harderVariationId": "pilates_pilates_side_lying_small_leg_circles",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "obliques",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_open_leg_rocker_balance",
+      "name": "Pilates Open-Leg Rocker Balance",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_double_leg_stretch",
+      "harderVariationId": "pilates_pilates_single_straight_leg_scissor_pull",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "core",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_corkscrew_hip_circle",
+      "name": "Pilates Corkscrew Hip Circle",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "pilates_pilates_spine_twist_seated_tall",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "obliques",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_swan_prep_thoracic_extension",
+      "name": "Pilates Swan Prep Thoracic Extension",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "pilates_pilates_swimming_flutter_extension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "pilates",
+        "posture",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_full_swan_dive_rock",
+      "name": "Pilates Full Swan Dive Rock",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "pilates_pilates_double_leg_prone_kick",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "back",
+        "home",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_single_leg_prone_kick",
+      "name": "Pilates Single-Leg Prone Kick",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 25,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "hamstrings",
+        "home",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_double_leg_prone_kick",
+      "name": "Pilates Double-Leg Prone Kick",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "pilates_pilates_swimming_flutter_extension",
+      "harderVariationId": "pilates_pilates_full_swan_dive_rock",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "glutes",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_swimming_flutter_extension",
+      "name": "Pilates Swimming Flutter Extension",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "pilates_pilates_swan_prep_thoracic_extension",
+      "harderVariationId": "pilates_pilates_double_leg_prone_kick",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "glutes",
+        "home",
+        "pilates",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "pilates_pilates_shoulder_bridge_articulation",
+      "name": "Pilates Shoulder Bridge Articulation",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "pilates_pilates_shoulder_bridge_single_leg_kick",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "pilates",
+        "reps",
+        "silent",
+        "spine"
+      ]
+    },
+    {
+      "id": "pilates_pilates_shoulder_bridge_single_leg_kick",
+      "name": "Pilates Shoulder Bridge Single-Leg Kick",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "pilates_pilates_shoulder_bridge_articulation",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_spine_twist_seated_tall",
+      "name": "Pilates Spine Twist Seated Tall",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "pilates_pilates_single_leg_circle",
+      "harderVariationId": "pilates_pilates_corkscrew_hip_circle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "obliques",
+        "pilates",
+        "posture",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_side_kick_forward_and_back",
+      "name": "Pilates Side-Kick Forward-and-Back",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 25,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "pilates_pilates_side_kick_up_and_down_sweep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "pilates",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_side_kick_up_and_down_sweep",
+      "name": "Pilates Side-Kick Up-and-Down Sweep",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 25,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "pilates_pilates_side_kick_forward_and_back",
+      "harderVariationId": "pilates_pilates_side_lying_inner_thigh_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "pilates",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_side_lying_inner_thigh_lift",
+      "name": "Pilates Side-Lying Inner-Thigh Lift",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 25,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "pilates_pilates_side_kick_up_and_down_sweep",
+      "harderVariationId": "pilates_pilates_side_lying_hot_potato_tap",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "adductors",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "pilates",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_side_lying_small_leg_circles",
+      "name": "Pilates Side-Lying Small Leg Circles",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "pilates_pilates_saw_seated_rotation",
+      "harderVariationId": "pilates_pilates_single_leg_circle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_side_lying_hot_potato_tap",
+      "name": "Pilates Side-Lying Hot-Potato Tap",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 25,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "pilates_pilates_side_lying_inner_thigh_lift",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_teaser_prep_bent_knee",
+      "name": "Pilates Teaser Prep Bent-Knee",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_single_straight_leg_scissor_pull",
+      "harderVariationId": "pilates_pilates_full_v_teaser_balance",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_full_v_teaser_balance",
+      "name": "Pilates Full V-Teaser Balance",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_teaser_prep_bent_knee",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "core",
+        "elite",
+        "home",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_mermaid_side_bend_stretch",
+      "name": "Pilates Mermaid Side-Bend Stretch",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "pilates_pilates_spine_stretch_forward",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "obliques",
+        "pilates",
+        "pregnancy-safe",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_leg_pull_front_plank_lift",
+      "name": "Pilates Leg-Pull Front Plank Lift",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "pilates_pilates_leg_pull_back_reverse_plank_kick",
+      "harderVariationId": "pilates_pilates_side_bend_star_sweep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "glutes",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_leg_pull_back_reverse_plank_kick",
+      "name": "Pilates Leg-Pull Back Reverse Plank Kick",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "pilates_pilates_leg_pull_front_plank_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "pilates",
+        "posterior-chain",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_side_bend_star_sweep",
+      "name": "Pilates Side-Bend Star Sweep",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "pilates_pilates_leg_pull_front_plank_lift",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "obliques",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_seal_balance_clap",
+      "name": "Pilates Seal Balance Clap",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": "pilates_pilates_rolling_like_a_ball",
+      "harderVariationId": "pilates_pilates_single_leg_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "pilates_pilates_push_up_walkout_roll_up",
+      "name": "Pilates Push-Up Walkout Roll-Up",
+      "aliases": [],
+      "category": "pilates",
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back",
+        "hips"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "full-body",
+        "home",
+        "intermediate",
+        "pilates",
+        "reps",
+        "silent"
+      ]
+    }
+  ]
+}

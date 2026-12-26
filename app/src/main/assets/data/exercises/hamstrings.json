@@ -1,0 +1,2399 @@
+{
+  "category": "hamstrings",
+  "title": "Hamstrings",
+  "count": 40,
+  "exercises": [
+    {
+      "id": "hamstrings_bodyweight_single_leg_romanian_deadlift",
+      "name": "Bodyweight Single-Leg Romanian Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_bodyweight_good_morning_hip_hinge",
+      "harderVariationId": "hamstrings_cable_straight_bar_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "bodyweight",
+        "hamstrings",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_bodyweight_good_morning_hip_hinge",
+      "name": "Bodyweight Good Morning Hip Hinge",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_b_stance_staggered_dumbbell_rdl",
+      "harderVariationId": "hamstrings_bodyweight_single_leg_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "bodyweight",
+        "hamstrings",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_towel_floor_slider_hamstring_curl",
+      "name": "Towel Floor Slider Hamstring Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_trx_suspended_hamstring_curl",
+      "harderVariationId": "hamstrings_full_nordic_hamstring_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "reps",
+        "silent",
+        "small-space"
+      ]
+    },
+    {
+      "id": "hamstrings_single_leg_towel_slider_leg_curl",
+      "name": "Single-Leg Towel Slider Leg Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_partner_or_anchor_eccentric_nordic_curl",
+      "harderVariationId": "hamstrings_stability_ball_single_leg_hamstring_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_hamstring_walkout_bridge",
+      "name": "Hamstring Walkout Bridge",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_dumbbell_romanian_deadlift",
+      "harderVariationId": "hamstrings_long_lever_straight_leg_glute_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "low-impact",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_long_lever_straight_leg_glute_bridge",
+      "name": "Long-Lever Straight-Leg Glute Bridge",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_hamstring_walkout_bridge",
+      "harderVariationId": "hamstrings_smith_machine_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstring-bias",
+        "hamstrings",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_long_lever_isometric_hamstring_bridge_hold",
+      "name": "Long-Lever Isometric Hamstring Bridge Hold",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_elevated_heel_single_leg_hamstring_bridge",
+      "harderVariationId": "hamstrings_single_leg_dumbbell_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "rehab",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hamstrings_partner_or_anchor_eccentric_nordic_curl",
+      "name": "Partner-or-Anchor Eccentric Nordic Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_glute_ham_developer_ghd_raise",
+      "harderVariationId": "hamstrings_single_leg_towel_slider_leg_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "4-1-1",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "injury-prevention",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_full_nordic_hamstring_curl",
+      "name": "Full Nordic Hamstring Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 6,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_towel_floor_slider_hamstring_curl",
+      "harderVariationId": "hamstrings_glute_ham_developer_ghd_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "hamstrings",
+        "reps",
+        "sprint-speed",
+        "strength"
+      ]
+    },
+    {
+      "id": "hamstrings_stability_ball_bilateral_leg_curl",
+      "name": "Stability Ball Bilateral Leg Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_seated_hamstring_leg_curl_machine",
+      "harderVariationId": "hamstrings_standing_single_leg_curl_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "hamstrings",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_stability_ball_single_leg_hamstring_curl",
+      "name": "Stability Ball Single-Leg Hamstring Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "stability ball",
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_single_leg_towel_slider_leg_curl",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_trx_suspended_hamstring_curl",
+      "name": "TRX Suspended Hamstring Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "trx",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_single_leg_seated_machine_curl",
+      "harderVariationId": "hamstrings_towel_floor_slider_hamstring_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "hamstrings",
+        "home",
+        "intermediate",
+        "posterior-chain",
+        "reps",
+        "suspension"
+      ]
+    },
+    {
+      "id": "hamstrings_wall_supported_hip_hinge_drill",
+      "name": "Wall-Supported Hip Hinge Drill",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 30,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_smith_machine_romanian_deadlift",
+      "harderVariationId": "hamstrings_barbell_good_morning",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "beginner-friendly",
+        "bodyweight",
+        "hamstrings",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_elevated_heel_single_leg_hamstring_bridge",
+      "name": "Elevated-Heel Single-Leg Hamstring Bridge",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_dumbbell_stiff_leg_deadlift",
+      "harderVariationId": "hamstrings_long_lever_isometric_hamstring_bridge_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_dumbbell_romanian_deadlift",
+      "name": "Dumbbell Romanian Deadlift",
+      "aliases": [
+        "DB RDL"
+      ],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_dumbbell_good_morning",
+      "harderVariationId": "hamstrings_hamstring_walkout_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "classic",
+        "hamstrings",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_single_leg_dumbbell_romanian_deadlift",
+      "name": "Single-Leg Dumbbell Romanian Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_long_lever_isometric_hamstring_bridge_hold",
+      "harderVariationId": "hamstrings_single_leg_landmine_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_b_stance_staggered_dumbbell_rdl",
+      "name": "B-Stance Staggered Dumbbell RDL",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.9,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "hamstrings_bodyweight_good_morning_hip_hinge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_dumbbell_stiff_leg_deadlift",
+      "name": "Dumbbell Stiff-Leg Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.1,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_dumbbell_deficit_romanian_deadlift",
+      "harderVariationId": "hamstrings_elevated_heel_single_leg_hamstring_bridge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "deep-stretch",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_dumbbell_lying_prone_floor_leg_curl",
+      "name": "Dumbbell Lying Prone Floor Leg Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_cable_ankle_strap_standing_leg_curl",
+      "harderVariationId": "hamstrings_lying_prone_leg_curl_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "isolation",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "hamstrings_dumbbell_bench_lying_leg_curl",
+      "name": "Dumbbell Bench Lying Leg Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_cable_lying_bench_hamstring_curl",
+      "harderVariationId": "hamstrings_single_leg_seated_machine_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "isolation",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_dumbbell_good_morning",
+      "name": "Dumbbell Good Morning",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_cable_straight_bar_romanian_deadlift",
+      "harderVariationId": "hamstrings_dumbbell_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "posterior-chain",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_dumbbell_deficit_romanian_deadlift",
+      "name": "Dumbbell Deficit Romanian Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_barbell_stiff_leg_deadlift",
+      "harderVariationId": "hamstrings_dumbbell_stiff_leg_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "deep-stretch",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_barbell_romanian_deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "aliases": [
+        "Barbell RDL"
+      ],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_barbell_good_morning",
+      "harderVariationId": "hamstrings_barbell_seated_good_morning",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "classic",
+        "gym",
+        "hamstrings",
+        "hypertrophy",
+        "intermediate",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "hamstrings_barbell_stiff_leg_deadlift",
+      "name": "Barbell Stiff-Leg Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.9,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_barbell_seated_good_morning",
+      "harderVariationId": "hamstrings_dumbbell_deficit_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "deep-stretch",
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "hamstrings_barbell_deficit_deadlift",
+      "name": "Barbell Deficit Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 5,
+      "restSeconds": 150,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_smith_machine_stiff_leg_good_morning",
+      "harderVariationId": "hamstrings_barbell_snatch_grip_rdl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "hamstrings",
+        "powerlifting",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "hamstrings_barbell_good_morning",
+      "name": "Barbell Good Morning",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 120,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_wall_supported_hip_hinge_drill",
+      "harderVariationId": "hamstrings_barbell_romanian_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "posterior-chain",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "hamstrings_barbell_seated_good_morning",
+      "name": "Barbell Seated Good Morning",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_barbell_romanian_deadlift",
+      "harderVariationId": "hamstrings_barbell_stiff_leg_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "lower-back",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_barbell_snatch_grip_rdl",
+      "name": "Barbell Snatch-Grip RDL",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 120,
+      "caloriesPerMinute": 8.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_barbell_deficit_deadlift",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "wide",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "hamstrings",
+        "reps",
+        "upper-back"
+      ]
+    },
+    {
+      "id": "hamstrings_single_leg_landmine_romanian_deadlift",
+      "name": "Single-Leg Landmine Romanian Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 75,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_single_leg_dumbbell_romanian_deadlift",
+      "harderVariationId": "hamstrings_smith_machine_stiff_leg_good_morning",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "balance",
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_smith_machine_romanian_deadlift",
+      "name": "Smith Machine Romanian Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_long_lever_straight_leg_glute_bridge",
+      "harderVariationId": "hamstrings_wall_supported_hip_hinge_drill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "gym",
+        "hamstrings",
+        "hypertrophy",
+        "reps",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "hamstrings_smith_machine_stiff_leg_good_morning",
+      "name": "Smith Machine Stiff-Leg Good Morning",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_single_leg_landmine_romanian_deadlift",
+      "harderVariationId": "hamstrings_barbell_deficit_deadlift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "reps",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "hamstrings_seated_hamstring_leg_curl_machine",
+      "name": "Seated Hamstring Leg Curl Machine",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_lying_prone_leg_curl_machine",
+      "harderVariationId": "hamstrings_stability_ball_bilateral_leg_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "gym",
+        "hamstrings",
+        "hypertrophy",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_lying_prone_leg_curl_machine",
+      "name": "Lying Prone Leg Curl Machine",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.3,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_dumbbell_lying_prone_floor_leg_curl",
+      "harderVariationId": "hamstrings_seated_hamstring_leg_curl_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "gym",
+        "hamstrings",
+        "isolation",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_standing_single_leg_curl_machine",
+      "name": "Standing Single-Leg Curl Machine",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_stability_ball_bilateral_leg_curl",
+      "harderVariationId": "hamstrings_cable_lying_bench_hamstring_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "gym",
+        "hamstrings",
+        "machine",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_single_leg_seated_machine_curl",
+      "name": "Single-Leg Seated Machine Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.1,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_dumbbell_bench_lying_leg_curl",
+      "harderVariationId": "hamstrings_trx_suspended_hamstring_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "machine",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "hamstrings_glute_ham_developer_ghd_raise",
+      "name": "Glute-Ham Developer (GHD) Raise",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_full_nordic_hamstring_curl",
+      "harderVariationId": "hamstrings_partner_or_anchor_eccentric_nordic_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "hamstrings",
+        "machine",
+        "posterior-chain",
+        "reps",
+        "sports"
+      ]
+    },
+    {
+      "id": "hamstrings_cable_straight_bar_romanian_deadlift",
+      "name": "Cable Straight-Bar Romanian Deadlift",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hamstrings_bodyweight_single_leg_romanian_deadlift",
+      "harderVariationId": "hamstrings_dumbbell_good_morning",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cable",
+        "constant-tension",
+        "gym",
+        "hamstrings",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_cable_ankle_strap_standing_leg_curl",
+      "name": "Cable Ankle-Strap Standing Leg Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "hamstrings_dumbbell_lying_prone_floor_leg_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cable",
+        "gym",
+        "hamstrings",
+        "isolation",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_cable_lying_bench_hamstring_curl",
+      "name": "Cable Lying Bench Hamstring Curl",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.1,
+      "mechanics": "isolation",
+      "force": "pull",
+      "formCues": [
+        "Pin upper arms quietly beside your ribs",
+        "Curl smoothly without swinging your torso",
+        "Squeeze hard at the top for a full beat",
+        "Lower slowly through the full range of motion"
+      ],
+      "commonMistakes": [
+        "Swinging hips and shoulders for momentum",
+        "Letting elbows drift far forward",
+        "Dropping the weight too fast"
+      ],
+      "easierVariationId": "hamstrings_standing_single_leg_curl_machine",
+      "harderVariationId": "hamstrings_dumbbell_bench_lying_leg_curl",
+      "animation": {
+        "engine": "skeleton",
+        "template": "curl",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "cable",
+        "gym",
+        "hamstrings",
+        "intermediate",
+        "isolation",
+        "reps"
+      ]
+    },
+    {
+      "id": "hamstrings_high_foot_leg_press_for_hamstrings",
+      "name": "High-Foot Leg Press for Hamstrings",
+      "aliases": [],
+      "category": "hamstrings",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "back"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 90,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "pull",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "gym",
+        "hamstrings",
+        "machine",
+        "posterior-chain",
+        "reps"
+      ]
+    }
+  ]
+}

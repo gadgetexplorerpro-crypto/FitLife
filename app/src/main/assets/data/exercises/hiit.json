@@ -1,0 +1,2159 @@
+{
+  "category": "hiit",
+  "title": "HIIT",
+  "count": 35,
+  "exercises": [
+    {
+      "id": "hiit_tabata_fast_mountain_climbers",
+      "name": "Tabata Fast Mountain Climbers",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 10,
+      "caloriesPerMinute": 11.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_stairmaster_1_min_fast_1_min_recovery",
+      "harderVariationId": "hiit_assault_air_bike_20_sec_max_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "hiit",
+        "home",
+        "intermediate",
+        "small-space",
+        "tabata",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_tabata_cross_body_mountain_climbers",
+      "name": "Tabata Cross-Body Mountain Climbers",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 10,
+      "caloriesPerMinute": 11.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "hiit",
+        "home",
+        "intermediate",
+        "obliques",
+        "tabata",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_tabata_bodyweight_squat_pulses",
+      "name": "Tabata Bodyweight Squat Pulses",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 10,
+      "caloriesPerMinute": 9.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "hiit_silent_sumo_squat_fast_alternating_punches",
+      "harderVariationId": "hiit_dumbbell_thruster_tabata",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hiit",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "tabata",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_silent_power_squat_to_tip_toe_reach",
+      "name": "Silent Power-Squat to Tip-Toe Reach",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "hiit_silent_sumo_squat_fast_alternating_punches",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hiit",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_silent_fast_shadowbox_sprint",
+      "name": "Silent Fast Shadowbox Sprint",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 9.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "hiit_heavy_bag_boxing_30_sec_flurry",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hiit",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_silent_speed_alternating_reverse_lunges",
+      "name": "Silent Speed Alternating Reverse Lunges",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "bodyweight",
+        "hiit",
+        "home",
+        "intermediate",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_silent_fast_inchworm_to_plank",
+      "name": "Silent Fast Inchworm-to-Plank",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "hiit_quick_feet_with_sprawl_drop",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hiit",
+        "home",
+        "intermediate",
+        "low-impact",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_silent_high_knee_power_march_sprint",
+      "name": "Silent High-Knee Power March Sprint",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_fast_football_drill_quick_feet",
+      "harderVariationId": "hiit_silent_standing_knee_drive_burpee_alternative",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hiit",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_silent_sumo_squat_fast_alternating_punches",
+      "name": "Silent Sumo Squat Fast Alternating Punches",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "hiit_silent_power_squat_to_tip_toe_reach",
+      "harderVariationId": "hiit_tabata_bodyweight_squat_pulses",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hiit",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_silent_standing_knee_drive_burpee_alternative",
+      "name": "Silent Standing Knee-Drive Burpee Alternative",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_silent_high_knee_power_march_sprint",
+      "harderVariationId": "hiit_stairmaster_1_min_fast_1_min_recovery",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hiit",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_burpee_with_tuck_jump",
+      "name": "Burpee with Tuck Jump",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 13.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "hiit_battle_rope_jumping_jack_waves",
+      "harderVariationId": "hiit_emom_10_burpee_10_squat_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "explosive",
+        "hiit",
+        "home",
+        "metcon",
+        "no-equipment",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_lateral_hop_over_mat_burpee",
+      "name": "Lateral Hop Over Mat Burpee",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 12.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "hiit_emom_10_burpee_10_squat_sprint",
+      "harderVariationId": "hiit_star_explosive_jumping_jack",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "agility",
+        "hiit",
+        "home",
+        "metcon",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_plank_jack_open_close",
+      "name": "Plank Jack Open-Close",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 20,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "core",
+        "hiit",
+        "home",
+        "intermediate",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_star_explosive_jumping_jack",
+      "name": "Star Explosive Jumping Jack",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "hiit_lateral_hop_over_mat_burpee",
+      "harderVariationId": "hiit_switch_lunge_scissor_hiit_interval",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "advanced",
+        "bodyweight",
+        "explosive",
+        "hiit",
+        "home",
+        "no-equipment",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_fast_football_drill_quick_feet",
+      "name": "Fast Football-Drill Quick Feet",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 20,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "hiit_silent_high_knee_power_march_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "agility",
+        "beginner",
+        "bodyweight",
+        "hiit",
+        "home",
+        "no-equipment",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_quick_feet_with_sprawl_drop",
+      "name": "Quick Feet with Sprawl Drop",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "hiit_heavy_bag_boxing_30_sec_flurry",
+      "harderVariationId": "hiit_silent_fast_inchworm_to_plank",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "hiit",
+        "home",
+        "intermediate",
+        "mma",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_switch_lunge_scissor_hiit_interval",
+      "name": "Switch-Lunge Scissor HIIT Interval",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "hiit_star_explosive_jumping_jack",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "advanced",
+        "bodyweight",
+        "hiit",
+        "home",
+        "legs",
+        "no-equipment",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_squat_jack_touch_floor_hiit",
+      "name": "Squat-Jack Touch-Floor HIIT",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 20,
+      "caloriesPerMinute": 10.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "hiit_speed_skater_hops_hiit",
+      "harderVariationId": "hiit_battle_rope_jumping_jack_waves",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "bodyweight",
+        "hiit",
+        "home",
+        "intermediate",
+        "legs",
+        "no-equipment",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_speed_skater_hops_hiit",
+      "name": "Speed Skater Hops HIIT",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 10.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "hiit_squat_jack_touch_floor_hiit",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "glutes",
+        "hiit",
+        "home",
+        "intermediate",
+        "lateral",
+        "no-equipment",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_emom_10_burpee_10_squat_sprint",
+      "name": "EMOM 10-Burpee + 10-Squat Sprint",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 12.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "hiit_burpee_with_tuck_jump",
+      "harderVariationId": "hiit_lateral_hop_over_mat_burpee",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "advanced",
+        "bodyweight",
+        "emom",
+        "hiit",
+        "home",
+        "no-equipment",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_battle_rope_alternating_waves",
+      "name": "Battle Rope Alternating Waves",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.5,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "arms",
+        "conditioning",
+        "gym",
+        "gym-hiit",
+        "hiit",
+        "intermediate",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_battle_rope_double_arm_power_slams",
+      "name": "Battle Rope Double-Arm Power Slams",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 35,
+      "caloriesPerMinute": 12.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "hiit_kettlebell_30_30_swing_intervals",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "explosive",
+        "gym",
+        "gym-hiit",
+        "hiit",
+        "intermediate",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_battle_rope_jumping_jack_waves",
+      "name": "Battle Rope Jumping Jack Waves",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 35,
+      "caloriesPerMinute": 12.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "hiit_squat_jack_touch_floor_hiit",
+      "harderVariationId": "hiit_burpee_with_tuck_jump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "full-body",
+        "gym",
+        "gym-hiit",
+        "hiit",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_assault_air_bike_20_sec_max_sprint",
+      "name": "Assault Air Bike 20-Sec Max Sprint",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 40,
+      "caloriesPerMinute": 14.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_tabata_fast_mountain_climbers",
+      "harderVariationId": "hiit_outdoor_100m_track_sprint_repeats",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "anaerobic",
+        "gym",
+        "hiit",
+        "machine",
+        "tabata",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_rowing_ergometer_30_30_sprint",
+      "name": "Rowing Ergometer 30-30 Sprint",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 13.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "conditioning",
+        "gym",
+        "hiit",
+        "intermediate",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_skierg_20_sec_all_out_sprint",
+      "name": "SkiErg 20-Sec All-Out Sprint",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 40,
+      "caloriesPerMinute": 12.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hiit_medicine_ball_slam_tabata",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hiit",
+        "intermediate",
+        "machine",
+        "timed",
+        "upper-body"
+      ]
+    },
+    {
+      "id": "hiit_treadmill_30_sec_sprint_intervals",
+      "name": "Treadmill 30-Sec Sprint Intervals",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 13.5,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_sled_sprint_20_meter_shuttle",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "hiit",
+        "machine",
+        "speed",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_sled_sprint_20_meter_shuttle",
+      "name": "Sled Sprint 20-Meter Shuttle",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 40,
+      "caloriesPerMinute": 13.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_outdoor_100m_track_sprint_repeats",
+      "harderVariationId": "hiit_treadmill_30_sec_sprint_intervals",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "gym",
+        "hiit",
+        "power",
+        "sled",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_dumbbell_alternating_snatch_hiit",
+      "name": "Dumbbell Alternating Snatch HIIT",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hiit",
+        "home",
+        "intermediate",
+        "metcon",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_dumbbell_thruster_tabata",
+      "name": "Dumbbell Thruster Tabata",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 10,
+      "caloriesPerMinute": 11.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "hiit_tabata_bodyweight_squat_pulses",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hiit",
+        "home",
+        "intermediate",
+        "tabata",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_kettlebell_30_30_swing_intervals",
+      "name": "Kettlebell 30-30 Swing Intervals",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "home",
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 12.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hiit_battle_rope_double_arm_power_slams",
+      "harderVariationId": "hiit_medicine_ball_slam_tabata",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hiit",
+        "home",
+        "intermediate",
+        "posterior-chain",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_medicine_ball_slam_tabata",
+      "name": "Medicine Ball Slam Tabata",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 10,
+      "caloriesPerMinute": 11.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "hiit_kettlebell_30_30_swing_intervals",
+      "harderVariationId": "hiit_skierg_20_sec_all_out_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hiit",
+        "intermediate",
+        "power",
+        "tabata",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_heavy_bag_boxing_30_sec_flurry",
+      "name": "Heavy Bag Boxing 30-Sec Flurry",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "hiit_silent_fast_shadowbox_sprint",
+      "harderVariationId": "hiit_quick_feet_with_sprawl_drop",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "boxing",
+        "gym",
+        "hiit",
+        "intermediate",
+        "no-equipment",
+        "stress-relief",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_stairmaster_1_min_fast_1_min_recovery",
+      "name": "StairMaster 1-Min Fast / 1-Min Recovery",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 60,
+      "caloriesPerMinute": 11.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_silent_standing_knee_drive_burpee_alternative",
+      "harderVariationId": "hiit_tabata_fast_mountain_climbers",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "gym",
+        "hiit",
+        "intermediate",
+        "low-impact",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "hiit_outdoor_100m_track_sprint_repeats",
+      "name": "Outdoor 100m Track Sprint Repeats",
+      "aliases": [],
+      "category": "hiit",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "core",
+        "shoulders"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 75,
+      "caloriesPerMinute": 14.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "hiit_assault_air_bike_20_sec_max_sprint",
+      "harderVariationId": "hiit_sled_sprint_20_meter_shuttle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "hiit",
+        "no-equipment",
+        "outdoor",
+        "speed",
+        "timed"
+      ]
+    }
+  ]
+}

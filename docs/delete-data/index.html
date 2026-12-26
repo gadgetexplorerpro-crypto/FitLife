@@ -3,34 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete Activity Data – FitLife Diet &amp; Fitness Planner</title>
+  <title>Delete Activity Data – FitLife (com.fitlife.fyzapp)</title>
   <style>
+    * { box-sizing: border-box; }
     body { font-family: system-ui, -apple-system, sans-serif; background: #071713; color: #ECFDF5; margin: 0; padding: 32px 16px; line-height: 1.65; }
     .container { max-width: 820px; margin: 0 auto; background: #0D241E; border-radius: 20px; padding: 32px; border: 1px solid #065F46; }
-    h1, h2 { color: #34D399; }
+    h1, h2 { color: #34D399; margin-top: 0; }
     a { color: #A3E635; }
-    .box { background: #15352C; padding: 18px; border-radius: 14px; border: 1px solid #059669; margin: 16px 0; }
+    .badge { display: inline-block; background: #15352C; border: 1px solid #059669; color: #A7F3D0; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; margin-bottom: 12px; }
+    .box { background: #15352C; padding: 20px; border-radius: 14px; border: 1px solid #059669; margin: 18px 0; }
+    label { display: block; font-weight: 600; margin: 12px 0 6px; color: #D1FAE5; }
+    input, textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #059669; background: #071713; color: #ECFDF5; font-size: 1rem; }
+    button { margin-top: 14px; background: #10B981; color: #052E16; border: none; border-radius: 12px; padding: 12px 20px; font-size: 1rem; font-weight: 700; cursor: pointer; }
+    button.secondary { background: #065F46; color: #ECFDF5; margin-left: 8px; }
+    .status { margin-top: 10px; color: #A3E635; font-size: 0.9rem; }
   </style>
 </head>
 <body>
   <div class="container">
+    <div class="badge">App: FitLife &bull; Package: com.fitlife.fyzapp</div>
     <h1>Delete Activity Data (Without Deleting Your Account) – FitLife</h1>
-    <p><strong>Google Play Data Safety – Partial / Activity Data Deletion URL</strong></p>
+    <p><strong>Official Google Play Data Safety Partial / Activity Data Deletion Page</strong></p>
+
     <div class="box">
-      <h2>How to Delete Your Logged Health &amp; Fitness Data</h2>
+      <h2>Option 1: Instant In-App Activity Data Deletion (Recommended)</h2>
       <ol>
-        <li>Open <strong>FitLife</strong>.</li>
-        <li>Go to <strong>Profile &amp; Settings</strong> &rarr; <strong>Privacy, Legal &amp; Data Deletion</strong>.</li>
-        <li>Tap <strong>Delete All Logged Activity Data (Keep Account)</strong> and confirm.</li>
+        <li>Open the <strong>FitLife</strong> app on your Android device.</li>
+        <li>Tap the <strong>Profile</strong> tab in the bottom navigation bar.</li>
+        <li>Scroll to <strong>Account &amp; Data Controls &rarr; Danger Zone</strong> (or tap <strong>Support &amp; Privacy &rarr; Delete Account &amp; Data URLs</strong>).</li>
+        <li>Tap <strong>Delete Data</strong> and confirm to immediately erase all logged health &amp; fitness activity while keeping your account login active.</li>
       </ol>
     </div>
+
+    <div class="box">
+      <h2>Option 2: Web Request (Delete Synced Activity Data Only)</h2>
+      <p>If you uninstalled FitLife and want your synced cloud daily activity logs erased without deleting your FitLife account, submit a request below or email <a href="mailto:gadgetexplorerpro@gmail.com?subject=FitLife%20Delete%20Data%20Request">gadgetexplorerpro@gmail.com</a>.</p>
+      <label for="dataEmail">Account Email Address (Google / FitLife login)</label>
+      <input id="dataEmail" type="email" placeholder="you@example.com" />
+      <label for="dataScope">Data to Delete</label>
+      <textarea id="dataScope" rows="2" placeholder="Delete all logged meals, workouts, weight, steps, water, fasting, sleep, and habit logs while keeping my account."></textarea>
+      <div>
+        <button type="button" onclick="sendDeleteDataEmail()">Submit Data Deletion Request</button>
+        <button type="button" class="secondary" onclick="copyDeleteDataRequest()">Copy Request Text</button>
+      </div>
+      <div id="dataStatus" class="status"></div>
+    </div>
+
     <h2>Data Deleted vs. Data Retained</h2>
     <ul>
-      <li><strong>Deleted Immediately:</strong> All Food Diary entries, custom foods, personal recipes, custom diet plans, scheduled meal calendar entries, grocery items, workout sessions, weight logs, 10-site body measurements, private progress photo references, water logs, fasting sessions, steps, cardio sessions, sleep entries, habit logs, wellness journals, and saved calculator results.</li>
-      <li><strong>Retained:</strong> Your FitLife account login email/hashed password, unit preferences, and the built-in 1,020+ recipe and exercise catalogs remain intact.</li>
+      <li><strong>Deleted Immediately (or within 48 hours for web/email requests):</strong> All Food Diary entries, custom foods, personal recipes, custom diet plans, scheduled meal calendar entries, grocery items, workout sessions, weight logs, 10-site body measurements, private progress photo references, water logs, fasting sessions, steps, cardio sessions, sleep entries, habit logs, private encrypted vault entries, wellness journals, saved calculator results, and synced daily cloud summaries.</li>
+      <li><strong>Retained:</strong> Your FitLife account login credentials, unit preferences, and the built-in recipe and exercise catalogs remain intact so you can start fresh.</li>
     </ul>
-    <p>Need to delete your entire account as well? Visit the <a href="../delete-account.html">Delete Account Page</a>.</p>
-    <p><a href="../index.html">&larr; Back to Legal Portal</a></p>
+
+    <p>Need to permanently delete your entire account as well? Visit our <a href="../delete-account.html">Delete Account Page</a>.</p>
+    <p><a href="../privacy-policy.html">Privacy Policy</a> &bull; <a href="../terms-of-service.html">Terms of Service</a> &bull; <a href="../index.html">&larr; Back to Legal Portal</a></p>
   </div>
+  <script>
+    function buildDataBody() {
+      var email = (document.getElementById('dataEmail').value || '').trim();
+      var scope = (document.getElementById('dataScope').value || '').trim();
+      return 'App: FitLife (com.fitlife.fyzapp)\nRequest Type: Delete Activity Data Only (Keep Account)\nAccount Email: ' + (email || '[Enter your FitLife/Google email]') + '\nScope: ' + (scope || 'Delete all logged activity and synced daily logs while keeping my account.');
+    }
+    function sendDeleteDataEmail() {
+      var body = buildDataBody();
+      window.location.href = 'mailto:gadgetexplorerpro@gmail.com?subject=' + encodeURIComponent('FitLife Delete Activity Data Request') + '&body=' + encodeURIComponent(body);
+      document.getElementById('dataStatus').textContent = 'Opening your email app with a pre-filled data deletion request. Requests are processed within 48 hours.';
+    }
+    function copyDeleteDataRequest() {
+      var body = buildDataBody();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(body);
+      }
+      document.getElementById('dataStatus').textContent = 'Request text copied. Send it to gadgetexplorerpro@gmail.com to complete deletion within 48 hours.';
+    }
+  </script>
 </body>
 </html>

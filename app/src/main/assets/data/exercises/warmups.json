@@ -1,0 +1,1567 @@
+{
+  "category": "warmups",
+  "title": "Warmups",
+  "count": 25,
+  "exercises": [
+    {
+      "id": "warmups_forward_backward_arm_circles",
+      "name": "Forward & Backward Arm Circles",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 10,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "warmups_cross_body_dynamic_arm_swings",
+      "harderVariationId": "warmups_side_to_side_lateral_leg_swings",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "silent",
+        "timed",
+        "upper-warmup",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_cross_body_dynamic_arm_swings",
+      "name": "Cross-Body Dynamic Arm Swings",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 10,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "warmups_forward_backward_arm_circles",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "chest-warmup",
+        "home",
+        "no-equipment",
+        "silent",
+        "timed",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_standing_torso_pivot_twists",
+      "name": "Standing Torso Pivot Twists",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 10,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "warmups_hip_open_and_close_gate_circles",
+      "harderVariationId": "warmups_standing_windmill_toe_touch_warmup",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "silent",
+        "spine-warmup",
+        "timed",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_front_to_back_pendulum_leg_swings",
+      "name": "Front-to-Back Pendulum Leg Swings",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 10,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "warmups_frankenstein_straight_leg_toy_soldier_march",
+      "harderVariationId": "warmups_glute_bridge_activation_pulse_warmup",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "leg-warmup",
+        "no-equipment",
+        "reps",
+        "running",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_side_to_side_lateral_leg_swings",
+      "name": "Side-to-Side Lateral Leg Swings",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 10,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "warmups_forward_backward_arm_circles",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hip-warmup",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_hip_open_and_close_gate_circles",
+      "name": "Hip Open-and-Close Gate Circles",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 10,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "warmups_standing_torso_pivot_twists",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hip-warmup",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_standing_knee_to_chest_hug_walk",
+      "name": "Standing Knee-to-Chest Hug Walk",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 10,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "warmups_reverse_lunge_overhead_reach_warmup",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "glute-warmup",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_dynamic_quad_pull_and_reach",
+      "name": "Dynamic Quad Pull-and-Reach",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 10,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "warmups_quadruped_cat_cow_warmup_flow",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "quad-warmup",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_frankenstein_straight_leg_toy_soldier_march",
+      "name": "Frankenstein Straight-Leg Toy-Soldier March",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 10,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "warmups_front_to_back_pendulum_leg_swings",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hamstring-warmup",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_heel_walk_to_toe_walk_ankle_prep",
+      "name": "Heel-Walk to Toe-Walk Ankle Prep",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 10,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "warmups_carioca_grapevine_lateral_warmup",
+      "harderVariationId": "warmups_high_knee_march_with_arm_pump",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankle-warmup",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "silent",
+        "timed",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_slow_bodyweight_tempo_warmup_squat",
+      "name": "Slow Bodyweight Tempo Warmup Squat",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 15,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "leg-warmup",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_reverse_lunge_overhead_reach_warmup",
+      "name": "Reverse Lunge Overhead Reach Warmup",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 15,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "warmups_lateral_side_to_side_skater_shift_warmup",
+      "harderVariationId": "warmups_standing_knee_to_chest_hug_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "full-body-warmup",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_lateral_side_to_side_skater_shift_warmup",
+      "name": "Lateral Side-to-Side Skater Shift Warmup",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 15,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "warmups_reverse_lunge_overhead_reach_warmup",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "groin-warmup",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_inchworm_walkout_without_push_up",
+      "name": "Inchworm Walkout Without Push-Up",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 15,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "warmups_glute_bridge_activation_pulse_warmup",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "full-body-warmup",
+        "home",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_glute_bridge_activation_pulse_warmup",
+      "name": "Glute Bridge Activation Pulse Warmup",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 15,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "warmups_front_to_back_pendulum_leg_swings",
+      "harderVariationId": "warmups_inchworm_walkout_without_push_up",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glute-warmup",
+        "home",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_quadruped_cat_cow_warmup_flow",
+      "name": "Quadruped Cat-Cow Warmup Flow",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 10,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "warmups_dynamic_quad_pull_and_reach",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "silent",
+        "spine-warmup",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_standing_windmill_toe_touch_warmup",
+      "name": "Standing Windmill Toe-Touch Warmup",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 14,
+      "restSeconds": 15,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "warmups_standing_torso_pivot_twists",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hamstring-warmup",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_high_knee_march_with_arm_pump",
+      "name": "High-Knee March with Arm Pump",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 5.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "warmups_heel_walk_to_toe_walk_ankle_prep",
+      "harderVariationId": "warmups_light_bounce_jog_in_place_warmup",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio-warmup",
+        "home",
+        "no-equipment",
+        "silent",
+        "timed",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_light_bounce_jog_in_place_warmup",
+      "name": "Light Bounce Jog-in-Place Warmup",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "warmups_high_knee_march_with_arm_pump",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "cardio-warmup",
+        "home",
+        "no-equipment",
+        "running",
+        "timed",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_half_speed_warmup_jumping_jacks",
+      "name": "Half-Speed Warmup Jumping Jacks",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "cardio-warmup",
+        "home",
+        "no-equipment",
+        "timed",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_dead_bug_core_wake_up_warmup",
+      "name": "Dead-Bug Core Wake-Up Warmup",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 15,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Exhale as you curl ribs toward your pelvis",
+        "Keep lower back anchored and neck relaxed",
+        "Focus on controlled abdominal contraction over speed",
+        "Lower slowly without collapsing onto the floor"
+      ],
+      "commonMistakes": [
+        "Pulling aggressively on the back of the neck",
+        "Using hip momentum instead of abs",
+        "Holding breath throughout the set"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "crunch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core-warmup",
+        "home",
+        "reps",
+        "silent",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_scapular_wall_push_activation",
+      "name": "Scapular Wall-Push Activation",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "upper-warmup",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_band_pull_apart_upper_activation",
+      "name": "Band Pull-Apart Upper Activation",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "reps",
+        "silent",
+        "upper-warmup",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_a_skip_rhythmic_running_drill",
+      "name": "A-Skip Rhythmic Running Drill",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "warmups_carioca_grapevine_lateral_warmup",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "running-warmup",
+        "timed",
+        "warmups"
+      ]
+    },
+    {
+      "id": "warmups_carioca_grapevine_lateral_warmup",
+      "name": "Carioca Grapevine Lateral Warmup",
+      "aliases": [],
+      "category": "warmups",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "hips",
+        "quads"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "warmups_a_skip_rhythmic_running_drill",
+      "harderVariationId": "warmups_heel_walk_to_toe_walk_ankle_prep",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "sports-warmup",
+        "timed",
+        "warmups"
+      ]
+    }
+  ]
+}

@@ -116,4 +116,88 @@ object ReminderScheduler {
             // Handle alarm restriction gracefully
         }
     }
+
+    /**
+     * Schedules a gentle 6:00 PM daily step check reminder.
+     */
+    fun scheduleSixPmStepNudge(context: Context, stepGoal: Int) {
+        ensureNotificationChannel(context)
+        val alarmManager = context.getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        val intent = Intent(context, ReminderBroadcastReceiver::class.java).apply {
+            putExtra("title", "Evening Walk Check-In 👟")
+            putExtra("message", "You're under 50% of your ${stepGoal} step goal today. A short 15-minute evening walk will boost your energy!")
+            putExtra("notification_id", 2600)
+        }
+        val pendingIntent = PendingIntent.getBroadcast(
+            context,
+            2600,
+            intent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val calendar = Calendar.getInstance().apply {
+            set(Calendar.HOUR_OF_DAY, 18)
+            set(Calendar.MINUTE, 0)
+            set(Calendar.SECOND, 0)
+            if (timeInMillis <= System.currentTimeMillis()) {
+                add(Calendar.DAY_OF_YEAR, 1)
+            }
+        }
+        try {
+            alarmManager.setInexactRepeating(
+                AlarmManager.RTC_WAKEUP,
+                calendar.timeInMillis,
+                AlarmManager.INTERVAL_DAY,
+                pendingIntent
+            )
+        } catch (_: SecurityException) {
+        }
+    }
+
+    /**
+     * Neutral lock-screen reminder for Grow habits & daily check-ins.
+     * Never includes sensitive or quit-habit names on the lock screen.
+     */
+    fun scheduleNeutralHabitReminder(
+        context: Context,
+        requestCodeOffset: Int,
+        enabled: Boolean,
+        hour: Int,
+        minute: Int
+    ) {
+        ensureNotificationChannel(context)
+        val alarmManager = context.getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        val requestCode = 4200 + (requestCodeOffset and 0x0FFF)
+        val intent = Intent(context, ReminderBroadcastReceiver::class.java).apply {
+            putExtra("title", "FitLife Daily Check-In")
+            putExtra("message", "Take a quiet mindful moment for today's routine.")
+            putExtra("notification_id", requestCode)
+        }
+        val pendingIntent = PendingIntent.getBroadcast(
+            context,
+            requestCode,
+            intent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        if (!enabled) {
+            alarmManager.cancel(pendingIntent)
+            return
+        }
+        val calendar = Calendar.getInstance().apply {
+            set(Calendar.HOUR_OF_DAY, hour.coerceIn(0, 23))
+            set(Calendar.MINUTE, minute.coerceIn(0, 59))
+            set(Calendar.SECOND, 0)
+            if (timeInMillis <= System.currentTimeMillis()) {
+                add(Calendar.DAY_OF_YEAR, 1)
+            }
+        }
+        try {
+            alarmManager.setInexactRepeating(
+                AlarmManager.RTC_WAKEUP,
+                calendar.timeInMillis,
+                AlarmManager.INTERVAL_DAY,
+                pendingIntent
+            )
+        } catch (_: SecurityException) {
+        }
+    }
 }

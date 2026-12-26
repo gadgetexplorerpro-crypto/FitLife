@@ -85,126 +85,142 @@ fun CalculatorsHubScreen(viewModel: FitLifeViewModel) {
         listOf(c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c17, c18, c19, c20)
     }
 
+    val responsive = com.example.ui.theme.LocalFitLifeResponsive.current
+    val inputFields = listOf(
+        Triple("Weight (kg)", weightKg) { v: String -> weightKg = v },
+        Triple("Target (kg)", targetWeightKg) { v: String -> targetWeightKg = v },
+        Triple("Height (cm)", heightCm) { v: String -> heightCm = v },
+        Triple("Age", ageYears) { v: String -> ageYears = v },
+        Triple("Waist (cm)", waistCm) { v: String -> waistCm = v },
+        Triple("Neck (cm)", neckCm) { v: String -> neckCm = v },
+        Triple("Run/Walk (km)", distanceKm) { v: String -> distanceKm = v },
+        Triple("Time (min)", durationMins) { v: String -> durationMins = v },
+        Triple("Food (g)", servingGrams) { v: String -> servingGrams = v }
+    )
+    val columnsPerRow = if (responsive.useTwoColumnGrid) 3 else 2
+
     LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+        modifier = Modifier
+            .fillMaxSize()
+            .imePadding(),
+        contentPadding = PaddingValues(
+            start = responsive.screenPadding,
+            end = responsive.screenPadding,
+            top = 12.dp,
+            bottom = responsive.bottomContentPadding
+        ),
+        verticalArrangement = Arrangement.spacedBy(responsive.sectionGap)
     ) {
         item {
-            Card(
-                shape = RoundedCornerShape(22.dp),
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+            com.example.ui.components.FitLifeCard(
                 modifier = Modifier.fillMaxWidth()
             ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Icon(Icons.Default.Calculate, contentDescription = null)
-                        Text("20 Interactive Health & Fitness Calculators", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                    }
-                    Text(
-                        "Adjust any input parameter below to immediately recalculate all 20 validated formulas. Tap 'Save Result' on any card to archive it to your calculation log.",
-                        style = MaterialTheme.typography.bodySmall
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Icon(
+                        Icons.Default.Calculate,
+                        contentDescription = null,
+                        tint = com.example.ui.theme.FitLifeTheme.colors.accentForText
                     )
+                    Text(
+                        "20 Health & Fitness Calculators",
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    "Adjust any parameter below to immediately recalculate all 20 validated formulas.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Spacer(Modifier.height(12.dp))
 
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(
-                            value = weightKg,
-                            onValueChange = { weightKg = it },
-                            label = { Text("Weight (kg)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
-                        OutlinedTextField(
-                            value = targetWeightKg,
-                            onValueChange = { targetWeightKg = it },
-                            label = { Text("Target (kg)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
-                        OutlinedTextField(
-                            value = heightCm,
-                            onValueChange = { heightCm = it },
-                            label = { Text("Height (cm)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(
-                            value = ageYears,
-                            onValueChange = { ageYears = it },
-                            label = { Text("Age") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                            modifier = Modifier.weight(1f)
-                        )
-                        OutlinedTextField(
-                            value = waistCm,
-                            onValueChange = { waistCm = it },
-                            label = { Text("Waist (cm)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
-                        OutlinedTextField(
-                            value = neckCm,
-                            onValueChange = { neckCm = it },
-                            label = { Text("Neck (cm)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedTextField(
-                            value = distanceKm,
-                            onValueChange = { distanceKm = it },
-                            label = { Text("Run/Walk (km)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
-                        OutlinedTextField(
-                            value = durationMins,
-                            onValueChange = { durationMins = it },
-                            label = { Text("Time (min)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
-                        OutlinedTextField(
-                            value = servingGrams,
-                            onValueChange = { servingGrams = it },
-                            label = { Text("Food (g)") },
-                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                            modifier = Modifier.weight(1f)
-                        )
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    inputFields.chunked(columnsPerRow).forEach { rowFields ->
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            rowFields.forEach { (labelText, value, onChange) ->
+                                OutlinedTextField(
+                                    value = value,
+                                    onValueChange = onChange,
+                                    label = {
+                                        Text(
+                                            labelText,
+                                            maxLines = 1,
+                                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
+                                        )
+                                    },
+                                    singleLine = true,
+                                    textStyle = MaterialTheme.typography.bodyLarge.copy(
+                                        fontSize = androidx.compose.ui.unit.TextUnit(16f, androidx.compose.ui.unit.TextUnitType.Sp)
+                                    ),
+                                    keyboardOptions = KeyboardOptions(
+                                        keyboardType = if (labelText == "Age") KeyboardType.Number else KeyboardType.Decimal
+                                    ),
+                                    modifier = Modifier.weight(1f)
+                                )
+                            }
+                            if (rowFields.size < columnsPerRow) {
+                                repeat(columnsPerRow - rowFields.size) {
+                                    Spacer(Modifier.weight(1f))
+                                }
+                            }
+                        }
                     }
                 }
             }
         }
 
         items(all20Outputs, key = { it.calculatorName }) { output ->
-            Card(shape = RoundedCornerShape(18.dp), modifier = Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(output.calculatorName, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                            Text("Inputs: ${output.inputSummary}", style = MaterialTheme.typography.bodySmall)
-                        }
-                        IconButton(onClick = { viewModel.saveCalculationResult(output) }) {
-                            Icon(Icons.Default.Save, contentDescription = "Save calculation result", tint = MaterialTheme.colorScheme.primary)
-                        }
+            com.example.ui.components.FitLifeCard(modifier = Modifier.fillMaxWidth()) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            output.calculatorName,
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold,
+                            maxLines = 2,
+                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
+                        )
+                        Text(
+                            "Inputs: ${output.inputSummary}",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
                     }
-                    Text(
-                        output.resultHeadline,
-                        style = MaterialTheme.typography.headlineMedium,
-                        fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                    Text(output.explanation, style = MaterialTheme.typography.bodySmall)
+                    IconButton(
+                        onClick = { viewModel.saveCalculationResult(output) },
+                        modifier = Modifier.size(48.dp)
+                    ) {
+                        Icon(
+                            Icons.Default.Save,
+                            contentDescription = "Save calculation result",
+                            tint = com.example.ui.theme.FitLifeTheme.colors.accentForText
+                        )
+                    }
                 }
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    output.resultHeadline,
+                    style = MaterialTheme.typography.headlineMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = com.example.ui.theme.FitLifeTheme.colors.accentForText
+                )
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    output.explanation,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
             }
         }
 
@@ -213,15 +229,13 @@ fun CalculatorsHubScreen(viewModel: FitLifeViewModel) {
                 Text("Saved Calculation History (${savedCalculations.size})", style = MaterialTheme.typography.titleLarge)
             }
             items(savedCalculations.take(10), key = { it.id }) { saved ->
-                Card(
-                    shape = RoundedCornerShape(14.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                com.example.ui.components.FitLifeCard(
+                    raised = true,
+                    contentPadding = PaddingValues(14.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    Column(Modifier.padding(12.dp)) {
-                        Text("${saved.calculatorName}: ${saved.resultHeadline}", fontWeight = FontWeight.Bold)
-                        Text(saved.inputSummary, style = MaterialTheme.typography.bodySmall)
-                    }
+                    Text("${saved.calculatorName}: ${saved.resultHeadline}", fontWeight = FontWeight.Bold)
+                    Text(saved.inputSummary, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }

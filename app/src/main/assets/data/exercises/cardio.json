@@ -1,0 +1,2491 @@
+{
+  "category": "cardio",
+  "title": "Cardio",
+  "count": 40,
+  "exercises": [
+    {
+      "id": "cardio_brisk_indoor_power_march",
+      "name": "Brisk Indoor Power March",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 20,
+      "caloriesPerMinute": 5.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_air_assault_bike_aerobic_flush",
+      "harderVariationId": "cardio_butt_kicks_jog_in_place",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_low_impact_step_out_jumping_jack",
+      "name": "Low-Impact Step-Out Jumping Jack",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 20,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_shadowboxing_jab_cross_combo",
+      "name": "Shadowboxing Jab-Cross Combo",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 30,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_shadowboxing_hook_uppercut_flow",
+      "name": "Shadowboxing Hook-Uppercut Flow",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 30,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "cardio_standing_cross_punch_cardio_march",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "bodyweight",
+        "cardio",
+        "home",
+        "intermediate",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_silent_knee_drive_repeater",
+      "name": "Silent Knee-Drive Repeater",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 25,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_silent_fast_toe_taps_on_step",
+      "harderVariationId": "cardio_stationary_spin_bike_zone_2_cruise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_low_impact_fast_step_touch",
+      "name": "Low-Impact Fast Step Touch",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 20,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_invisible_no_rope_silent_bounce_march",
+      "harderVariationId": "cardio_outdoor_brisk_power_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_silent_squat_to_front_kick",
+      "name": "Silent Squat-to-Front-Kick",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 7.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_silent_lateral_curtsy_stepper",
+      "name": "Silent Lateral Curtsy Stepper",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 25,
+      "caloriesPerMinute": 6.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "cardio_low_impact_skater_step_reach",
+      "harderVariationId": "cardio_silent_reverse_lunge_knee_lift",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_standing_cross_punch_cardio_march",
+      "name": "Standing Cross-Punch Cardio March",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 20,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "cardio_bodyweight_standing_speed_bag_arms",
+      "harderVariationId": "cardio_shadowboxing_hook_uppercut_flow",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "office",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_low_impact_skater_step_reach",
+      "name": "Low-Impact Skater Step-Reach",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 25,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "cardio_silent_lateral_curtsy_stepper",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_silent_fast_toe_taps_on_step",
+      "name": "Silent Fast Toe Taps on Step",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 7.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_outdoor_zone_2_easy_jog",
+      "harderVariationId": "cardio_silent_knee_drive_repeater",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cardio",
+        "home",
+        "low-impact",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_invisible_no_rope_silent_bounce_march",
+      "name": "Invisible No-Rope Silent Bounce March",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 20,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_elliptical_cross_trainer_stride",
+      "harderVariationId": "cardio_low_impact_fast_step_touch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed",
+        "travel"
+      ]
+    },
+    {
+      "id": "cardio_step_up_aerobic_rhythm",
+      "name": "Step-Up Aerobic Rhythm",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 30,
+      "caloriesPerMinute": 7.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "cardio_silent_reverse_lunge_knee_lift",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cardio",
+        "home",
+        "low-impact",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_bodyweight_standing_speed_bag_arms",
+      "name": "Bodyweight Standing Speed Bag Arms",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 25,
+      "caloriesPerMinute": 6.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "cardio_standing_cross_punch_cardio_march",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "office",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_silent_reverse_lunge_knee_lift",
+      "name": "Silent Reverse-Lunge Knee-Lift",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 7.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "cardio_silent_lateral_curtsy_stepper",
+      "harderVariationId": "cardio_step_up_aerobic_rhythm",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_classic_jumping_jacks",
+      "name": "Classic Jumping Jacks",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "cardio_basic_two_foot_jump_rope",
+      "harderVariationId": "cardio_seal_horizontal_arm_jumping_jacks",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "no-equipment",
+        "small-space",
+        "timed",
+        "warmup"
+      ]
+    },
+    {
+      "id": "cardio_seal_horizontal_arm_jumping_jacks",
+      "name": "Seal Horizontal-Arm Jumping Jacks",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 8.5,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "cardio_classic_jumping_jacks",
+      "harderVariationId": "cardio_boxer_step_alternating_jump_rope",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "no-equipment",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_high_knee_jog_in_place",
+      "name": "High-Knee Jog in Place",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_treadmill_steady_state_jog",
+      "harderVariationId": "cardio_outdoor_hill_power_hike",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "bodyweight",
+        "cardio",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_butt_kicks_jog_in_place",
+      "name": "Butt Kicks Jog in Place",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_brisk_indoor_power_march",
+      "harderVariationId": "cardio_elliptical_cross_trainer_stride",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "home",
+        "no-equipment",
+        "small-space",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_basic_two_foot_jump_rope",
+      "name": "Basic Two-Foot Jump Rope",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "cardio_classic_jumping_jacks",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "conditioning",
+        "jump-rope",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_boxer_step_alternating_jump_rope",
+      "name": "Boxer Step Alternating Jump Rope",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 30,
+      "caloriesPerMinute": 11.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "cardio_seal_horizontal_arm_jumping_jacks",
+      "harderVariationId": "cardio_double_under_jump_rope",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "cardio",
+        "footwork",
+        "intermediate",
+        "jump-rope",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_high_knee_speed_jump_rope",
+      "name": "High-Knee Speed Jump Rope",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 45,
+      "caloriesPerMinute": 12.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "cardio_double_under_jump_rope",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "cardio",
+        "conditioning",
+        "jump-rope",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_double_under_jump_rope",
+      "name": "Double-Under Jump Rope",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 60,
+      "caloriesPerMinute": 13.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "cardio_boxer_step_alternating_jump_rope",
+      "harderVariationId": "cardio_high_knee_speed_jump_rope",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "cardio",
+        "crossfit",
+        "jump-rope",
+        "no-equipment",
+        "outdoor",
+        "reps"
+      ]
+    },
+    {
+      "id": "cardio_outdoor_zone_2_easy_jog",
+      "name": "Outdoor Zone-2 Easy Jog",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 1200,
+      "restSeconds": 0,
+      "caloriesPerMinute": 9.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_outdoor_cycling_endurance_ride",
+      "harderVariationId": "cardio_silent_fast_toe_taps_on_step",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "aerobic",
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "endurance",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_outdoor_brisk_power_walk",
+      "name": "Outdoor Brisk Power Walk",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 1200,
+      "restSeconds": 0,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_low_impact_fast_step_touch",
+      "harderVariationId": "cardio_outdoor_cycling_endurance_ride",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "beginner-friendly",
+        "bodyweight",
+        "cardio",
+        "low-impact",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_outdoor_hill_power_hike",
+      "name": "Outdoor Hill Power Hike",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 900,
+      "restSeconds": 0,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_high_knee_jog_in_place",
+      "harderVariationId": "cardio_outdoor_staircase_climb",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "cardio",
+        "glutes",
+        "intermediate",
+        "low-impact",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_outdoor_staircase_climb",
+      "name": "Outdoor Staircase Climb",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 60,
+      "caloriesPerMinute": 10.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_outdoor_hill_power_hike",
+      "harderVariationId": "cardio_outdoor_tempo_run_pace",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "cardio",
+        "intermediate",
+        "legs",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_outdoor_tempo_run_pace",
+      "name": "Outdoor Tempo Run Pace",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 900,
+      "restSeconds": 0,
+      "caloriesPerMinute": 11.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_outdoor_staircase_climb",
+      "harderVariationId": "cardio_stairmaster_stepmill_climb",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "cardio",
+        "endurance",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_outdoor_cycling_endurance_ride",
+      "name": "Outdoor Cycling Endurance Ride",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 1200,
+      "restSeconds": 0,
+      "caloriesPerMinute": 9.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_outdoor_brisk_power_walk",
+      "harderVariationId": "cardio_outdoor_zone_2_easy_jog",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "bodyweight",
+        "cardio",
+        "low-impact",
+        "no-equipment",
+        "outdoor",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_treadmill_12_3_30_incline_walk",
+      "name": "Treadmill 12-3-30 Incline Walk",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 1800,
+      "restSeconds": 0,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_stationary_spin_bike_zone_2_cruise",
+      "harderVariationId": "cardio_treadmill_steady_state_jog",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cardio",
+        "fat-loss",
+        "gym",
+        "low-impact",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_treadmill_steady_state_jog",
+      "name": "Treadmill Steady-State Jog",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 1200,
+      "restSeconds": 0,
+      "caloriesPerMinute": 9.5,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_treadmill_12_3_30_incline_walk",
+      "harderVariationId": "cardio_high_knee_jog_in_place",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "aerobic",
+        "beginner",
+        "cardio",
+        "gym",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_treadmill_incline_hill_intervals",
+      "name": "Treadmill Incline Hill Intervals",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 90,
+      "restSeconds": 60,
+      "caloriesPerMinute": 11.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_stationary_bike_seated_standing_climbs",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "cardio",
+        "conditioning",
+        "gym",
+        "intermediate",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_stationary_spin_bike_zone_2_cruise",
+      "name": "Stationary Spin Bike Zone-2 Cruise",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 1200,
+      "restSeconds": 0,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_silent_knee_drive_repeater",
+      "harderVariationId": "cardio_treadmill_12_3_30_incline_walk",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cardio",
+        "gym",
+        "low-impact",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_stationary_bike_seated_standing_climbs",
+      "name": "Stationary Bike Seated-Standing Climbs",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 45,
+      "caloriesPerMinute": 10.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_stairmaster_stepmill_climb",
+      "harderVariationId": "cardio_treadmill_incline_hill_intervals",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "cardio",
+        "gym",
+        "intermediate",
+        "legs",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_concept2_rowing_machine_steady_row",
+      "name": "Concept2 Rowing Machine Steady Row",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 900,
+      "restSeconds": 0,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "cardio_rowing_machine_500m_split_intervals",
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cardio",
+        "full-body",
+        "gym",
+        "low-impact",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_rowing_machine_500m_split_intervals",
+      "name": "Rowing Machine 500m Split Intervals",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 90,
+      "caloriesPerMinute": 12.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": "cardio_concept2_rowing_machine_steady_row",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "cardio",
+        "conditioning",
+        "gym",
+        "intermediate",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_elliptical_cross_trainer_stride",
+      "name": "Elliptical Cross-Trainer Stride",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 1200,
+      "restSeconds": 0,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_butt_kicks_jog_in_place",
+      "harderVariationId": "cardio_invisible_no_rope_silent_bounce_march",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cardio",
+        "gym",
+        "joint-friendly",
+        "low-impact",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_stairmaster_stepmill_climb",
+      "name": "StairMaster StepMill Climb",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 900,
+      "restSeconds": 0,
+      "caloriesPerMinute": 10.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "cardio_outdoor_tempo_run_pace",
+      "harderVariationId": "cardio_stationary_bike_seated_standing_climbs",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "cardio",
+        "glutes",
+        "gym",
+        "intermediate",
+        "low-impact",
+        "machine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cardio_skierg_double_poling_pull",
+      "name": "SkiErg Double-Poling Pull",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 90,
+      "restSeconds": 60,
+      "caloriesPerMinute": 11.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "cardio",
+        "conditioning",
+        "gym",
+        "intermediate",
+        "machine",
+        "timed",
+        "upper-body"
+      ]
+    },
+    {
+      "id": "cardio_air_assault_bike_aerobic_flush",
+      "name": "Air Assault Bike Aerobic Flush",
+      "aliases": [],
+      "category": "cardio",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "calves",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 600,
+      "restSeconds": 0,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "cardio_brisk_indoor_power_march",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "cardio",
+        "full-body",
+        "gym",
+        "low-impact",
+        "machine",
+        "timed"
+      ]
+    }
+  ]
+}

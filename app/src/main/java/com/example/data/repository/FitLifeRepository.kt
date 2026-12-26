@@ -6,60 +6,130 @@ import com.example.data.seed.FitLifeSeedCatalog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
+import java.util.Locale
+
+private val PlaceholderProfileNames = setOf("alex", "fitlife athlete", "fitlife member", "athlete")
+
+internal fun isPlaceholderProfileName(name: String?): Boolean {
+    val clean = name?.trim()?.lowercase(Locale.US).orEmpty()
+    return clean.isBlank() || clean in PlaceholderProfileNames
+}
+
+fun formatNameFromEmail(email: String?): String? {
+    val localPart = email?.substringBefore('@')?.trim()?.takeIf { it.isNotBlank() } ?: return null
+    val words = localPart
+        .split('.', '_', '-', '+')
+        .map { it.trim() }
+        .filter { it.isNotBlank() }
+    if (words.isEmpty()) return null
+    return words.joinToString(" ") { word ->
+        word.replaceFirstChar { ch ->
+            if (ch.isLowerCase()) ch.titlecase(Locale.getDefault()) else ch.toString()
+        }
+    }
+}
+
+fun resolveAccountDisplayName(displayName: String?, email: String?): String? {
+    val explicit = displayName?.trim()?.takeIf { it.isNotBlank() && !isPlaceholderProfileName(it) }
+    if (explicit != null) return explicit
+    return formatNameFromEmail(email)
+}
+
+fun effectiveProfileDisplayName(
+    profileName: String,
+    profileEmail: String,
+    firebaseDisplayName: String? = try {
+        com.google.firebase.auth.FirebaseAuth.getInstance().currentUser?.displayName
+    } catch (_: Exception) {
+        null
+    },
+    firebaseEmail: String? = try {
+        com.google.firebase.auth.FirebaseAuth.getInstance().currentUser?.email
+    } catch (_: Exception) {
+        null
+    }
+): String {
+    val resolvedGoogle = resolveAccountDisplayName(firebaseDisplayName, firebaseEmail ?: profileEmail)
+    if (!isPlaceholderProfileName(profileName)) {
+        return profileName.trim()
+    }
+    if (resolvedGoogle != null) {
+        return resolvedGoogle
+    }
+    return profileName.trim().ifBlank { "FitLife Athlete" }
+}
 
 class FitLifeRepository(
     private val dao: FitLifeDao,
-    private val openFoodFactsApi: OpenFoodFactsApi = OpenFoodFactsApi.create()
+    openFoodFactsApiInitializer: () -> OpenFoodFactsApi = { OpenFoodFactsApi.create() }
 ) {
-    val userProfileFlow: Flow<UserProfileEntity?> = dao.getUserProfileFlow()
-    val allFoodItemsFlow: Flow<List<FoodItemEntity>> = dao.getAllFoodItemsFlow()
-    val allFoodDiaryEntriesFlow: Flow<List<FoodDiaryEntryEntity>> = dao.getAllFoodDiaryEntriesFlow()
-    val allRecipesFlow: Flow<List<RecipeEntity>> = dao.getAllRecipesFlow()
-    val allDietPlansFlow: Flow<List<DietPlanEntity>> = dao.getAllDietPlansFlow()
-    val allMealPlanEntriesFlow: Flow<List<MealPlanEntryEntity>> = dao.getAllMealPlanEntriesFlow()
-    val allGroceryItemsFlow: Flow<List<GroceryItemEntity>> = dao.getAllGroceryItemsFlow()
-    val allExercisesFlow: Flow<List<ExerciseEntity>> = dao.getAllExercisesFlow()
-    val allWorkoutProgramsFlow: Flow<List<WorkoutProgramEntity>> = dao.getAllWorkoutProgramsFlow()
-    val allWorkoutSessionsFlow: Flow<List<WorkoutSessionEntity>> = dao.getAllWorkoutSessionsFlow()
-    val allWeightEntriesFlow: Flow<List<WeightEntryEntity>> = dao.getAllWeightEntriesFlow()
-    val allBodyMeasurementsFlow: Flow<List<BodyMeasurementEntity>> = dao.getAllBodyMeasurementsFlow()
-    val allWaterEntriesFlow: Flow<List<WaterEntryEntity>> = dao.getAllWaterEntriesFlow()
-    val allFastingSessionsFlow: Flow<List<FastingSessionEntity>> = dao.getAllFastingSessionsFlow()
-    val allStepEntriesFlow: Flow<List<StepEntryEntity>> = dao.getAllStepEntriesFlow()
-    val allCardioSessionsFlow: Flow<List<CardioSessionEntity>> = dao.getAllCardioSessionsFlow()
-    val allSleepEntriesFlow: Flow<List<SleepEntryEntity>> = dao.getAllSleepEntriesFlow()
-    val allHabitsFlow: Flow<List<HabitEntity>> = dao.getAllHabitsFlow()
-    val allHabitLogsFlow: Flow<List<HabitLogEntity>> = dao.getAllHabitLogsFlow()
-    val allWellnessLogsFlow: Flow<List<WellnessLogEntity>> = dao.getAllWellnessLogsFlow()
-    val allSavedCalculationsFlow: Flow<List<SavedCalculationEntity>> = dao.getAllSavedCalculationsFlow()
-    val allRemindersFlow: Flow<List<ReminderConfigEntity>> = dao.getAllRemindersFlow()
+    private val openFoodFactsApi: OpenFoodFactsApi by lazy(openFoodFactsApiInitializer)
+    val userProfileFlow: Flow<UserProfileEntity?> by lazy { dao.getUserProfileFlow() }
+    val allFoodItemsFlow: Flow<List<FoodItemEntity>> by lazy { dao.getAllFoodItemsFlow() }
+    val allFoodDiaryEntriesFlow: Flow<List<FoodDiaryEntryEntity>> by lazy { dao.getAllFoodDiaryEntriesFlow() }
+    val allRecipesFlow: Flow<List<RecipeEntity>> by lazy { dao.getAllRecipesFlow() }
+    val allDietPlansFlow: Flow<List<DietPlanEntity>> by lazy { dao.getAllDietPlansFlow() }
+    val allMealPlanEntriesFlow: Flow<List<MealPlanEntryEntity>> by lazy { dao.getAllMealPlanEntriesFlow() }
+    val allGroceryItemsFlow: Flow<List<GroceryItemEntity>> by lazy { dao.getAllGroceryItemsFlow() }
+    val allExercisesFlow: Flow<List<ExerciseEntity>> by lazy { dao.getAllExercisesFlow() }
+    val allWorkoutProgramsFlow: Flow<List<WorkoutProgramEntity>> by lazy { dao.getAllWorkoutProgramsFlow() }
+    val allWorkoutSessionsFlow: Flow<List<WorkoutSessionEntity>> by lazy { dao.getAllWorkoutSessionsFlow() }
+    val allWeightEntriesFlow: Flow<List<WeightEntryEntity>> by lazy { dao.getAllWeightEntriesFlow() }
+    val allBodyMeasurementsFlow: Flow<List<BodyMeasurementEntity>> by lazy { dao.getAllBodyMeasurementsFlow() }
+    val allWaterEntriesFlow: Flow<List<WaterEntryEntity>> by lazy { dao.getAllWaterEntriesFlow() }
+    val allFastingSessionsFlow: Flow<List<FastingSessionEntity>> by lazy { dao.getAllFastingSessionsFlow() }
+    val allStepEntriesFlow: Flow<List<StepEntryEntity>> by lazy { dao.getAllStepEntriesFlow() }
+    val allCardioSessionsFlow: Flow<List<CardioSessionEntity>> by lazy { dao.getAllCardioSessionsFlow() }
+    val allSleepEntriesFlow: Flow<List<SleepEntryEntity>> by lazy { dao.getAllSleepEntriesFlow() }
+    val allHabitsFlow: Flow<List<HabitEntity>> by lazy { dao.getAllHabitsFlow() }
+    val allHabitLogsFlow: Flow<List<HabitLogEntity>> by lazy { dao.getAllHabitLogsFlow() }
+    val allWellnessLogsFlow: Flow<List<WellnessLogEntity>> by lazy { dao.getAllWellnessLogsFlow() }
+    val allSavedCalculationsFlow: Flow<List<SavedCalculationEntity>> by lazy { dao.getAllSavedCalculationsFlow() }
+    val allRemindersFlow: Flow<List<ReminderConfigEntity>> by lazy { dao.getAllRemindersFlow() }
 
     suspend fun ensureSeeded() = withContext(Dispatchers.IO) {
         if (dao.getUserProfileOnce() == null) {
             dao.upsertUserProfile(UserProfileEntity())
         }
-        if (dao.getFoodItemCount() == 0) {
+        kotlinx.coroutines.yield()
+        val foodCount = dao.getFoodItemCount()
+        if (foodCount == 0) {
             dao.insertFoodItems(FitLifeSeedCatalog.generateFoodDatabase())
+        } else if (foodCount < 180) {
+            val seedFoods = FitLifeSeedCatalog.generateFoodDatabase()
+            val existingNames = dao.getAllFoodItemNames().toSet()
+            val missingFoods = seedFoods.filter { it.name !in existingNames }
+            if (missingFoods.isNotEmpty()) {
+                dao.insertFoodItems(missingFoods)
+            }
         }
+        kotlinx.coroutines.yield()
         if (dao.getRecipeCount() == 0) {
             dao.insertRecipes(FitLifeSeedCatalog.generateRecipeCatalog())
         }
+        kotlinx.coroutines.yield()
         if (dao.getDietPlanCount() == 0) {
             dao.insertDietPlans(FitLifeSeedCatalog.generateDietPlans())
         }
+        kotlinx.coroutines.yield()
         if (dao.getExerciseCount() == 0) {
             dao.insertExercises(FitLifeSeedCatalog.generateExercises())
         }
+        kotlinx.coroutines.yield()
         if (dao.getWorkoutProgramCount() == 0) {
             dao.insertWorkoutPrograms(FitLifeSeedCatalog.generateWorkoutPrograms())
         }
+        kotlinx.coroutines.yield()
         if (dao.getHabitCount() == 0) {
             dao.insertHabits(FitLifeSeedCatalog.generateDefaultHabits())
         }
+        kotlinx.coroutines.yield()
         if (dao.getReminderCount() == 0) {
             dao.insertReminders(FitLifeSeedCatalog.generateDefaultReminders())
         }
     }
+
+    suspend fun getUserProfileOnce(): UserProfileEntity? = dao.getUserProfileOnce()
 
     suspend fun saveUserProfile(profile: UserProfileEntity) = dao.upsertUserProfile(profile)
 
@@ -298,62 +368,69 @@ class FitLifeRepository(
         )
     }
 
-    suspend fun logSteps(dateEpochDay: Long, stepsToAdd: Int, source: String) {
+    suspend fun logSteps(dateEpochDay: Long, stepsToAdd: Int, source: String): StepEntryEntity {
+        val profile = dao.getUserProfileOnce() ?: UserProfileEntity()
         val existing = dao.getStepEntryForDayOnce(dateEpochDay)
-        val totalSteps = (existing?.steps ?: 0) + stepsToAdd
-        val distKm = kotlin.math.round(totalSteps * 0.00076 * 100) / 100.0
-        val mins = (totalSteps / 100).coerceAtLeast(1)
-        val cals = (totalSteps * 0.04).toInt()
-        if (existing == null) {
-            dao.insertStepEntry(
-                StepEntryEntity(
-                    dateEpochDay = dateEpochDay,
-                    steps = totalSteps,
-                    distanceKm = distKm,
-                    activeMinutes = mins,
-                    caloriesBurned = cals,
-                    source = source
-                )
+        val totalSteps = ((existing?.steps ?: 0) + stepsToAdd).coerceAtLeast(0)
+        val metrics = com.example.sensors.AutomaticStepTracker.calculateMetrics(
+            steps = totalSteps,
+            heightCm = profile.heightCm,
+            weightKg = profile.currentWeightKg
+        )
+        return if (existing == null) {
+            val created = StepEntryEntity(
+                dateEpochDay = dateEpochDay,
+                steps = metrics.steps,
+                distanceKm = metrics.distanceKm,
+                activeMinutes = metrics.activeMinutes,
+                caloriesBurned = metrics.caloriesBurned,
+                source = source
             )
+            dao.insertStepEntry(created)
+            created
         } else {
-            dao.updateStepEntry(
-                existing.copy(
-                    steps = totalSteps,
-                    distanceKm = distKm,
-                    activeMinutes = mins,
-                    caloriesBurned = cals,
-                    source = source
-                )
+            val updated = existing.copy(
+                steps = metrics.steps,
+                distanceKm = metrics.distanceKm,
+                activeMinutes = metrics.activeMinutes,
+                caloriesBurned = metrics.caloriesBurned,
+                source = source
             )
+            dao.updateStepEntry(updated)
+            updated
         }
     }
 
-    suspend fun setSensorStepsForToday(dateEpochDay: Long, sensorSteps: Int) {
+    suspend fun setSensorStepsForToday(dateEpochDay: Long, sensorSteps: Int, sourceLabel: String = "Counting live"): StepEntryEntity {
+        val profile = dao.getUserProfileOnce() ?: UserProfileEntity()
         val existing = dao.getStepEntryForDayOnce(dateEpochDay)
-        val distKm = kotlin.math.round(sensorSteps * 0.00076 * 100) / 100.0
-        val mins = (sensorSteps / 100).coerceAtLeast(1)
-        val cals = (sensorSteps * 0.04).toInt()
-        if (existing == null) {
-            dao.insertStepEntry(
-                StepEntryEntity(
-                    dateEpochDay = dateEpochDay,
-                    steps = sensorSteps,
-                    distanceKm = distKm,
-                    activeMinutes = mins,
-                    caloriesBurned = cals,
-                    source = "Device Step Sensor"
-                )
+        val mergedSteps = maxOf(existing?.steps ?: 0, sensorSteps).coerceAtLeast(0)
+        val metrics = com.example.sensors.AutomaticStepTracker.calculateMetrics(
+            steps = mergedSteps,
+            heightCm = profile.heightCm,
+            weightKg = profile.currentWeightKg
+        )
+        return if (existing == null) {
+            val created = StepEntryEntity(
+                dateEpochDay = dateEpochDay,
+                steps = metrics.steps,
+                distanceKm = metrics.distanceKm,
+                activeMinutes = metrics.activeMinutes,
+                caloriesBurned = metrics.caloriesBurned,
+                source = sourceLabel
             )
+            dao.insertStepEntry(created)
+            created
         } else {
-            dao.updateStepEntry(
-                existing.copy(
-                    steps = maxOf(existing.steps, sensorSteps),
-                    distanceKm = distKm,
-                    activeMinutes = mins,
-                    caloriesBurned = cals,
-                    source = "Device Step Sensor"
-                )
+            val updated = existing.copy(
+                steps = metrics.steps,
+                distanceKm = metrics.distanceKm,
+                activeMinutes = metrics.activeMinutes,
+                caloriesBurned = metrics.caloriesBurned,
+                source = sourceLabel
             )
+            dao.updateStepEntry(updated)
+            updated
         }
     }
 
@@ -420,8 +497,11 @@ class FitLifeRepository(
         if (isSignUp || current.passwordHash.isBlank()) {
             val salt = generateSaltHex()
             val hash = hashPasswordPbkdf2(passwordPlain, salt)
+            val resolvedName = resolveAccountDisplayName(name, cleanEmail)
+                ?: current.name.takeIf { !isPlaceholderProfileName(it) }
+                ?: "FitLife Athlete"
             val updated = current.copy(
-                name = name.ifBlank { current.name },
+                name = resolvedName,
                 email = cleanEmail,
                 passwordSalt = salt,
                 passwordHash = hash,
@@ -439,7 +519,12 @@ class FitLifeRepository(
                 current.passwordHash.toByteArray()
             )
             if (emailMatches && hashMatches) {
+                val resolvedName = current.name.takeIf { !isPlaceholderProfileName(it) }
+                    ?: resolveAccountDisplayName(name, cleanEmail)
+                    ?: current.name
                 val updated = current.copy(
+                    name = resolvedName,
+                    email = current.email.ifBlank { cleanEmail },
                     isLoggedIn = true,
                     acceptedTermsAndPrivacy = true,
                     authProvider = "local"
@@ -478,8 +563,11 @@ class FitLifeRepository(
             return@withContext Result.failure(IllegalArgumentException("Please accept the Privacy Policy and Terms of Service to continue."))
         }
         val current = dao.getUserProfileOnce() ?: UserProfileEntity()
+        val googleResolvedName = resolveAccountDisplayName(displayName, email)
+        val existingCustomName = current.name.trim().takeIf { !isPlaceholderProfileName(it) }
+        val finalName = googleResolvedName ?: existingCustomName ?: "FitLife Athlete"
         val updated = current.copy(
-            name = displayName?.takeIf { it.isNotBlank() } ?: current.name,
+            name = finalName,
             email = email?.takeIf { it.isNotBlank() } ?: current.email,
             isLoggedIn = true,
             acceptedTermsAndPrivacy = true,

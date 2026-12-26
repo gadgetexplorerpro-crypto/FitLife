@@ -1,0 +1,2478 @@
+{
+  "category": "yoga",
+  "title": "Yoga",
+  "count": 40,
+  "exercises": [
+    {
+      "id": "yoga_mountain_pose_tadasana_grounding",
+      "name": "Mountain Pose (Tadasana) Grounding",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_downward_facing_dog_adho_mukha_svanasana",
+      "harderVariationId": "yoga_seated_forward_fold_paschimottanasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "posture",
+        "pregnancy-safe",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_upward_salute_urdhva_hastasana",
+      "name": "Upward Salute (Urdhva Hastasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.5,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_triangle_pose_trikonasana",
+      "harderVariationId": "yoga_upward_facing_dog_urdhva_mukha_svanasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "sun-salutation",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_standing_forward_bend_uttanasana",
+      "name": "Standing Forward Bend (Uttanasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_seated_forward_fold_paschimottanasana",
+      "harderVariationId": "yoga_tree_pose_balance_vrksasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_halfway_lift_ardha_uttanasana",
+      "name": "Halfway Lift (Ardha Uttanasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "yoga_bridge_yoga_wheel_prep_setu_bandhasana",
+      "harderVariationId": "yoga_warrior_iii_balance_virabhadrasana_iii",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "silent",
+        "spine",
+        "sun-salutation",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_downward_facing_dog_adho_mukha_svanasana",
+      "name": "Downward-Facing Dog (Adho Mukha Svanasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_corpse_final_relaxation_savasana",
+      "harderVariationId": "yoga_mountain_pose_tadasana_grounding",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "full-body",
+        "home",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_three_legged_downward_dog",
+      "name": "Three-Legged Downward Dog",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_half_moon_balance_ardha_chandrasana",
+      "harderVariationId": "yoga_supported_shoulderstand_inversion",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hips",
+        "home",
+        "intermediate",
+        "shoulders",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_chaturanga_dandasana_low_yoga_push_up",
+      "name": "Chaturanga Dandasana Low Yoga Push-Up",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "reps",
+        "silent",
+        "triceps",
+        "vinyasa",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_upward_facing_dog_urdhva_mukha_svanasana",
+      "name": "Upward-Facing Dog (Urdhva Mukha Svanasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_upward_salute_urdhva_hastasana",
+      "harderVariationId": "yoga_wide_legged_standing_forward_fold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "chest",
+        "home",
+        "silent",
+        "spine",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_cobra_pose_bhujangasana",
+      "name": "Cobra Pose (Bhujangasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_child_s_pose_balasana",
+      "harderVariationId": "yoga_corpse_final_relaxation_savasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "silent",
+        "spine",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_child_s_pose_balasana",
+      "name": "Child's Pose (Balasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_bound_angle_cobbler_pose_baddha_konasana",
+      "harderVariationId": "yoga_cobra_pose_bhujangasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "pregnancy-safe",
+        "restorative",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_warrior_i_virabhadrasana_i",
+      "name": "Warrior I (Virabhadrasana I)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "yoga_reverse_peaceful_warrior",
+      "harderVariationId": "yoga_warrior_ii_virabhadrasana_ii",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "legs",
+        "pregnancy-safe",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_warrior_ii_virabhadrasana_ii",
+      "name": "Warrior II (Virabhadrasana II)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "yoga_warrior_i_virabhadrasana_i",
+      "harderVariationId": "yoga_lizard_deep_hip_lunge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_reverse_peaceful_warrior",
+      "name": "Reverse Peaceful Warrior",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "yoga_extended_side_angle_utthita_parsvakonasana",
+      "harderVariationId": "yoga_warrior_i_virabhadrasana_i",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "side-body",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_warrior_iii_balance_virabhadrasana_iii",
+      "name": "Warrior III Balance (Virabhadrasana III)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": "yoga_halfway_lift_ardha_uttanasana",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "glutes",
+        "home",
+        "intermediate",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_extended_side_angle_utthita_parsvakonasana",
+      "name": "Extended Side Angle (Utthita Parsvakonasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "yoga_crescent_high_lunge_anjaneyasana",
+      "harderVariationId": "yoga_reverse_peaceful_warrior",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "side-body",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_triangle_pose_trikonasana",
+      "name": "Triangle Pose (Trikonasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_tree_pose_balance_vrksasana",
+      "harderVariationId": "yoga_upward_salute_urdhva_hastasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_revolved_triangle_twist",
+      "name": "Revolved Triangle Twist",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "yoga_revolved_chair_prayer_twist",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "silent",
+        "spine",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_chair_pose_utkatasana",
+      "name": "Chair Pose (Utkatasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "yoga_garland_yogi_deep_squat_malasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "quads",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_revolved_chair_prayer_twist",
+      "name": "Revolved Chair Prayer Twist",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "yoga_half_lord_of_the_fishes_seated_twist",
+      "harderVariationId": "yoga_revolved_triangle_twist",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "quads",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_tree_pose_balance_vrksasana",
+      "name": "Tree Pose Balance (Vrksasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_standing_forward_bend_uttanasana",
+      "harderVariationId": "yoga_triangle_pose_trikonasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "beginner",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_eagle_pose_garudasana",
+      "name": "Eagle Pose (Garudasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "yoga_garland_yogi_deep_squat_malasana",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "home",
+        "intermediate",
+        "shoulders",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_half_moon_balance_ardha_chandrasana",
+      "name": "Half Moon Balance (Ardha Chandrasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_dancer_pose_natarajasana",
+      "harderVariationId": "yoga_three_legged_downward_dog",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "glutes",
+        "home",
+        "intermediate",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_dancer_pose_natarajasana",
+      "name": "Dancer Pose (Natarajasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_camel_backbend_ustrasana",
+      "harderVariationId": "yoga_half_moon_balance_ardha_chandrasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "balance",
+        "home",
+        "intermediate",
+        "quads",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_crescent_high_lunge_anjaneyasana",
+      "name": "Crescent High Lunge (Anjaneyasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "yoga_extended_side_angle_utthita_parsvakonasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "quads",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_lizard_deep_hip_lunge",
+      "name": "Lizard Deep Hip Lunge",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": "yoga_warrior_ii_virabhadrasana_ii",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hips",
+        "home",
+        "intermediate",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_garland_yogi_deep_squat_malasana",
+      "name": "Garland Yogi Deep Squat (Malasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "yoga_chair_pose_utkatasana",
+      "harderVariationId": "yoga_eagle_pose_garudasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_wide_legged_standing_forward_fold",
+      "name": "Wide-Legged Standing Forward Fold",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_upward_facing_dog_urdhva_mukha_svanasana",
+      "harderVariationId": "yoga_camel_backbend_ustrasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "wide",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_boat_pose_core_balance_navasana",
+      "name": "Boat Pose Core Balance (Navasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "yoga_dolphin_forearm_downward_dog",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_bridge_yoga_wheel_prep_setu_bandhasana",
+      "name": "Bridge Yoga Wheel Prep (Setu Bandhasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Maintain a neutral spine from head to tailbone",
+        "Push hips backward with soft, stable knees",
+        "Keep weight close to your shins and thighs",
+        "Drive hips forward and squeeze glutes at the top"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine under load",
+        "Bending knees too much like a squat",
+        "Overarching the back at lockout"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "yoga_halfway_lift_ardha_uttanasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "hinge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "chest",
+        "glutes",
+        "home",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_camel_backbend_ustrasana",
+      "name": "Camel Backbend (Ustrasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_wide_legged_standing_forward_fold",
+      "harderVariationId": "yoga_dancer_pose_natarajasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "chest",
+        "home",
+        "intermediate",
+        "silent",
+        "spine",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_bow_pose_prone_backbend_dhanurasana",
+      "name": "Bow Pose Prone Backbend (Dhanurasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "yoga_locust_pose_salabhasana",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "chest",
+        "home",
+        "intermediate",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_locust_pose_salabhasana",
+      "name": "Locust Pose (Salabhasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 3.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "yoga_bow_pose_prone_backbend_dhanurasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "glutes",
+        "home",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_dolphin_forearm_downward_dog",
+      "name": "Dolphin Forearm Downward Dog",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "yoga_boat_pose_core_balance_navasana",
+      "harderVariationId": "yoga_side_plank_yoga_balance_vasisthasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "shoulders",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_side_plank_yoga_balance_vasisthasana",
+      "name": "Side Plank Yoga Balance (Vasisthasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 20,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "yoga_dolphin_forearm_downward_dog",
+      "harderVariationId": "yoga_crow_arm_balance_pose_bakasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "core",
+        "home",
+        "intermediate",
+        "shoulders",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_crow_arm_balance_pose_bakasana",
+      "name": "Crow Arm-Balance Pose (Bakasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "yoga_side_plank_yoga_balance_vasisthasana",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "arms",
+        "balance",
+        "home",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_seated_forward_fold_paschimottanasana",
+      "name": "Seated Forward Fold (Paschimottanasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 50,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_mountain_pose_tadasana_grounding",
+      "harderVariationId": "yoga_standing_forward_bend_uttanasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_half_lord_of_the_fishes_seated_twist",
+      "name": "Half Lord of the Fishes Seated Twist",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "yoga_revolved_chair_prayer_twist",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "silent",
+        "spine",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_bound_angle_cobbler_pose_baddha_konasana",
+      "name": "Bound Angle Cobbler Pose (Baddha Konasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "yoga_child_s_pose_balasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_supported_shoulderstand_inversion",
+      "name": "Supported Shoulderstand Inversion",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 20,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_three_legged_downward_dog",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "apartment-friendly",
+        "home",
+        "inversion",
+        "silent",
+        "timed",
+        "yoga"
+      ]
+    },
+    {
+      "id": "yoga_corpse_final_relaxation_savasana",
+      "name": "Corpse Final Relaxation (Savasana)",
+      "aliases": [],
+      "category": "yoga",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.5,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "yoga_cobra_pose_bhujangasana",
+      "harderVariationId": "yoga_downward_facing_dog_adho_mukha_svanasana",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "recovery",
+        "silent",
+        "stress-relief",
+        "timed",
+        "yoga"
+      ]
+    }
+  ]
+}

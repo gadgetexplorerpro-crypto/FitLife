@@ -6,9 +6,9 @@ import androidx.room.PrimaryKey
 @Entity(tableName = "user_profile")
 data class UserProfileEntity(
     @PrimaryKey val id: Int = 1,
-    val name: String = "Alex",
-    val age: Int = 28,
-    val sex: String = "Male", // Male, Female, Unspecified
+    val name: String = "",
+    val age: Int = 25,
+    val sex: String = "Male", // Male, Female
     val heightCm: Double = 175.0,
     val currentWeightKg: Double = 74.0,
     val startingWeightKg: Double = 76.0,
@@ -24,16 +24,16 @@ data class UserProfileEntity(
     val dailySchedule: String = "Morning Workouts, 3 Meals + 1 Snack",
     val useMetricUnits: Boolean = true,
     val preferredLanguage: String = "English",
-    val country: String = "United States",
+    val country: String = "Pakistan",
     val dailyCalorieTarget: Int = 2150,
     val proteinTargetG: Int = 150,
     val carbsTargetG: Int = 220,
     val fatTargetG: Int = 65,
     val fiberTargetG: Int = 30,
-    val waterGoalMl: Int = 2500,
-    val stepGoal: Int = 10000,
+    val waterGoalMl: Int = 2590,
+    val stepGoal: Int = 8000,
     val sleepGoalHours: Double = 8.0,
-    val themeMode: String = "System", // System, Light, Dark
+    val themeMode: String = "Dark", // Dark, Light, System
     val dashboardModulesOrder: String = "Macros,Water,Steps,Fasting,Workouts,Weight,Sleep,Habits",
     val isProSubscriber: Boolean = false,
     val subscriptionPlan: String = "Free",
@@ -45,12 +45,12 @@ data class UserProfileEntity(
     val acceptedTermsAndPrivacy: Boolean = false,
     val authProvider: String = "local", // local, sample, guest, google
     val firebaseUid: String = "",
-    val githubUsernameOrOrg: String = "fitlife-official",
-    val githubRepoName: String = "fitlife-legal",
-    val privacyPolicyUrl: String = "https://fitlife-official.github.io/fitlife-legal/privacy-policy.html",
-    val termsOfServiceUrl: String = "https://fitlife-official.github.io/fitlife-legal/terms-of-service.html",
-    val deleteAccountUrl: String = "https://fitlife-official.github.io/fitlife-legal/delete-account.html",
-    val deleteDataUrl: String = "https://fitlife-official.github.io/fitlife-legal/delete-data.html"
+    val githubUsernameOrOrg: String = "fyzapptech",
+    val githubRepoName: String = "FitLife",
+    val privacyPolicyUrl: String = "https://fyzapptech.github.io/FitLife/privacy-policy.html",
+    val termsOfServiceUrl: String = "https://fyzapptech.github.io/FitLife/terms-of-service.html",
+    val deleteAccountUrl: String = "https://fyzapptech.github.io/FitLife/delete-account.html",
+    val deleteDataUrl: String = "https://fyzapptech.github.io/FitLife/delete-data.html"
 )
 
 @Entity(tableName = "food_items")

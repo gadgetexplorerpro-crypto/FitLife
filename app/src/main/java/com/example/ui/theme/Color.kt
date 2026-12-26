@@ -2,56 +2,139 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// FitLife Botanical Emerald & Electric Lime Palette
-val EmeraldPrimary = Color(0xFF059669)
-val EmeraldOnPrimary = Color(0xFFFFFFFF)
-val EmeraldPrimaryContainer = Color(0xFFD1FAE5)
-val EmeraldOnPrimaryContainer = Color(0xFF064E3B)
+// =============================================================================
+// FitLife Brand Color System — Matched to FitLife Emerald Runner + ECG Logo
+// Strict single-source tokens: Calm neutral dark/light + FitLife Logo Green accent.
+// =============================================================================
 
-val LimeSecondary = Color(0xFF65A30D)
-val LimeOnSecondary = Color(0xFFFFFFFF)
-val LimeSecondaryContainer = Color(0xFFECFCCB)
-val LimeOnSecondaryContainer = Color(0xFF1A2E05)
+// --- Dark Theme Neutrals (Luxury Obsidian Graphite) ---
+val FitBgDark = Color(0xFF080A0F)            // Deep obsidian canvas
+val FitSurfaceDark = Color(0xFF12151C)       // Surface (cards): #12151C
+val FitSurfaceRaisedDark = Color(0xFF1A1E28) // Surface raised (modals, selected): #1A1E28
+val FitBorderDark = Color(0x16FFFFFF)        // Crisp 8.5% neutral border
+val FitBorderHighlightDark = Color(0x2BFFFFFF) // Top-edge specular hairline (17%)
+val FitSurfaceGlassDark = Color(0xD912151C)  // Frosted dock & overlay glass (85%)
+val FitTextPrimaryDark = Color(0xFFF5F7FA)   // Text primary: crisp alabaster
+val FitTextSecondaryDark = Color(0xFF9AA1B0) // Text secondary: cool slate
+val FitTextDisabledDark = Color(0xFF5A6171)  // Text disabled
 
-val CoralTertiary = Color(0xFFEA580C)
-val CoralOnTertiary = Color(0xFFFFFFFF)
-val CoralTertiaryContainer = Color(0xFFFFEDD5)
-val CoralOnTertiaryContainer = Color(0xFF431407)
+// --- Light Theme Neutrals (WCAG AA compliant editorial daylight) ---
+val FitBgLight = Color(0xFFF4F6F9)            // Cool mineral paper canvas
+val FitSurfaceLight = Color(0xFFFFFFFF)       // Surface (cards): #FFFFFF
+val FitSurfaceRaisedLight = Color(0xFFEAEFF5) // Surface raised (modals, selected)
+val FitBorderLight = Color(0x140A0B0F)        // Subtle 8% dark border on light
+val FitBorderHighlightLight = Color(0xCCFFFFFF) // Soft top highlight on light
+val FitSurfaceGlassLight = Color(0xEBFFFFFF)  // Frosted dock on light
+val FitTextPrimaryLight = Color(0xFF0A0D14)   // Text primary
+val FitTextSecondaryLight = Color(0xFF535B6B) // Text secondary (WCAG AA > 5.8:1)
+val FitTextDisabledLight = Color(0xFF8C93A3)  // Text disabled
 
-// Dark Theme Tokens
-val EmeraldDarkPrimary = Color(0xFF34D399)
-val EmeraldDarkOnPrimary = Color(0xFF022C22)
-val EmeraldDarkPrimaryContainer = Color(0xFF065F46)
-val EmeraldDarkOnPrimaryContainer = Color(0xFFA7F3D0)
+// --- ONE Brand Accent Color (Matched to FitLife App Logo Green) ---
+val FitBrandGreen = Color(0xFF12C955)        // Vibrant FitLife logo emerald green (dark surfaces, primary CTAs, rings)
+val FitBrandGreenBright = Color(0xFF1BE062)  // Top specular highlight stop for emerald CTAs
+val FitBrandGreenDeep = Color(0xFF0CA845)    // Bottom gradient stop for emerald CTAs
+val FitBrandGreenLight = Color(0xFF009B3B)   // Deep crisp FitLife logo green (WCAG AA on white/light surfaces)
+val FitBrandGreenLightBright = Color(0xFF00B345)
+val FitTextOnBrandDark = Color(0xFF04140A)   // High-contrast ink on bright green (#04140A on #12C955 = 9.4:1)
+val FitTextOnBrandLight = Color(0xFFFFFFFF)  // Crisp white text on deep logo green
 
-val LimeDarkSecondary = Color(0xFFA3E635)
-val LimeDarkOnSecondary = Color(0xFF1A2E05)
-val LimeDarkSecondaryContainer = Color(0xFF365314)
-val LimeDarkOnSecondaryContainer = Color(0xFFD9F99D)
+// Unified accent aliases so every existing screen inherits the FitLife logo green automatically
+val FitAccentLime = FitBrandGreen
+val FitAccentLimeLight = FitBrandGreenLight
+val FitTextOnAccent = FitTextOnBrandDark
 
-val CoralDarkTertiary = Color(0xFFFB923C)
-val CoralDarkOnTertiary = Color(0xFF431407)
-val CoralDarkTertiaryContainer = Color(0xFF7C2D12)
-val CoralDarkOnTertiaryContainer = Color(0xFFFED7AA)
+// --- Status Colors (use ONLY for status indicators) ---
+val FitSuccess = Color(0xFF12C955)           // Success aligned with brand green
+val FitWarning = Color(0xFFFFB84D)           // Warning: #FFB84D
+val FitError = Color(0xFFFF5C6C)             // Error: #FF5C6C
 
-val DarkBackground = Color(0xFF071713)
-val DarkSurface = Color(0xFF0D241E)
-val DarkSurfaceVariant = Color(0xFF15352C)
-val LightBackground = Color(0xFFF6FBF9)
-val LightSurface = Color(0xFFFFFFFF)
-val LightSurfaceVariant = Color(0xFFE6F4EF)
+// --- Optional Secondary Chart Color (use ONLY inside charts) ---
+val FitChartSecondary = Color(0xFF6C8CFF)    // Chart secondary: #6C8CFF
 
-// Macro & Tracker Semantic Accents
-val ProteinColor = Color(0xFF3B82F6)
-val CarbsColor = Color(0xFFF59E0B)
-val FatColor = Color(0xFFEC4899)
-val WaterColor = Color(0xFF06B6D4)
-val FastingColor = Color(0xFF8B5CF6)
-val StepsColor = Color(0xFF10B981)
-val SleepColor = Color(0xFF6366F1)
+// =============================================================================
+// Semantic Aliases (zero legacy rainbow or hardcoded hues anywhere in the app)
+// =============================================================================
+val ElectricLime = FitBrandGreen
+val ElectricLimeDark = FitBrandGreenLight
+val ElectricLimeOnPrimary = FitTextOnBrandDark
+val ElectricLimeContainerDark = Color(0x2112C955)  // 13% subtle logo-green glow
+val ElectricLimeOnContainerDark = FitBrandGreen
+val ElectricLimeContainerLight = Color(0x1F009B3B) // 12% soft logo-green tint
+val ElectricLimeOnContainerLight = FitBrandGreenLight
 
-// Google Brand Badge Palette
-val GoogleBlue = Color(0xFF4285F4)
-val GoogleGreen = Color(0xFF34A853)
-val GoogleYellow = Color(0xFFFBBC05)
-val GoogleRed = Color(0xFFEA4335)
+val ElectricCyan = FitChartSecondary
+val ElectricViolet = FitChartSecondary
+
+val MintPrimary = FitBrandGreen
+val MintPrimaryDarkText = FitTextOnBrandDark
+val MintPrimaryContainerDark = ElectricLimeContainerDark
+val MintOnPrimaryContainerDark = FitBrandGreen
+val MintPrimaryLight = FitBrandGreenLight
+val MintPrimaryContainerLight = ElectricLimeContainerLight
+val MintOnPrimaryContainerLight = FitBrandGreenLight
+
+val DarkBackground = FitBgDark
+val DeepObsidian = FitBgDark
+val DarkSurface = FitSurfaceDark
+val DarkSurfaceVariant = FitSurfaceRaisedDark
+val DarkSurfaceElevated = FitSurfaceRaisedDark
+val DarkCardBorder = FitBorderDark
+val DarkTextMain = FitTextPrimaryDark
+val DarkTextPrimary = FitTextPrimaryDark
+val DarkTextSecondary = FitTextSecondaryDark
+val ObsidianCard = FitSurfaceDark
+
+val LightBackground = FitBgLight
+val LightSurface = FitSurfaceLight
+val LightSurfaceVariant = FitSurfaceRaisedLight
+val LightCardBorder = FitBorderLight
+val LightTextMain = FitTextPrimaryLight
+val LightTextSecondary = FitTextSecondaryLight
+
+// Chart & Data Tokens (strictly Brand Green + ChartSecondary + Neutral Secondary)
+val ProteinColor = FitChartSecondary
+val CarbsColor = FitBrandGreen
+val FatColor = FitTextSecondaryDark
+val WaterColor = FitChartSecondary
+val StepsColor = FitBrandGreen
+val DangerRed = FitError
+val FastingColor = FitChartSecondary
+val SleepColor = FitChartSecondary
+
+// Legacy compatibility mappings (all unified to FitLife Logo Green palette)
+val EmeraldPrimary = FitBrandGreen
+val EmeraldOnPrimary = FitTextOnBrandDark
+val EmeraldPrimaryContainer = ElectricLimeContainerLight
+val EmeraldOnPrimaryContainer = FitBrandGreenLight
+
+val LimeSecondary = FitBrandGreen
+val LimeOnSecondary = FitTextOnBrandDark
+val LimeSecondaryContainer = FitSurfaceRaisedDark
+val LimeOnSecondaryContainer = FitTextPrimaryDark
+
+val CoralTertiary = FitChartSecondary
+val CoralOnTertiary = FitTextOnBrandDark
+val CoralTertiaryContainer = FitSurfaceRaisedDark
+val CoralOnTertiaryContainer = FitTextPrimaryDark
+val SkySecondary = FitChartSecondary
+
+val EmeraldDarkPrimary = FitBrandGreen
+val EmeraldDarkOnPrimary = FitTextOnBrandDark
+val EmeraldDarkPrimaryContainer = ElectricLimeContainerDark
+val EmeraldDarkOnPrimaryContainer = FitBrandGreen
+
+val LimeDarkSecondary = FitBrandGreen
+val LimeDarkOnSecondary = FitTextOnBrandDark
+val LimeDarkSecondaryContainer = FitSurfaceRaisedDark
+val LimeDarkOnSecondaryContainer = FitTextPrimaryDark
+
+val CoralDarkTertiary = FitChartSecondary
+val CoralDarkOnTertiary = FitTextOnBrandDark
+val CoralDarkTertiaryContainer = FitSurfaceRaisedDark
+val CoralDarkOnTertiaryContainer = FitTextPrimaryDark
+
+// Status & Brand Tokens
+val GoogleBlue = FitChartSecondary
+val GoogleGreen = FitBrandGreen
+val GoogleYellow = FitWarning
+val GoogleRed = FitError

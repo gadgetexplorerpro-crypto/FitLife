@@ -1,0 +1,1486 @@
+{
+  "category": "calves",
+  "title": "Calves",
+  "count": 25,
+  "exercises": [
+    {
+      "id": "calves_standing_bodyweight_calf_raise",
+      "name": "Standing Bodyweight Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_stair_deficit_bodyweight_calf_raise",
+      "harderVariationId": "calves_standing_calf_raise_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "no-equipment",
+        "office",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calves_single_leg_bodyweight_calf_raise",
+      "name": "Single-Leg Bodyweight Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.6,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_seated_barbell_calf_raise",
+      "harderVariationId": "calves_single_leg_dumbbell_deficit_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "bodyweight",
+        "calves",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "calves_stair_deficit_bodyweight_calf_raise",
+      "name": "Stair Deficit Bodyweight Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_smith_machine_standing_deficit_calf_raise",
+      "harderVariationId": "calves_standing_bodyweight_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calves",
+        "deep-stretch",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calves_single_leg_stair_deficit_calf_raise",
+      "name": "Single-Leg Stair Deficit Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_single_leg_leg_press_calf_press",
+      "harderVariationId": "calves_smith_machine_single_leg_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "calves",
+        "home",
+        "intermediate",
+        "reps",
+        "silent",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "calves_bent_knee_soleus_bodyweight_calf_raise",
+      "name": "Bent-Knee Soleus Bodyweight Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.3,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_45_degree_leg_press_calf_press",
+      "harderVariationId": "calves_isometric_peak_contraction_calf_hold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent",
+        "soleus"
+      ]
+    },
+    {
+      "id": "calves_wall_supported_tibialis_anterior_raise",
+      "name": "Wall-Supported Tibialis Anterior Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 3.8,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_toes_out_medial_calf_raise",
+      "harderVariationId": "calves_donkey_calf_raise_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "no-equipment",
+        "rehab",
+        "reps",
+        "shin-splints",
+        "silent"
+      ]
+    },
+    {
+      "id": "calves_isometric_peak_contraction_calf_hold",
+      "name": "Isometric Peak-Contraction Calf Hold",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_bent_knee_soleus_bodyweight_calf_raise",
+      "harderVariationId": "calves_seated_dumbbell_on_knees_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "low-impact",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calves_farmer_tip_toe_calf_walk",
+      "name": "Farmer Tip-Toe Calf Walk",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "endurance",
+        "home",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "calves_toes_out_medial_calf_raise",
+      "name": "Toes-Out Medial Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_toes_in_lateral_calf_raise",
+      "harderVariationId": "calves_wall_supported_tibialis_anterior_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calves_toes_in_lateral_calf_raise",
+      "name": "Toes-In Lateral Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 20,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_standing_dumbbell_calf_raise",
+      "harderVariationId": "calves_toes_out_medial_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "no-equipment",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calves_pogo_elastic_calf_hop",
+      "name": "Pogo Elastic Calf Hop",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 45,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "calves",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "plyo",
+        "reps",
+        "running"
+      ]
+    },
+    {
+      "id": "calves_standing_dumbbell_calf_raise",
+      "name": "Standing Dumbbell Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_standing_calf_raise_machine",
+      "harderVariationId": "calves_toes_in_lateral_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calves",
+        "home",
+        "reps",
+        "silent"
+      ]
+    },
+    {
+      "id": "calves_single_leg_dumbbell_deficit_calf_raise",
+      "name": "Single-Leg Dumbbell Deficit Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_single_leg_bodyweight_calf_raise",
+      "harderVariationId": "calves_single_leg_leg_press_calf_press",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calves",
+        "deep-stretch",
+        "home",
+        "intermediate",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "calves_seated_dumbbell_on_knees_calf_raise",
+      "name": "Seated Dumbbell-on-Knees Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "home",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.5,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_isometric_peak_contraction_calf_hold",
+      "harderVariationId": "calves_seated_lever_calf_raise_machine",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calves",
+        "home",
+        "reps",
+        "soleus"
+      ]
+    },
+    {
+      "id": "calves_standing_barbell_calf_raise",
+      "name": "Standing Barbell Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 75,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_smith_machine_single_leg_calf_raise",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calves",
+        "gym",
+        "hypertrophy",
+        "intermediate",
+        "reps",
+        "strength"
+      ]
+    },
+    {
+      "id": "calves_seated_barbell_calf_raise",
+      "name": "Seated Barbell Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.9,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_hack_squat_machine_calf_raise",
+      "harderVariationId": "calves_single_leg_bodyweight_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calves",
+        "gym",
+        "intermediate",
+        "reps",
+        "soleus"
+      ]
+    },
+    {
+      "id": "calves_smith_machine_standing_deficit_calf_raise",
+      "name": "Smith Machine Standing Deficit Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_seated_tibialis_bar_raise",
+      "harderVariationId": "calves_stair_deficit_bodyweight_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calves",
+        "gym",
+        "hypertrophy",
+        "reps",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "calves_smith_machine_single_leg_calf_raise",
+      "name": "Smith Machine Single-Leg Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.3,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_single_leg_stair_deficit_calf_raise",
+      "harderVariationId": "calves_standing_barbell_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calves",
+        "gym",
+        "intermediate",
+        "reps",
+        "smith-machine",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "calves_standing_calf_raise_machine",
+      "name": "Standing Calf Raise Machine",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_standing_bodyweight_calf_raise",
+      "harderVariationId": "calves_standing_dumbbell_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calves",
+        "classic",
+        "gym",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "calves_seated_lever_calf_raise_machine",
+      "name": "Seated Lever Calf Raise Machine",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 4.8,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_seated_dumbbell_on_knees_calf_raise",
+      "harderVariationId": "calves_seated_tibialis_bar_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calves",
+        "gym",
+        "machine",
+        "reps",
+        "soleus"
+      ]
+    },
+    {
+      "id": "calves_45_degree_leg_press_calf_press",
+      "name": "45-Degree Leg Press Calf Press",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.4,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "calves_bent_knee_soleus_bodyweight_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calves",
+        "gym",
+        "hypertrophy",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "calves_single_leg_leg_press_calf_press",
+      "name": "Single-Leg Leg-Press Calf Press",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_single_leg_dumbbell_deficit_calf_raise",
+      "harderVariationId": "calves_single_leg_stair_deficit_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calves",
+        "gym",
+        "intermediate",
+        "machine",
+        "reps",
+        "unilateral"
+      ]
+    },
+    {
+      "id": "calves_donkey_calf_raise_machine",
+      "name": "Donkey Calf Raise Machine",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_wall_supported_tibialis_anterior_raise",
+      "harderVariationId": "calves_hack_squat_machine_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calves",
+        "deep-stretch",
+        "gym",
+        "intermediate",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "calves_hack_squat_machine_calf_raise",
+      "name": "Hack Squat Machine Calf Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 60,
+      "caloriesPerMinute": 5.3,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_donkey_calf_raise_machine",
+      "harderVariationId": "calves_seated_barbell_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "calves",
+        "gym",
+        "intermediate",
+        "machine",
+        "reps"
+      ]
+    },
+    {
+      "id": "calves_seated_tibialis_bar_raise",
+      "name": "Seated Tibialis Bar Raise",
+      "aliases": [],
+      "category": "calves",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 4.0,
+      "mechanics": "isolation",
+      "force": "push",
+      "formCues": [
+        "Lift with soft elbows and controlled tempo",
+        "Stop at shoulder or target height without shrugging",
+        "Pause briefly at the top of each repetition",
+        "Lower slowly to maintain continuous tension"
+      ],
+      "commonMistakes": [
+        "Heaving weight up with lower-back momentum",
+        "Elevating traps and shrugging shoulders",
+        "Dropping arms with gravity"
+      ],
+      "easierVariationId": "calves_seated_lever_calf_raise_machine",
+      "harderVariationId": "calves_smith_machine_standing_deficit_calf_raise",
+      "animation": {
+        "engine": "skeleton",
+        "template": "raise",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "calves",
+        "gym",
+        "knee-health",
+        "reps",
+        "shin-strength"
+      ]
+    }
+  ]
+}

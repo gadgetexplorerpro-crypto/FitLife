@@ -1,0 +1,1236 @@
+{
+  "category": "cooldowns",
+  "title": "Cooldowns",
+  "count": 20,
+  "exercises": [
+    {
+      "id": "cooldowns_box_breathing_4_4_4_4_recovery",
+      "name": "Box Breathing 4-4-4-4 Recovery",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_4_7_8_down_regulation_breathwork",
+      "harderVariationId": "cooldowns_child_s_pose_deep_belly_breathing",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "parasympathetic",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_4_7_8_down_regulation_breathwork",
+      "name": "4-7-8 Down-Regulation Breathwork",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "cooldowns_box_breathing_4_4_4_4_recovery",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "recovery",
+        "silent",
+        "sleep",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_physiological_double_inhale_sigh",
+      "name": "Physiological Double-Inhale Sigh",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 90,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_legs_up_the_wall_venous_recovery",
+      "harderVariationId": "cooldowns_reclined_butterfly_heart_opener_cooldown",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cooldowns",
+        "home",
+        "no-equipment",
+        "office",
+        "silent",
+        "stress-relief",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_legs_up_the_wall_venous_recovery",
+      "name": "Legs-Up-the-Wall Venous Recovery",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 180,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_lacrosse_ball_plantar_foot_roll",
+      "harderVariationId": "cooldowns_physiological_double_inhale_sigh",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "leg-recovery",
+        "running",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_child_s_pose_deep_belly_breathing",
+      "name": "Child's Pose Deep Belly Breathing",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 90,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_box_breathing_4_4_4_4_recovery",
+      "harderVariationId": "cooldowns_foam_roll_calves_achilles_release",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "lower-back",
+        "recovery",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_supine_decompression_90_90_calf_on_bench",
+      "name": "Supine Decompression 90-90 Calf-on-Bench",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench",
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_standing_ragdoll_hanging_forward_fold",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "lower-back",
+        "recovery",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_gentle_standing_cool_down_walk",
+      "name": "Gentle Standing Cool-Down Walk",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 120,
+      "restSeconds": 0,
+      "caloriesPerMinute": 3.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cooldowns",
+        "heart-rate-drop",
+        "home",
+        "no-equipment",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_standing_ragdoll_hanging_forward_fold",
+      "name": "Standing Ragdoll Hanging Forward Fold",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_seated_neck_shoulder_drop_exhale",
+      "harderVariationId": "cooldowns_supine_decompression_90_90_calf_on_bench",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cooldowns",
+        "hamstrings",
+        "home",
+        "no-equipment",
+        "silent",
+        "spine",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_supine_knee_sway_lumbar_release",
+      "name": "Supine Knee-Sway Lumbar Release",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "lower-back",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_seated_neck_shoulder_drop_exhale",
+      "name": "Seated Neck & Shoulder Drop Exhale",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 10,
+      "caloriesPerMinute": 1.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_reclined_butterfly_heart_opener_cooldown",
+      "harderVariationId": "cooldowns_standing_ragdoll_hanging_forward_fold",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cooldowns",
+        "home",
+        "no-equipment",
+        "office",
+        "recovery",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_foam_roll_quadriceps_slow_flush",
+      "name": "Foam Roll Quadriceps Slow Flush",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": "cooldowns_foam_roll_outer_thigh_it_band_sweep",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "quads",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_foam_roll_outer_thigh_it_band_sweep",
+      "name": "Foam Roll Outer-Thigh IT-Band Sweep",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Form one straight line from head through heels",
+        "Press firmly into the floor to engage shoulders",
+        "Squeeze glutes and brace abs like taking a light punch",
+        "Breathe steadily without letting hips sag"
+      ],
+      "commonMistakes": [
+        "Letting hips drop toward the floor",
+        "Piking hips too high above shoulder line",
+        "Holding breath and tensing the neck"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "cooldowns_foam_roll_quadriceps_slow_flush",
+      "animation": {
+        "engine": "skeleton",
+        "template": "plank-hold",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "legs",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_foam_roll_glutes_piriformis_release",
+      "name": "Foam Roll Glutes & Piriformis Release",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_foam_roll_calves_achilles_release",
+      "harderVariationId": "cooldowns_foam_roll_hamstrings_slow_roll",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "glutes",
+        "home",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_foam_roll_hamstrings_slow_roll",
+      "name": "Foam Roll Hamstrings Slow Roll",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_foam_roll_glutes_piriformis_release",
+      "harderVariationId": "cooldowns_foam_roll_lats_side_lying_release",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "hamstrings",
+        "home",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_foam_roll_calves_achilles_release",
+      "name": "Foam Roll Calves & Achilles Release",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_child_s_pose_deep_belly_breathing",
+      "harderVariationId": "cooldowns_foam_roll_glutes_piriformis_release",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calves",
+        "cooldowns",
+        "home",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_foam_roll_upper_back_thoracic_extension",
+      "name": "Foam Roll Upper-Back Thoracic Extension",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_foam_roll_lats_side_lying_release",
+      "harderVariationId": "cooldowns_full_body_progressive_muscle_relaxation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "posture",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_foam_roll_lats_side_lying_release",
+      "name": "Foam Roll Lats Side-Lying Release",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_foam_roll_hamstrings_slow_roll",
+      "harderVariationId": "cooldowns_foam_roll_upper_back_thoracic_extension",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "cooldowns",
+        "home",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_lacrosse_ball_plantar_foot_roll",
+      "name": "Lacrosse Ball Plantar Foot Roll",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 10,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_full_body_progressive_muscle_relaxation",
+      "harderVariationId": "cooldowns_legs_up_the_wall_venous_recovery",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "cooldowns",
+        "home",
+        "no-equipment",
+        "running",
+        "silent",
+        "smr",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_reclined_butterfly_heart_opener_cooldown",
+      "name": "Reclined Butterfly Heart-Opener Cooldown",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 90,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.7,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_physiological_double_inhale_sigh",
+      "harderVariationId": "cooldowns_seated_neck_shoulder_drop_exhale",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "hips",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "timed"
+      ]
+    },
+    {
+      "id": "cooldowns_full_body_progressive_muscle_relaxation",
+      "name": "Full-Body Progressive Muscle Relaxation",
+      "aliases": [],
+      "category": "cooldowns",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "back",
+        "hamstrings"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 1,
+      "defaultRepsOrSeconds": 150,
+      "restSeconds": 0,
+      "caloriesPerMinute": 1.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "cooldowns_foam_roll_upper_back_thoracic_extension",
+      "harderVariationId": "cooldowns_lacrosse_ball_plantar_foot_roll",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "cooldowns",
+        "home",
+        "recovery",
+        "silent",
+        "sleep",
+        "timed"
+      ]
+    }
+  ]
+}

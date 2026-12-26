@@ -14,8 +14,11 @@
   </style>
   <script>
     (function () {
-      var path = window.location.pathname.toLowerCase();
-      var base = path.replace(/\/+$/, "").split("/").slice(0, -1).join("/");
+      var rawPath = window.location.pathname;
+      var trimmed = rawPath.replace(/\/+$/, "");
+      var parts = trimmed.split("/");
+      var last = (parts[parts.length - 1] || "").toLowerCase().replace(/\.html?$/, "");
+      var base = parts.slice(0, -1).join("/");
       var routes = {
         "privacy": "privacy-policy.html",
         "privacy-policy": "privacy-policy.html",
@@ -25,12 +28,18 @@
         "terms_of_service": "terms-of-service.html",
         "delete-account": "delete-account.html",
         "delete_account": "delete-account.html",
+        "deleteaccount": "delete-account.html",
+        "account-deletion": "delete-account.html",
         "delete-data": "delete-data.html",
-        "delete_data": "delete-data.html"
+        "delete_data": "delete-data.html",
+        "deletedata": "delete-data.html",
+        "data-deletion": "delete-data.html"
       };
-      var last = path.replace(/\/+$/, "").split("/").pop().replace(/\.html?$/, "");
       if (routes[last]) {
-        window.location.replace((base ? base + "/" : "./") + routes[last]);
+        var target = (base ? base + "/" : "./") + routes[last];
+        if (target !== rawPath) {
+          window.location.replace(target);
+        }
       }
     })();
   </script>

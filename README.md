@@ -1,17 +1,19 @@
 # FitLife – Diet & Fitness Planner (`com.fitlife.fyzapp`)
 
-## Fix for GitHub Pages 404 Errors in Google Play Console
+## Official GitHub Pages URLs for Google Play Console
 
-Google Play Console checks that every pasted URL returns **HTTP 200 OK**. Follow these steps so your 4 URLs pass validation without a 404 error:
+Static legal and deletion pages are included in both `/` and `/docs`, supporting both `.html` and extensionless routes (`delete-account.html`, `delete-account/`, `delete-data.html`, `delete-data/`, `privacy-policy.html`, and `terms-of-service.html`).
 
-1. **Important — Do NOT paste `fitlife-official.github.io/fitlife-legal/...` into Play Console.** That is only a placeholder domain and does not exist (it will always return 404).
-2. **Make sure your GitHub repository is Public** (free GitHub accounts do not serve GitHub Pages from Private repositories and return 404).
-3. **Enable GitHub Pages in your repository**:
-   - Open your repo on GitHub → **Settings → Pages**.
-   - Under **Build and deployment → Source**, choose **GitHub Actions** (or **Deploy from a branch** → `main` → `/(root)` or `/docs`).
-   - Wait 1–2 minutes until GitHub shows **"Your site is live at `https://<your-username>.github.io/<your-repo>/`"**.
-4. **Paste your real live URLs into Google Play Console** (with or without `/docs` or `.html` — all variants return HTTP 200):
-   - **Privacy Policy:** `https://<your-username>.github.io/<your-repo>/privacy-policy.html`
-   - **Terms of Service:** `https://<your-username>.github.io/<your-repo>/terms-of-service.html`
-   - **Delete Account:** `https://<your-username>.github.io/<your-repo>/delete-account.html`
-   - **Delete Data:** `https://<your-username>.github.io/<your-repo>/delete-data.html`
+### Play Console Data Safety & Legal URLs
+- **Delete Account URL:** `https://fyzapptech.github.io/FitLife/delete-account.html`
+- **Delete Data URL:** `https://fyzapptech.github.io/FitLife/delete-data.html`
+- **Privacy Policy URL:** `https://fyzapptech.github.io/FitLife/privacy-policy.html`
+- **Terms of Service URL:** `https://fyzapptech.github.io/FitLife/terms-of-service.html`
+
+> **Important:** Use `https://<your-github-username>.github.io/<exact-repo-name>/delete-account.html` (NOT `github.com/.../blob/main/...`). Repository names are **case-sensitive** on GitHub Pages. You can customize, copy, and open your exact GitHub Pages URLs directly inside the app under **Profile → Support & Privacy → Delete Account & Data URLs**.
+
+### GitHub Pages Setup (Required to Avoid 404)
+1. Push this project to a **Public** repository on your GitHub account.
+2. Open your repository on GitHub → **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions** (uses `.github/workflows/pages.yml`) or **Deploy from a branch** → branch **`main`** → folder **`/(root)`** (or **`/docs`**), then click **Save**.
+4. Wait ~1 minute and verify `delete-account.html` and `delete-data.html` open cleanly before pasting them into Google Play Console.

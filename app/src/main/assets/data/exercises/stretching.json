@@ -1,0 +1,2820 @@
+{
+  "category": "stretching",
+  "title": "Stretching",
+  "count": 45,
+  "exercises": [
+    {
+      "id": "stretching_doorway_pec_chest_static_stretch",
+      "name": "Doorway Pec Chest Static Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_cross_body_posterior_shoulder_stretch",
+      "harderVariationId": "stretching_full_body_morning_pencil_overhead_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "chest",
+        "home",
+        "no-equipment",
+        "office",
+        "posture",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_corner_double_arm_chest_opener",
+      "name": "Corner Double-Arm Chest Opener",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_cobra_seal_abdominal_hip_stretch",
+      "harderVariationId": "stretching_cross_body_posterior_shoulder_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "chest",
+        "home",
+        "no-equipment",
+        "posture",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_cross_body_posterior_shoulder_stretch",
+      "name": "Cross-Body Posterior Shoulder Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_corner_double_arm_chest_opener",
+      "harderVariationId": "stretching_doorway_pec_chest_static_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "office",
+        "shoulders",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_overhead_triceps_elbow_pull_stretch",
+      "name": "Overhead Triceps Elbow-Pull Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_overhead_lat_side_lean_doorway_stretch",
+      "harderVariationId": "stretching_plantar_fascia_toe_tuck_kneel_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "office",
+        "silent",
+        "stretching",
+        "timed",
+        "triceps"
+      ]
+    },
+    {
+      "id": "stretching_wall_hand_back_biceps_stretch",
+      "name": "Wall Hand-Back Biceps Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_wall_bent_knee_soleus_calf_stretch",
+      "harderVariationId": "stretching_wall_straight_leg_gastrocnemius_calf_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "biceps",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_kneeling_wrist_flexor_forearm_stretch",
+      "name": "Kneeling Wrist Flexor Forearm Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_kneeling_shin_front_ankle_stretch",
+      "harderVariationId": "stretching_levator_scapulae_armpit_gaze_neck_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "forearms",
+        "home",
+        "office",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_standing_wrist_extensor_forearm_stretch",
+      "name": "Standing Wrist Extensor Forearm Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_standing_wide_side_lunge_groin_stretch",
+      "harderVariationId": "stretching_supine_double_knee_to_chest_lower_back_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "forearms",
+        "home",
+        "no-equipment",
+        "office",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_upper_trapezius_gentle_neck_side_tilt",
+      "name": "Upper Trapezius Gentle Neck Side Tilt",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 1.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_supine_strap_or_towel_hamstring_stretch",
+      "harderVariationId": "stretching_wall_bent_knee_soleus_calf_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "neck",
+        "no-equipment",
+        "office",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_levator_scapulae_armpit_gaze_neck_stretch",
+      "name": "Levator Scapulae Armpit-Gaze Neck Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 1.8,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_kneeling_wrist_flexor_forearm_stretch",
+      "harderVariationId": "stretching_low_lunge_overhead_hip_flexor_reach",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "neck",
+        "no-equipment",
+        "office",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_overhead_lat_side_lean_doorway_stretch",
+      "name": "Overhead Lat Side-Lean Doorway Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_low_lunge_overhead_hip_flexor_reach",
+      "harderVariationId": "stretching_overhead_triceps_elbow_pull_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "bodyweight",
+        "home",
+        "lats",
+        "no-equipment",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_child_s_pose_lateral_lat_reach",
+      "name": "Child's Pose Lateral Lat Reach",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_behind_back_hands_clasp_chest_stretch",
+      "harderVariationId": "stretching_cobra_seal_abdominal_hip_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_standing_forward_fold_hamstring_stretch",
+      "name": "Standing Forward Fold Hamstring Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_standing_cross_leg_it_band_side_reach",
+      "harderVariationId": "stretching_standing_heel_elevated_hamstring_hinge",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hamstrings",
+        "home",
+        "no-equipment",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_seated_single_leg_hurdler_hamstring_stretch",
+      "name": "Seated Single-Leg Hurdler Hamstring Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_seated_pretzel_glute_spine_twist",
+      "harderVariationId": "stretching_side_lying_quad_thigh_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_seated_double_leg_pike_hamstring_stretch",
+      "name": "Seated Double-Leg Pike Hamstring Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_seated_chair_figure_four_glute_stretch",
+      "harderVariationId": "stretching_seated_pretzel_glute_spine_twist",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_supine_strap_or_towel_hamstring_stretch",
+      "name": "Supine Strap-or-Towel Hamstring Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_supine_spinal_twist_stretch",
+      "harderVariationId": "stretching_upper_trapezius_gentle_neck_side_tilt",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "lower-back-friendly",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_standing_heel_elevated_hamstring_hinge",
+      "name": "Standing Heel-Elevated Hamstring Hinge",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_standing_forward_fold_hamstring_stretch",
+      "harderVariationId": "stretching_standing_quad_heel_to_glute_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hamstrings",
+        "home",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_standing_quad_heel_to_glute_stretch",
+      "name": "Standing Quad Heel-to-Glute Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.3,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_standing_heel_elevated_hamstring_hinge",
+      "harderVariationId": "stretching_standing_wide_side_lunge_groin_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "quads",
+        "running",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_side_lying_quad_thigh_stretch",
+      "name": "Side-Lying Quad Thigh Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_seated_single_leg_hurdler_hamstring_stretch",
+      "harderVariationId": "stretching_stair_edge_deep_hanging_calf_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "pregnancy-safe",
+        "quads",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_couch_wall_foot_quad_hip_flexor_stretch",
+      "name": "Couch Wall-Foot Quad & Hip Flexor Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_wall_straight_leg_gastrocnemius_calf_stretch",
+      "harderVariationId": "stretching_floor_pigeon_deep_glute_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hips",
+        "home",
+        "intermediate",
+        "quads",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_half_kneeling_psoas_hip_flexor_stretch",
+      "name": "Half-Kneeling Psoas Hip Flexor Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_full_body_morning_pencil_overhead_stretch",
+      "harderVariationId": "stretching_happy_baby_inner_hip_lower_back_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "office",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_low_lunge_overhead_hip_flexor_reach",
+      "name": "Low-Lunge Overhead Hip Flexor Reach",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_levator_scapulae_armpit_gaze_neck_stretch",
+      "harderVariationId": "stretching_overhead_lat_side_lean_doorway_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_supine_figure_four_piriformis_glute_stretch",
+      "name": "Supine Figure-Four Piriformis Glute Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_supine_double_knee_to_chest_lower_back_stretch",
+      "harderVariationId": "stretching_supine_single_knee_to_chest_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "sciatica-friendly",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_seated_chair_figure_four_glute_stretch",
+      "name": "Seated Chair Figure-Four Glute Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "office",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_seated_butterfly_groin_adductor_stretch",
+      "harderVariationId": "stretching_seated_double_leg_pike_hamstring_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "office",
+        "senior-friendly",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_floor_pigeon_deep_glute_stretch",
+      "name": "Floor Pigeon Deep Glute Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_couch_wall_foot_quad_hip_flexor_stretch",
+      "harderVariationId": "stretching_pnf_contract_relax_supine_hamstring_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "glutes",
+        "hips",
+        "home",
+        "intermediate",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_seated_butterfly_groin_adductor_stretch",
+      "name": "Seated Butterfly Groin Adductor Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_puppy_pose_extended_chest_lat_stretch",
+      "harderVariationId": "stretching_seated_chair_figure_four_glute_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "groin",
+        "home",
+        "pregnancy-safe",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_wide_seated_straddle_adductor_stretch",
+      "name": "Wide Seated Straddle Adductor Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.3,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_side_lying_sleeper_internal_shoulder_stretch",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "groin",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_standing_wide_side_lunge_groin_stretch",
+      "name": "Standing Wide Side-Lunge Groin Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.5,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_standing_quad_heel_to_glute_stretch",
+      "harderVariationId": "stretching_standing_wrist_extensor_forearm_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "groin",
+        "home",
+        "no-equipment",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_wall_straight_leg_gastrocnemius_calf_stretch",
+      "name": "Wall Straight-Leg Gastrocnemius Calf Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_wall_hand_back_biceps_stretch",
+      "harderVariationId": "stretching_couch_wall_foot_quad_hip_flexor_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "no-equipment",
+        "running",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_wall_bent_knee_soleus_calf_stretch",
+      "name": "Wall Bent-Knee Soleus Calf Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_upper_trapezius_gentle_neck_side_tilt",
+      "harderVariationId": "stretching_wall_hand_back_biceps_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "calves",
+        "home",
+        "no-equipment",
+        "running",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_stair_edge_deep_hanging_calf_stretch",
+      "name": "Stair-Edge Deep Hanging Calf Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.3,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_side_lying_quad_thigh_stretch",
+      "harderVariationId": "stretching_standing_cross_leg_it_band_side_reach",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "calves",
+        "home",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_kneeling_shin_front_ankle_stretch",
+      "name": "Kneeling Shin & Front-Ankle Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.1,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_happy_baby_inner_hip_lower_back_stretch",
+      "harderVariationId": "stretching_kneeling_wrist_flexor_forearm_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankles",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "shins",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_plantar_fascia_toe_tuck_kneel_stretch",
+      "name": "Plantar Fascia Toe-Tuck Kneel Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.1,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_overhead_triceps_elbow_pull_stretch",
+      "harderVariationId": "stretching_prone_sphinx_gentle_abdominal_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "feet",
+        "home",
+        "running",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_supine_double_knee_to_chest_lower_back_stretch",
+      "name": "Supine Double-Knee-to-Chest Lower Back Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_standing_wrist_extensor_forearm_stretch",
+      "harderVariationId": "stretching_supine_figure_four_piriformis_glute_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lower-back",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_supine_single_knee_to_chest_stretch",
+      "name": "Supine Single-Knee-to-Chest Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_supine_figure_four_piriformis_glute_stretch",
+      "harderVariationId": "stretching_supine_spinal_twist_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lower-back",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_supine_spinal_twist_stretch",
+      "name": "Supine Spinal Twist Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_supine_single_knee_to_chest_stretch",
+      "harderVariationId": "stretching_supine_strap_or_towel_hamstring_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "silent",
+        "spine",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_seated_pretzel_glute_spine_twist",
+      "name": "Seated Pretzel Glute & Spine Twist",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_seated_double_leg_pike_hamstring_stretch",
+      "harderVariationId": "stretching_seated_single_leg_hurdler_hamstring_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "glutes",
+        "home",
+        "silent",
+        "spine",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_prone_sphinx_gentle_abdominal_stretch",
+      "name": "Prone Sphinx Gentle Abdominal Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_plantar_fascia_toe_tuck_kneel_stretch",
+      "harderVariationId": "stretching_puppy_pose_extended_chest_lat_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "silent",
+        "spine",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_cobra_seal_abdominal_hip_stretch",
+      "name": "Cobra Seal Abdominal & Hip Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.4,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_child_s_pose_lateral_lat_reach",
+      "harderVariationId": "stretching_corner_double_arm_chest_opener",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "core",
+        "home",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_standing_cross_leg_it_band_side_reach",
+      "name": "Standing Cross-Leg IT-Band Side Reach",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_stair_edge_deep_hanging_calf_stretch",
+      "harderVariationId": "stretching_standing_forward_fold_hamstring_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "hips",
+        "home",
+        "no-equipment",
+        "running",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_side_lying_sleeper_internal_shoulder_stretch",
+      "name": "Side-Lying Sleeper Internal Shoulder Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_pnf_contract_relax_supine_hamstring_stretch",
+      "harderVariationId": "stretching_wide_seated_straddle_adductor_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "home",
+        "intermediate",
+        "rehab",
+        "shoulders",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_behind_back_hands_clasp_chest_stretch",
+      "name": "Behind-Back Hands-Clasp Chest Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "stretching_child_s_pose_lateral_lat_reach",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "chest",
+        "home",
+        "no-equipment",
+        "office",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_puppy_pose_extended_chest_lat_stretch",
+      "name": "Puppy-Pose Extended Chest & Lat Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.3,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_prone_sphinx_gentle_abdominal_stretch",
+      "harderVariationId": "stretching_seated_butterfly_groin_adductor_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "back",
+        "beginner",
+        "home",
+        "shoulders",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_happy_baby_inner_hip_lower_back_stretch",
+      "name": "Happy-Baby Inner Hip & Lower-Back Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.2,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_half_kneeling_psoas_hip_flexor_stretch",
+      "harderVariationId": "stretching_kneeling_shin_front_ankle_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "hips",
+        "home",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_pnf_contract_relax_supine_hamstring_stretch",
+      "name": "PNF Contract-Relax Supine Hamstring Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat",
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 20,
+      "caloriesPerMinute": 2.6,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_floor_pigeon_deep_glute_stretch",
+      "harderVariationId": "stretching_side_lying_sleeper_internal_shoulder_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "hamstrings",
+        "home",
+        "intermediate",
+        "pnf",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    },
+    {
+      "id": "stretching_full_body_morning_pencil_overhead_stretch",
+      "name": "Full-Body Morning Pencil Overhead Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "hips",
+        "back"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 2,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 15,
+      "caloriesPerMinute": 2.0,
+      "mechanics": "isolation",
+      "force": "static",
+      "formCues": [
+        "Ease gently into a comfortable tension, never sharp pain",
+        "Take slow nasal inhales and long relaxing exhales",
+        "Keep surrounding joints relaxed and aligned",
+        "Deepen slightly on each exhale as muscles release"
+      ],
+      "commonMistakes": [
+        "Bouncing aggressively into tight tissue",
+        "Holding breath instead of relaxing",
+        "Forcing through sharp joint pain"
+      ],
+      "easierVariationId": "stretching_doorway_pec_chest_static_stretch",
+      "harderVariationId": "stretching_half_kneeling_psoas_hip_flexor_stretch",
+      "animation": {
+        "engine": "skeleton",
+        "template": "stretch",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "10-minute",
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "morning",
+        "silent",
+        "stretching",
+        "timed"
+      ]
+    }
+  ]
+}

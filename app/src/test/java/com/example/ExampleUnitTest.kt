@@ -58,4 +58,14 @@ class ExampleUnitTest {
         assertEquals("google", cloud.authProvider)
         assertTrue(cloud.termsAccepted)
     }
+
+    @Test
+    fun pakistaniAndSouthAsianFoods_arePresentInSeedDatabase() {
+        val foods = FitLifeSeedCatalog.generateFoodDatabase()
+        assertTrue("Expected expanded food database, found ${foods.size}", foods.size >= 60)
+        val allNames = foods.joinToString(" | ") { it.name.lowercase() }
+        listOf("roti", "daal", "biryani", "nihari", "chai", "paratha", "haleem", "karahi", "kabab", "samosa", "lassi", "raita").forEach { keyword ->
+            assertTrue("Expected Pakistani food keyword '$keyword' in seed catalog", allNames.contains(keyword))
+        }
+    }
 }

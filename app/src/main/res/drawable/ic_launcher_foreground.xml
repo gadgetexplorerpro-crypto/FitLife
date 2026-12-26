@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/img_fitlife_logo_1796412850443"
+        android:drawable="@drawable/img_fitlife_brand_logo"
         android:gravity="center" />
 </layer-list>

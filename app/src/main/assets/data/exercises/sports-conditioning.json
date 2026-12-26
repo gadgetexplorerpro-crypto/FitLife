@@ -1,0 +1,2172 @@
+{
+  "category": "sports-conditioning",
+  "title": "Sports Conditioning",
+  "count": 35,
+  "exercises": [
+    {
+      "id": "sports_conditioning_agility_ladder_two_feet_in_quick_run",
+      "name": "Agility Ladder Two-Feet-In Quick Run",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 9.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "sports_conditioning_single_leg_runner_hip_lock_isometric",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "basketball",
+        "beginner",
+        "bodyweight",
+        "footwork",
+        "no-equipment",
+        "outdoor",
+        "soccer",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_agility_ladder_icky_shuffle",
+      "name": "Agility Ladder Icky Shuffle",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 10.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_5_10_5_pro_agility_shuttle_sprint",
+      "harderVariationId": "sports_conditioning_agility_ladder_lateral_high_knees",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "bodyweight",
+        "footwork",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "sports",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_agility_ladder_lateral_high_knees",
+      "name": "Agility Ladder Lateral High-Knees",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 10.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_agility_ladder_icky_shuffle",
+      "harderVariationId": "sports_conditioning_b_skip_cyclic_hamstring_sprint_drill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "footwork",
+        "intermediate",
+        "lateral",
+        "no-equipment",
+        "outdoor",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_agility_ladder_in_in_out_out_hop",
+      "name": "Agility Ladder In-In-Out-Out Hop",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 10.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "sports_conditioning_hexagon_six_point_quick_hop_drill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "footwork",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "sports-conditioning",
+        "tennis",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_5_10_5_pro_agility_shuttle_sprint",
+      "name": "5-10-5 Pro Agility Shuttle Sprint",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 75,
+      "caloriesPerMinute": 11.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_wall_drive_marching_sprint_mechanics",
+      "harderVariationId": "sports_conditioning_agility_ladder_icky_shuffle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "change-of-direction",
+        "football",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "reps",
+        "soccer",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_t_drill_four_cone_agility_run",
+      "name": "T-Drill Four-Cone Agility Run",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 75,
+      "caloriesPerMinute": 11.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_sandbag_or_med_ball_bear_hug_carry",
+      "harderVariationId": "sports_conditioning_wall_drive_triple_switch_sprint_drill",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "basketball",
+        "bodyweight",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "reps",
+        "sports-conditioning",
+        "tennis"
+      ]
+    },
+    {
+      "id": "sports_conditioning_defensive_lateral_slide_shuffle",
+      "name": "Defensive Lateral Slide Shuffle",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 9.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "sports_conditioning_banded_lateral_overspeed_shuffle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "basketball",
+        "beginner",
+        "bodyweight",
+        "home",
+        "lateral",
+        "no-equipment",
+        "sports-conditioning",
+        "tennis",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_diagonal_backpedal_to_sprint_break",
+      "name": "Diagonal Backpedal-to-Sprint Break",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 60,
+      "caloriesPerMinute": 11.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_curved_path_figure_8_cone_sprint",
+      "harderVariationId": "sports_conditioning_sandbag_or_med_ball_bear_hug_carry",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "bodyweight",
+        "football",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "reps",
+        "soccer",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_20_meter_falling_start_acceleration_sprint",
+      "name": "20-Meter Falling-Start Acceleration Sprint",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 1,
+      "restSeconds": 90,
+      "caloriesPerMinute": 12.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_wicket_rhythm_stride_length_run",
+      "harderVariationId": "sports_conditioning_hill_40_meter_explosive_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "reps",
+        "speed",
+        "sports-conditioning",
+        "track"
+      ]
+    },
+    {
+      "id": "sports_conditioning_wall_drive_marching_sprint_mechanics",
+      "name": "Wall-Drive Marching Sprint Mechanics",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 16,
+      "restSeconds": 45,
+      "caloriesPerMinute": 7.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_single_leg_runner_hip_lock_isometric",
+      "harderVariationId": "sports_conditioning_5_10_5_pro_agility_shuttle_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "reps",
+        "running-form",
+        "silent",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_wall_drive_triple_switch_sprint_drill",
+      "name": "Wall-Drive Triple-Switch Sprint Drill",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_t_drill_four_cone_agility_run",
+      "harderVariationId": "sports_conditioning_wicket_rhythm_stride_length_run",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "reps",
+        "running",
+        "speed-mechanics",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_b_skip_cyclic_hamstring_sprint_drill",
+      "name": "B-Skip Cyclic Hamstring Sprint Drill",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 8.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_agility_ladder_lateral_high_knees",
+      "harderVariationId": "sports_conditioning_curved_path_figure_8_cone_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "running-form",
+        "sports-conditioning",
+        "timed",
+        "track"
+      ]
+    },
+    {
+      "id": "sports_conditioning_wicket_rhythm_stride_length_run",
+      "name": "Wicket Rhythm Stride-Length Run",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 75,
+      "caloriesPerMinute": 10.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_wall_drive_triple_switch_sprint_drill",
+      "harderVariationId": "sports_conditioning_20_meter_falling_start_acceleration_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "reps",
+        "running",
+        "sports-conditioning",
+        "track"
+      ]
+    },
+    {
+      "id": "sports_conditioning_resisted_harness_sled_sprint_drive",
+      "name": "Resisted Harness Sled Sprint Drive",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "machine"
+      ],
+      "difficulty": "advanced",
+      "type": "timed",
+      "defaultSets": 5,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 90,
+      "caloriesPerMinute": 12.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_hill_40_meter_explosive_sprint",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "acceleration",
+        "advanced",
+        "football",
+        "gym",
+        "soccer",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_medicine_ball_rotational_shot_put_throw",
+      "name": "Medicine Ball Rotational Shot-Put Throw",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "sports_conditioning_landmine_punch_press_explosive_rotation",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "baseball",
+        "golf",
+        "gym",
+        "intermediate",
+        "reps",
+        "sports-conditioning",
+        "tennis"
+      ]
+    },
+    {
+      "id": "sports_conditioning_medicine_ball_overhead_soccer_throw_in",
+      "name": "Medicine Ball Overhead Soccer Throw-In",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 7.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "sports_conditioning_swimmer_flutter_kick_prone_bench_endurance",
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "core",
+        "lats",
+        "outdoor",
+        "reps",
+        "soccer",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_medicine_ball_lateral_bound_to_chest_pass",
+      "name": "Medicine Ball Lateral Bound-to-Chest-Pass",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 9.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": "sports_conditioning_mma_sprawl_to_double_leg_shoot_drill",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "basketball",
+        "gym",
+        "power",
+        "reps",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_boxing_slip_roll_counter_footwork_round",
+      "name": "Boxing Slip-Roll-Counter Footwork Round",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 90,
+      "restSeconds": 30,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "sports_conditioning_tennis_split_step_lateral_forehand_drive",
+      "harderVariationId": "sports_conditioning_cable_rotational_athlete_woodchop_sprint",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "bodyweight",
+        "boxing",
+        "home",
+        "intermediate",
+        "no-equipment",
+        "silent",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_kickboxing_jab_cross_front_kick_combo",
+      "name": "Kickboxing Jab-Cross-Front-Kick Combo",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 60,
+      "restSeconds": 30,
+      "caloriesPerMinute": 9.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Keep torso tall and core braced throughout",
+        "Lower back knee gently toward the floor under control",
+        "Keep front knee aligned with your front foot",
+        "Push firmly through the front heel to return"
+      ],
+      "commonMistakes": [
+        "Front knee collapsing inward",
+        "Slamming the trailing knee into the floor",
+        "Leaning excessively forward"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "lunge",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "mma",
+        "no-equipment",
+        "silent",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_mma_sprawl_to_double_leg_shoot_drill",
+      "name": "MMA Sprawl-to-Double-Leg Shoot Drill",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 10.6,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Set shoulders down and back before pressing",
+        "Keep elbows around 45 degrees from torso",
+        "Control the lowering phase for 2 seconds",
+        "Exhale powerfully as you drive to lockout"
+      ],
+      "commonMistakes": [
+        "Letting hips sag or lower back arch",
+        "Flaring elbows straight out to 90 degrees",
+        "Bouncing rapidly at the bottom"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "sports_conditioning_medicine_ball_lateral_bound_to_chest_pass",
+      "animation": {
+        "engine": "skeleton",
+        "template": "push",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "mat",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "conditioning",
+        "home",
+        "mma",
+        "reps",
+        "sports-conditioning",
+        "wrestling"
+      ]
+    },
+    {
+      "id": "sports_conditioning_tennis_split_step_lateral_forehand_drive",
+      "name": "Tennis Split-Step Lateral Forehand Drive",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 40,
+      "restSeconds": 30,
+      "caloriesPerMinute": 9.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "sports_conditioning_golf_thoracic_rotary_band_swing",
+      "harderVariationId": "sports_conditioning_boxing_slip_roll_counter_footwork_round",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "beginner",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "sports-conditioning",
+        "tennis",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_golf_thoracic_rotary_band_swing",
+      "name": "Golf Thoracic Rotary Band Swing",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 45,
+      "caloriesPerMinute": 5.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": "sports_conditioning_tennis_split_step_lateral_forehand_drive",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "golf",
+        "home",
+        "reps",
+        "rotational-power",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_swimmer_dryland_band_freestyle_pull",
+      "name": "Swimmer Dryland Band Freestyle Pull",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "beginner",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 15,
+      "restSeconds": 45,
+      "caloriesPerMinute": 6.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Initiate the movement by retracting your shoulder blades",
+        "Pull with elbows toward your hips, not just your hands",
+        "Pause briefly at peak contraction",
+        "Extend arms smoothly without losing shoulder tension"
+      ],
+      "commonMistakes": [
+        "Using lower-back momentum to swing weight",
+        "Shrugging shoulders instead of depressing scapulae",
+        "Rushing the lowering phase"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "pull",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "home",
+        "lats",
+        "reps",
+        "sports-conditioning",
+        "swimming"
+      ]
+    },
+    {
+      "id": "sports_conditioning_swimmer_flutter_kick_prone_bench_endurance",
+      "name": "Swimmer Flutter-Kick Prone Bench Endurance",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 45,
+      "restSeconds": 30,
+      "caloriesPerMinute": 6.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stabilize upper arms so only the target joint moves",
+        "Extend smoothly to a strong contraction",
+        "Keep shoulders relaxed away from your ears",
+        "Control the return without bouncing"
+      ],
+      "commonMistakes": [
+        "Flaring elbows outward during lockout",
+        "Using body swing instead of joint isolation",
+        "Snapping joints aggressively"
+      ],
+      "easierVariationId": "sports_conditioning_medicine_ball_overhead_soccer_throw_in",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "extension",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "bench",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "beginner",
+        "core",
+        "glutes",
+        "gym",
+        "sports-conditioning",
+        "swimming",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_single_leg_runner_hip_lock_isometric",
+      "name": "Single-Leg Runner Hip-Lock Isometric",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "home",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "type": "timed",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 30,
+      "caloriesPerMinute": 5.0,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_agility_ladder_two_feet_in_quick_run",
+      "harderVariationId": "sports_conditioning_wall_drive_marching_sprint_mechanics",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "apartment-friendly",
+        "beginner",
+        "bodyweight",
+        "home",
+        "no-equipment",
+        "running",
+        "silent",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_runner_single_leg_hop_and_stick_deceleration",
+      "name": "Runner Single-Leg Hop-and-Stick Deceleration",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 3,
+      "defaultRepsOrSeconds": 10,
+      "restSeconds": 60,
+      "caloriesPerMinute": 8.2,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "sports_conditioning_hexagon_six_point_quick_hop_drill",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "bodyweight",
+        "intermediate",
+        "knee-stability",
+        "no-equipment",
+        "outdoor",
+        "reps",
+        "running",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_curved_path_figure_8_cone_sprint",
+      "name": "Curved-Path Figure-8 Cone Sprint",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 4,
+      "restSeconds": 60,
+      "caloriesPerMinute": 10.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_b_skip_cyclic_hamstring_sprint_drill",
+      "harderVariationId": "sports_conditioning_diagonal_backpedal_to_sprint_break",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "agility",
+        "bodyweight",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "reps",
+        "soccer",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_reactive_mirror_partner_lateral_shuffle",
+      "name": "Reactive Mirror-Partner Lateral Shuffle",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 30,
+      "restSeconds": 45,
+      "caloriesPerMinute": 10.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "sports_conditioning_banded_lateral_overspeed_shuffle",
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "basketball",
+        "bodyweight",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "reaction",
+        "soccer",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_landmine_punch_press_explosive_rotation",
+      "name": "Landmine Punch-Press Explosive Rotation",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "barbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 8.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "sports_conditioning_cable_rotational_athlete_woodchop_sprint",
+      "harderVariationId": "sports_conditioning_medicine_ball_rotational_shot_put_throw",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "barbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "boxing",
+        "gym",
+        "intermediate",
+        "mma",
+        "power",
+        "reps",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_cable_rotational_athlete_woodchop_sprint",
+      "name": "Cable Rotational Athlete Woodchop Sprint",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "cable"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 12,
+      "restSeconds": 60,
+      "caloriesPerMinute": 6.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Pivot from the thoracic spine while stabilizing hips",
+        "Brace your core throughout the rotational arc",
+        "Move smoothly with control in both directions",
+        "Exhale sharply through the working twist"
+      ],
+      "commonMistakes": [
+        "Twisting recklessly from the lower back",
+        "Allowing knees to cave during pivots",
+        "Rushing without end-range control"
+      ],
+      "easierVariationId": "sports_conditioning_boxing_slip_roll_counter_footwork_round",
+      "harderVariationId": "sports_conditioning_landmine_punch_press_explosive_rotation",
+      "animation": {
+        "engine": "skeleton",
+        "template": "rotation",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "baseball",
+        "cable",
+        "golf",
+        "gym",
+        "intermediate",
+        "reps",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_split_stance_dumbbell_power_push_press",
+      "name": "Split-Stance Dumbbell Power Push-Press",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "type": "reps",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 8,
+      "restSeconds": 75,
+      "caloriesPerMinute": 8.4,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your core and squeeze glutes to protect the lower back",
+        "Press smoothly without flaring ribs upward",
+        "Keep wrists stacked directly above elbows",
+        "Lower under full control to starting depth"
+      ],
+      "commonMistakes": [
+        "Hyperextending the lower back at lockout",
+        "Shrugging shoulders up toward the ears",
+        "Cutting range of motion short"
+      ],
+      "easierVariationId": null,
+      "harderVariationId": null,
+      "animation": {
+        "engine": "skeleton",
+        "template": "press",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "athletic",
+        "gym",
+        "intermediate",
+        "power",
+        "reps",
+        "sports-conditioning"
+      ]
+    },
+    {
+      "id": "sports_conditioning_banded_lateral_overspeed_shuffle",
+      "name": "Banded Lateral Overspeed Shuffle",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "band"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 45,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Brace your midsection and keep chest proud",
+        "Track knees over the second and third toes",
+        "Sit hips down and back while keeping heels grounded",
+        "Drive through mid-foot to stand tall"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward",
+        "Heels lifting off the floor",
+        "Rounding the lower back at bottom depth"
+      ],
+      "easierVariationId": "sports_conditioning_defensive_lateral_slide_shuffle",
+      "harderVariationId": "sports_conditioning_reactive_mirror_partner_lateral_shuffle",
+      "animation": {
+        "engine": "skeleton",
+        "template": "squat",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "front",
+        "equipmentProp": "band",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "glute-med",
+        "gym",
+        "intermediate",
+        "sports",
+        "sports-conditioning",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_hexagon_six_point_quick_hop_drill",
+      "name": "Hexagon Six-Point Quick Hop Drill",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 25,
+      "restSeconds": 45,
+      "caloriesPerMinute": 9.8,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Load hips and arms together before takeoff",
+        "Extend ankles, knees, and hips explosively",
+        "Land softly on mid-foot with bent knees",
+        "Reset balance cleanly before the next rep"
+      ],
+      "commonMistakes": [
+        "Landing stiff-legged with loud impact",
+        "Knees buckling inward on takeoff or landing",
+        "Rounding back during loading"
+      ],
+      "easierVariationId": "sports_conditioning_agility_ladder_in_in_out_out_hop",
+      "harderVariationId": "sports_conditioning_runner_single_leg_hop_and_stick_deceleration",
+      "animation": {
+        "engine": "skeleton",
+        "template": "jump",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "ankle-agility",
+        "bodyweight",
+        "intermediate",
+        "no-equipment",
+        "outdoor",
+        "sports-conditioning",
+        "tennis",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_sandbag_or_med_ball_bear_hug_carry",
+      "name": "Sandbag-or-Med-Ball Bear-Hug Carry",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "gym",
+      "equipment": [
+        "medicine ball"
+      ],
+      "difficulty": "intermediate",
+      "type": "timed",
+      "defaultSets": 4,
+      "defaultRepsOrSeconds": 35,
+      "restSeconds": 75,
+      "caloriesPerMinute": 8.8,
+      "mechanics": "compound",
+      "force": "static",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_diagonal_backpedal_to_sprint_break",
+      "harderVariationId": "sports_conditioning_t_drill_four_cone_agility_run",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "dumbbell",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "core",
+        "grappling",
+        "gym",
+        "intermediate",
+        "sports-conditioning",
+        "strongman",
+        "timed"
+      ]
+    },
+    {
+      "id": "sports_conditioning_hill_40_meter_explosive_sprint",
+      "name": "Hill 40-Meter Explosive Sprint",
+      "aliases": [],
+      "category": "sports-conditioning",
+      "primaryMuscles": [
+        "full_body"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "glutes",
+        "core"
+      ],
+      "location": "outdoor",
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "advanced",
+      "type": "reps",
+      "defaultSets": 6,
+      "defaultRepsOrSeconds": 1,
+      "restSeconds": 90,
+      "caloriesPerMinute": 13.0,
+      "mechanics": "compound",
+      "force": "push",
+      "formCues": [
+        "Stay tall with a slight forward athletic lean",
+        "Drive knees and arms rhythmically in opposition",
+        "Land lightly under your center of mass",
+        "Maintain steady, controlled breathing"
+      ],
+      "commonMistakes": [
+        "Heel-striking heavily in front of the body",
+        "Hunching shoulders upward",
+        "Sloppy foot placement when fatigued"
+      ],
+      "easierVariationId": "sports_conditioning_20_meter_falling_start_acceleration_sprint",
+      "harderVariationId": "sports_conditioning_resisted_harness_sled_sprint_drive",
+      "animation": {
+        "engine": "skeleton",
+        "template": "run",
+        "stanceWidth": "standard",
+        "grip": "standard",
+        "rangeScale": 1.0,
+        "tempo": "2-1-2",
+        "defaultView": "side",
+        "equipmentProp": "none",
+        "imageUrl": "",
+        "lottieUrl": "",
+        "videoUrl": ""
+      },
+      "tags": [
+        "advanced",
+        "bodyweight",
+        "no-equipment",
+        "outdoor",
+        "power",
+        "reps",
+        "running",
+        "sports-conditioning"
+      ]
+    }
+  ]
+}
